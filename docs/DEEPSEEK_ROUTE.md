@@ -10,10 +10,13 @@
 - Chat Completions にはヘッダ **`x-opencode-session: <任意のセッションID>` が必須**
   （無いと MissingSessionID エラー）。
 
-## 残るブロッカー（ユーザー操作が必要）
-- 現状は HTTP 400：`This OpenCode Go model is hosted outside Europe and the United States.
-  Select Global at https://opencode.ai/console/<org>/settings/privacy#regions to use it.`
-- つまり OpenCode Console の Privacy 設定で地域を **Global** に変更しないと DeepSeek 系は使えない。
-- これはアカウントのデータ取り扱い地域の変更なので、Muse は勝手に変更せずユーザーの操作を待つ。
-- ユーザーが Global を選択した後に、同じスモークテスト（矛盾2件を仕込んだ設定資料の検出）を
-  再実行して経路を確定する。
+## 確定（2026-11-20、ユーザーが Global を設定後に再実行）
+- 前提：OpenCode Console の Privacy 設定で地域を **Global** にする必要がある
+  （DeepSeek系は欧米圏外ホスティングのため。未設定時は HTTP 400 でその旨が返る）。
+  アカウントのデータ取り扱い地域の変更なので、変更はユーザーが実施した。
+- スモークテスト合格：矛盾を2件仕込んだ設定資料（創立年数 120年 vs 80年記念祭／
+  担任の性別・経歴の不一致）を **2件とも正確に検出**し、矛盾のない項目（主人公の属性）は
+  矛盾なしと正しく判定した。
+- 実用上の注意：V4.1 Flash は推論モデルで、推論トークンが出力枠を食う。
+  `max_tokens` は 800 では最終回答が空になるため、レビュー用途では **4000以上** を確保する。
+- コスト実測：1回あたり list cost 約 $0.0006、Go の allowance 消費 約 $0.00036 と無視できる水準。
