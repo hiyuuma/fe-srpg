@@ -1,0 +1,153 @@
+{
+  "id": "support_kaya_mireille_a",
+  "title": "支援A：カヤ × ミレイユ『真実をこじ開ける鍵と数式』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "old_station_camp",
+      "bgm": "camp_night_quiet",
+      "text": "旧駅舎の野営地・夜。暗号手帳を囲むミレイユとカヤの机に、解読し終えた密約書の写しが並んでいた。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "grin",
+      "bg": "old_station_camp",
+      "bgm": "camp_night_quiet",
+      "text": "ふぅ、ようやく全部揃ったねミレイユ！ 旧文書庫の三重錠、あんたの図面のおかげで一発だったよ。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "smile",
+      "bg": "old_station_camp",
+      "bgm": "camp_night_quiet",
+      "text": "こちらこそ、カヤさん！ あなたの鍵開けと潜入がなければ、あの密約原本は手に入りませんでした！"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "bitter",
+      "bg": "old_station_camp",
+      "bgm": "camp_night_quiet",
+      "text": "……ねえミレイユ。あたし、枯れ谷の砦で一度はあんたたちの敵に回ったんだよ？ よく隣で笑えるね。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "calm",
+      "bg": "old_station_camp",
+      "bgm": "camp_night_quiet",
+      "text": "五年前に約束したじゃないですか。秘密に押し潰されそうになったら、わたしを呼んでくださいって。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "smile",
+      "bg": "old_station_camp",
+      "bgm": "camp_night_quiet",
+      "text": "わたしだって共和国で兵器の数式を書かされて逃げた身です。綺麗な世界になんかいられませんでした。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "surprised",
+      "bg": "old_station_camp",
+      "bgm": "reunion_warmth",
+      "text": "……そっか。あんたもこの五年間、ずっと自分の技術と戦い続けてきたんだね。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "smile",
+      "bg": "old_station_camp",
+      "bgm": "reunion_warmth",
+      "text": "……なんかさ、あの文書庫の扉を開けたとき、あたし初めて自分の鍵開けを誇らしいと思ったんだ。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "surprised",
+      "bg": "old_station_camp",
+      "bgm": "reunion_warmth",
+      "text": "カヤさん……？"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "calm",
+      "bg": "old_station_camp",
+      "bgm": "reunion_warmth",
+      "text": "今まであたしの技術は、誰かの弱みを盗んで脅すための道具だった。でもあんたと組んだ夜は違った。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "resolve",
+      "bg": "old_station_camp",
+      "bgm": "reunion_warmth",
+      "text": "嘘を隠すためじゃなく、真実をこじ開けるための鍵として使えたのが、すごく嬉しかったんだよ。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "smile",
+      "bg": "old_station_camp",
+      "bgm": "reunion_warmth",
+      "text": "わたしも同じです！ 暗号解読もあなたの鍵開けも、人を助けるために使えばこんなに強いんですね！"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "grin",
+      "bg": "old_station_camp",
+      "bgm": "reunion_warmth",
+      "text": "へへっ、あたしたち二人で組んだら、オルテア大陸に開けられない扉なんて一つもないってわけさ！"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "laugh",
+      "bg": "old_station_camp",
+      "bgm": "reunion_warmth",
+      "text": "あはは、最強の技術コンビですね！ ……戦争が終わったら、カヤさんにお願いしたいことがあるんです。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "smirk",
+      "bg": "old_station_camp",
+      "bgm": "reunion_warmth",
+      "text": "おっと、秘密の依頼かな？ 内容によっては高くつくよ、ミレイユ。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "resolve",
+      "bg": "old_station_camp",
+      "bgm": "reunion_warmth",
+      "text": "わたしが作る民生用導晶炉の安全錠を設計してほしいんです！ 誰にも兵器へ悪用できない、完璧な鍵を！"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "surprised",
+      "bg": "old_station_camp",
+      "bgm": "reunion_warmth",
+      "text": "……へぇ、泥棒に『絶対に破れない鍵を作れ』ときたか！ 面白いじゃん、受けて立つよ！"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "smile",
+      "bg": "old_station_camp",
+      "bgm": "reunion_warmth",
+      "text": "やった！ 報酬は、メルカ特製の砂糖漬け胡桃菓子を一生分お届けしますね！"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "laugh",
+      "bg": "old_station_camp",
+      "bgm": "reunion_warmth",
+      "text": "うわっ、それは断れないね！ じゃあ決まりだ、ミレイユ。まずは明日の戦をサクッと片付けようか！"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "resolve",
+      "bg": "old_station_camp",
+      "bgm": "reunion_warmth",
+      "text": "はい！ 鍵も数式も準備万端です、カヤさん！"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "old_station_camp",
+      "bgm": "reunion_warmth",
+      "text": "ランプの下で顔を見合わせ、二人はいたずらっぽく笑った。秘密を分け合う、かけがえのない相棒だった。"
+    }
+  ]
+}

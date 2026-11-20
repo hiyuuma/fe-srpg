@@ -1,0 +1,139 @@
+{
+  "id": "support_kaya_mireille_b",
+  "title": "支援B：カヤ × ミレイユ『開けてはいけない鍵穴』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "夕暮れの中庭。暗号の練習を終えて荷物を片付けていたとき、カヤの腰袋から小さな暗号符が落ちた。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "あ、カヤさん、これ落ちましたよ！ ……おや、この刻まれた記号、ダリオン辺境の暗号配列じゃ――"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "cold",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "――触るな！"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "いつもの軽やかな笑顔が消え、カヤが素早い手つきで暗号符を奪い返した。ミレイユは思わず息を呑む。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "あっ……ご、ごめんなさい！ 悪気があったわけじゃなくて、つい珍しい配列に見えて……！"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "cold",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "……他人の秘密を覗き込むもんじゃないよ、お嬢さん。世の中には開けると火傷する鍵穴もあるの。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "troubled",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "カヤさん……。その暗号符、本当は本国からの密命に関係するものなんですよね？"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "bitter",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "……ちっ、やっぱり頭が切れる女は厄介だね。知ったらどうするわけ？ 共和国の連中に売り渡す？"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "serious",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "そんなことするわけないじゃないですか！ わたし、あなたを疑ったことなんて一度もありません！"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "bitter",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "疑いなよ、ミレイユ。あたしはダリオンの密偵だ。大国の弱みを握るためなら誰だって利用する側さ。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "cold",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "あんたみたいに無邪気に『技術談義が楽しい』なんて笑っていられる世界とは違うのさ。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "serious",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "……それでもです。さっきあなたの目を見たとき、わたし、怖かったというよりすごく悲しくなりました。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "……は？ 悲しくなっただって？ 変なこと言うね、あんた。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "troubled",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "だって、そんなふうに一人で重い秘密を抱え込んでいたら、一番傷つくのはカヤさん自身じゃないですか！"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "無理に聞き出しません。でも秘密に押し潰されそうになったら……いつでもわたしを呼んでください。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "bitter",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "…………っ。はぁ……さっきはきつく当たって悪かったね、ミレイユ。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "あんたってさ、ただの天然お嬢さんかと思ってたけど……案外、誰より面倒なほどお人好しなんだね。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "ふふ、そう言われるのは悪くありません。……また明日、胡桃菓子を持ってきてもいいですか？"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "……うん、待ってるよ。ただし、今度はあたしの腰袋に近づくときは声をかけてよね。"
+    }
+  ]
+}

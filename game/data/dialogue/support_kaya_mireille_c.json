@@ -1,0 +1,111 @@
+{
+  "id": "support_kaya_mireille_c",
+  "title": "支援C：カヤ × ミレイユ『精巧な錠前と甘いお菓子』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "午後の士官学校・中庭。日当たりのいいベンチで、カヤが演習用の古い南京錠に針金を差し込んでいた。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "あっ……すごい！ カヤさん、今わずか三秒で二重バネ式の錠前を開けませんでしたか！？"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "うわっ、ミレイユか！ ……おっと、今の『二重バネ式』って一目で分かったわけ？ ずいぶん詳しいね。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "はい！ メルカの時計職人が使う歯車と噛み合わせの原理がそっくりなんです。ちょっと見せてください！"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "grin",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "へぇ、魔道士のお嬢さんが鍵開けに興味津々とは面白いじゃん。ほら、中のピンが三本並んでるだろ？"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "grin",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "本当です！ 最初のピンを半回転ずらして張力をかけると、残りの二本が綺麗に揃うんですね！"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "laugh",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "あはは、飲み込み早っ！ ミレイユ、あんた魔導学院よりダリオンの斥候に向いてるんじゃないの？"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "shy",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "いえ、わたしは運動音痴なので無理です。でも複雑な暗号や仕組みを解き明かすのは大好きなんです！"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "smirk",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "暗号かぁ……実はね、あたしも商務暗号の読み方はちょっと齧ってるんだ。おっと、秘密は高くつくよ？"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "それなら相談料代わりに、これどうぞ！ 共和国の実家から届いた砂糖漬けの胡桃菓子です。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "うわっ、高級なやつじゃん！ ……もぐっ、うまっ！ 甘くて香ばしくて最高だねこれ！"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "喜んでもらえてよかったです！ ではお礼に、次はもっと難しい四連ピンの錠前を見せていただけますか？"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "grin",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "いいよ、その代わりミレイユは共和国の最新暗号の組み方を教えてよね。対等な技術交換ってわけさ！"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "もちろんです！ ……ふふ、なんだかカヤさんとはすごく気が合いそうですね。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "へっ、こっちのセリフさ。お菓子がなくなる前に、さっそく続きをやろうか、ミレイユ！"
+    }
+  ]
+}
