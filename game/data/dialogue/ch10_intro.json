@@ -1,13 +1,139 @@
 {
   "id": "ch10_intro",
-  "title": "ch10_intro（ダミー）",
+  "title": "第10章『勘定書の向こう側』導入",
   "scenes": [
     {
       "speaker": "narrator",
       "expression": "",
-      "bg": "field_camp",
-      "bgm": "war_theme",
-      "text": "（ch10_intro：会話データ未着・シナリオレーン納品待ちのダミー）"
+      "bg": "canal_warehouse_camp",
+      "bgm": "camp_night_quiet",
+      "text": "メルカ商業共和国の東運河を臨む占領倉庫。白橋隊は夜明け前の湿った空気の中で装備を整えていた。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "calm",
+      "bg": "canal_warehouse_camp",
+      "bgm": "camp_night_quiet",
+      "text": "運河の霧が晴れてきたな。高地の風と違って、潮と油の匂いが混じっている。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "calm",
+      "bg": "canal_warehouse_camp",
+      "bgm": "camp_night_quiet",
+      "text": "ミレイユさん、さっきから手が冷えていますよ。温かい茶を飲んでから出ましょう。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "troubled",
+      "bg": "canal_warehouse_camp",
+      "bgm": "camp_night_quiet",
+      "text": "ありがとうございます、エミールさん。……キリアンは今、どんな顔をして弓を引くんでしょう。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "serious",
+      "bg": "canal_warehouse_camp",
+      "bgm": "camp_night_quiet",
+      "text": "あいつは昔っから勘定高い奴だったからな。だが、ただの守銭奴じゃなかったはずだぜ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "canal_warehouse_camp",
+      "bgm": "camp_night_quiet",
+      "text": "要塞の補給船が帝国へ向かっている。だが、船を丸ごと焼き払えばキリアンの部下まで巻き込む。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "resolve",
+      "bg": "canal_warehouse_camp",
+      "bgm": "camp_night_quiet",
+      "text": "わかったぜ、レン。輸送船は焼かずに無力化して足止めする。それでキリアンと話をつけるんだな。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "east_canal_fortress",
+      "bgm": "canal_fortress_theme",
+      "text": "運河を跨ぐ跳ね橋と長射程バリスタが並ぶ関税要塞。その高台に革外套を羽織った狙撃隊長が立っていた。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "cold",
+      "bg": "east_canal_fortress",
+      "bgm": "canal_fortress_theme",
+      "text": "おっと、噂の白橋隊のお出ましか。……ミレイユ、お嬢まで一緒たぁ予想通りだな。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "angry",
+      "bg": "east_canal_fortress",
+      "bgm": "canal_fortress_theme",
+      "text": "キリアン！ あなたが守っている輸送船は、帝国元老院と軍需商会が仕組んだ偽旗戦争の兵器なんです！"
+    },
+    {
+      "speaker": "killian",
+      "expression": "bitter",
+      "bg": "east_canal_fortress",
+      "bgm": "canal_fortress_theme",
+      "text": "声がでかいぜ、お嬢。そのくらいのきな臭さは、帳簿を見なくても分かってるよ。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "surprised",
+      "bg": "east_canal_fortress",
+      "bgm": "canal_fortress_theme",
+      "text": "知っていて、それでも帝国へ兵器を送るんですか！？ 人が死ぬ契約書に判を押して！"
+    },
+    {
+      "speaker": "killian",
+      "expression": "stern",
+      "bg": "east_canal_fortress",
+      "bgm": "canal_fortress_theme",
+      "text": "恨みっこなしだぜ、レン、ミレイユ。共和国が契約した以上、俺は部下を食わせるために矢を射る。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "cold",
+      "bg": "east_canal_fortress",
+      "bgm": "canal_fortress_theme",
+      "text": "理想で日当は出ない。今ここで仕事を放り出せば、俺の狙撃隊の家族が路頭に迷うってワケだ。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "angry",
+      "bg": "east_canal_fortress",
+      "bgm": "canal_fortress_theme",
+      "text": "金のために無辜の民を焼く兵器を通すというのか！ お前の矢はそんなものに仕えるためのものか！"
+    },
+    {
+      "speaker": "killian",
+      "expression": "bitter",
+      "bg": "east_canal_fortress",
+      "bgm": "canal_fortress_theme",
+      "text": "命懸けの英雄ごっこは王国さんと連邦さんに任せるよ。――狙撃隊、バリスタ配置！ 橋を封鎖しろ！"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "east_canal_fortress",
+      "bgm": "canal_fortress_theme",
+      "text": "キリアンは本心から商会に忠誠を誓っているわけじゃない。損得の算盤が崩れれば動くはずだ。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "resolve",
+      "bg": "east_canal_fortress",
+      "bgm": "canal_fortress_theme",
+      "text": "はい！ 輸送船を焼かずに足止めして、この契約が割に合わないと突きつけてみせます！"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "east_canal_fortress",
+      "bgm": "canal_fortress_theme",
+      "text": "バリスタの射線と跳ね橋に気をつけろ。輸送船を無力化し、キリアンへ近づくぞ。――前進！"
     }
   ]
 }
