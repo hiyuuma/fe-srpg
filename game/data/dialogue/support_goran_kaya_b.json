@@ -1,0 +1,132 @@
+{
+  "id": "support_goran_kaya_b",
+  "title": "支援B：ゴラン × カヤ『拳の誇り、嘘の値段』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "winter_tension",
+      "text": "霧の立ち込めた夜の中庭。校門脇から戻ってきたカヤの行く手を、ゴランが腕を組んで塞いだ。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "stern",
+      "bg": "academy_courtyard",
+      "bgm": "winter_tension",
+      "text": "おい、カヤ。さっき校門の裏で誰と話してた。あの黒マント、カレヴ帝国の密使じゃねぇのか？"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "smirk",
+      "bg": "academy_courtyard",
+      "bgm": "winter_tension",
+      "text": "おっと、デカブツにしちゃ目がいいじゃん。ただの古い知り合いと、故郷の噂話をしてただけだよ。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "angry",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "誤魔化すな！ てめぇ、ダリオン評議会から何を命じられてる。帝国と裏で手を組む気か！？"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "cold",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "……へぇ、もしそうだと言ったらどうするわけ？ その斧であたしの首でも刎ねるつもり？"
+    },
+    {
+      "speaker": "goran",
+      "expression": "angry",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "馬鹿野郎！ 大戦でダリオンを焦土にしたのはどこのどいつだ！ 帝国に尻尾振って誇りが立つかよ！"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "bitter",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "……やれやれ、これだから熱血バカは嫌なんだよ。ゴラン、綺麗な誇りでダリオンの子どもは食えるの？"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "cold",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "次の戦が始まれば、ダリオンは真っ先に踏み潰される。拳を振るったって勝てるわけないじゃん。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "stern",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "だからって嘘と密約で自由を買い取る気か！？ 大国が約束を守るもんか、利用されて捨てられるだけだ！"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "serious",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "分かってて札を切るんだよ！ 帝国だろうが共和国だろうが、弱みを握って独立の証文を引き出す。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "bitter",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "あたしが悪者になって手を汚して、それで故郷が生き残れるなら安い取引さ。あんたには関係ないでしょ。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "angry",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "関係なくねぇよ！ 同じ荒野で育ったダチが、一人で泥沼へ潜っていくのを黙って見てられるか！"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "……っ。やめてよ、そんな顔しないで。あんたまで面倒なことを言い出したら、あたしがやりにくくなる。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "serious",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "カヤ、お前が間違った道へ突っ込んだら――俺が何をしてでも目を覚まさせてやるからな。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "cold",
+      "bg": "academy_courtyard",
+      "bgm": "winter_tension",
+      "text": "ふっ、お断りだね。そのときが来たら、あたしは容赦なくあんたの懐に短剣を突き立てるよ。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "bitter",
+      "bg": "academy_courtyard",
+      "bgm": "winter_tension",
+      "text": "……上等だ。てめぇが本当に俺を刺せるもんなら、いつでもやってみやがれ。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "bitter",
+      "bg": "academy_courtyard",
+      "bgm": "winter_tension",
+      "text": "……ほんと、不器用なデカブツだね。あんたはそのまま、大鍋の前で笑ってればいいのに。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "winter_tension",
+      "text": "カヤはフードを深く被り直し、霧の向こうへ音もなく姿を消した。ゴランは握った拳を解けなかった。"
+    }
+  ]
+}

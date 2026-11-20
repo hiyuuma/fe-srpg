@@ -1,0 +1,160 @@
+{
+  "id": "support_goran_kaya_a",
+  "title": "支援A：ゴラン × カヤ『荒野の鍋と明日の約束』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "darion_rock_camp",
+      "bgm": "camp_night_quiet",
+      "text": "ダリオン荒野の岩陰野営地。焚き火の匂いが漂う夜、大鍋をかき混ぜるゴランの隣にカヤが座った。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "bitter",
+      "bg": "darion_rock_camp",
+      "bgm": "camp_night_quiet",
+      "text": "……あーあ。結局、あたしが五年かけて切った札は全部ハズレ。帝国の使い捨てだったってわけさ。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "calm",
+      "bg": "darion_rock_camp",
+      "bgm": "camp_night_quiet",
+      "text": "ほら、黙って食え。いつまでも辛気臭いツラしてんじゃねぇよ、チビ。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "darion_rock_camp",
+      "bgm": "camp_night_quiet",
+      "text": "ゴランが差し出した木椀には、湯気を立てる濃いシチューが縁までなみなみと注がれていた。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "surprised",
+      "bg": "darion_rock_camp",
+      "bgm": "camp_night_quiet",
+      "text": "……あれ。五年前と同じ匂いだ。干し肉も芋も少ないはずなのに、どうやって作ったのさ。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "grin",
+      "bg": "darion_rock_camp",
+      "bgm": "camp_night_quiet",
+      "text": "荒野の野草を煮込んで味を誤魔化したんだよ。……どうだ、見た目は最悪でも食えるだろ？"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "bitter",
+      "bg": "darion_rock_camp",
+      "bgm": "camp_night_quiet",
+      "text": "……うん、旨いよ。ねぇゴラン。枯れ谷の砦で、どうしてあたしを斬らなかったのさ。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "troubled",
+      "bg": "darion_rock_camp",
+      "bgm": "camp_night_quiet",
+      "text": "あんたに短剣を向けたし、ダリオンの仲間も危ない目に遭わせた。嫌われても仕方ないのに。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "stern",
+      "bg": "darion_rock_camp",
+      "bgm": "camp_night_quiet",
+      "text": "馬鹿野郎。てめぇが帝国と組んだのも、全部ダリオンを生かすためだったことくらい俺だって分かってた。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "calm",
+      "bg": "darion_rock_camp",
+      "bgm": "reunion_warmth",
+      "text": "俺はな、お前が一人で悪者を気取って、誰にも頼らずにくたばろうとしてるのが気に食わなかったんだ。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "surprised",
+      "bg": "darion_rock_camp",
+      "bgm": "reunion_warmth",
+      "text": "……っ。ほんと、デカブツのくせに変なところだけ勘が鋭いんだから。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "smile",
+      "bg": "darion_rock_camp",
+      "bgm": "reunion_warmth",
+      "text": "実はさ、五年前からずっと妬けてたのかもね。どんなに泥だらけでも真っ直ぐ立てるあんたが。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "troubled",
+      "bg": "darion_rock_camp",
+      "bgm": "reunion_warmth",
+      "text": "よせやい、急に殊勝なこと言うな。俺だってな、拳だけじゃダリオンを守れねぇと嫌ほど思い知った。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "resolve",
+      "bg": "darion_rock_camp",
+      "bgm": "reunion_warmth",
+      "text": "だから戦争が終わったら、一緒に故郷を立て直すぞ。力仕事と盾役は俺がやる。知恵と交渉はてめぇだ。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "surprised",
+      "bg": "darion_rock_camp",
+      "bgm": "reunion_warmth",
+      "text": "あたしが交渉役？ 元密偵で嘘つき呼ばわりされてる女に、そんな役目を任せていいわけ？"
+    },
+    {
+      "speaker": "goran",
+      "expression": "grin",
+      "bg": "darion_rock_camp",
+      "bgm": "reunion_warmth",
+      "text": "俺が後ろで斧を担いで睨んでりゃ、誰も文句は言わねぇよ。それに、ダリオン一番の目利きはてめぇだろ。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "laugh",
+      "bg": "darion_rock_camp",
+      "bgm": "reunion_warmth",
+      "text": "あはは、なんだよその乱暴な分業！ でも……悪くない取引じゃん、ゴラン。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "resolve",
+      "bg": "darion_rock_camp",
+      "bgm": "reunion_warmth",
+      "text": "今度こそ、誰にも踏み潰されないダリオンを作ろう。嘘じゃなく、あたしたちの力でさ。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "smile",
+      "bg": "darion_rock_camp",
+      "bgm": "reunion_warmth",
+      "text": "おう、約束だ。……そのためにも、明日の戦じゃ無茶して前に出すぎるなよ。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "grin",
+      "bg": "darion_rock_camp",
+      "bgm": "reunion_warmth",
+      "text": "そっちこそね、デカブツ！ ――あ、それよりシチュー、おかわり大盛りで頼むよ！"
+    },
+    {
+      "speaker": "goran",
+      "expression": "laugh",
+      "bg": "darion_rock_camp",
+      "bgm": "reunion_warmth",
+      "text": "ははっ、やっぱりてめぇはそうじゃなくちゃな！ ほら、鍋ごと食らいやがれ！"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "darion_rock_camp",
+      "bgm": "reunion_warmth",
+      "text": "荒野の冷たい風を岩陰が遮る。五年のすれ違いを溶かすように、大鍋の湯気が夜空へ昇っていった。"
+    }
+  ]
+}

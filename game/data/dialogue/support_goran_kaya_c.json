@@ -1,0 +1,111 @@
+{
+  "id": "support_goran_kaya_c",
+  "title": "支援C：ゴラン × カヤ『大鍋シチューと盗み食い』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "夕方の士官学校・中庭。焚き火台に大鍋を掛けたゴランの背後に、カヤが音もなく忍び寄った。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "smirk",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "おっと、いい匂いじゃん。……へぇ、今日は干し肉と根菜のダリオン風シチューってわけさ。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "angry",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "おいチビ！ また鍋のフタ勝手に開けやがったな！ 木杓子ごとぶっ飛ばすぞてめぇ！"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "laugh",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "あはは、バレたか。毒見だよデカブツ。誰かが怪しい薬でも混ぜてたら大変でしょ？"
+    },
+    {
+      "speaker": "goran",
+      "expression": "stern",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "誰が自分の飯に毒を盛るか！ それに、さっきからもう三口目だろが、ふざけんな！"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "grin",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "んー、ゴランのシチューって見た目は最悪だけど、味は悪くないんだよね。塩加減がちょうどいい。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "っ、見た目は余計だ！ べ、別にお前らのために煮込んだんじゃねぇ、余った肉が腐るからだ！"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "smirk",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "はいはい、照れ隠しは分かったから。ねえゴラン、どうせ余ってるなら一杯よそってよ。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "bitter",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "チッ、面倒くせぇな……。ほら、椀を出せ。どうせ昼もろくに食ってねぇんだろ、お前。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "おっと、よく見てるじゃんデカブツ。甘いお菓子ばっかり摘まんでたの、バレてた？"
+    },
+    {
+      "speaker": "goran",
+      "expression": "stern",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "当たり前だ、そんな小枝みたいな腕で短剣が振れるかよ。ほれ、肉と芋を多めに入れといた。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "わっ、太っ腹！ ……あちっ、うまっ。なんだかダリオンの砦で食べてた飯を思い出すね。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "ふん、食堂の上品なスープより、こっちの方が腹に溜まるだろ。ゆっくり食え。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "grin",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "ごちそうさま！ ……あ、ゴラン、おかわり大盛りで頼める？ まだ半分くらい残ってるじゃん！"
+    },
+    {
+      "speaker": "goran",
+      "expression": "angry",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "食いすぎだチビ！ 他の連中の分がなくなるだろが！ ……まったく、調子のいい奴だぜ。"
+    }
+  ]
+}
