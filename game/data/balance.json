@@ -1,21 +1,136 @@
 {
   "terrain": {
-    "plain":    {"name": "平地", "move": 1,  "fly_move": 1, "def": 0, "avo": 0,  "heal": 0},
-    "forest":   {"name": "林",   "move": 2,  "fly_move": 1, "def": 1, "avo": 20, "heal": 0},
-    "fort":     {"name": "砦",   "move": 1,  "fly_move": 1, "def": 2, "avo": 20, "heal": 2},
-    "mountain": {"name": "山",   "move": 3,  "fly_move": 1, "def": 1, "avo": 30, "heal": 0},
-    "river":    {"name": "川",   "move": 99, "fly_move": 1, "def": 0, "avo": 0,  "heal": 0},
-    "bridge":   {"name": "橋",   "move": 1,  "fly_move": 1, "def": 0, "avo": 0,  "heal": 0},
-    "wall":     {"name": "壁",   "move": 99, "fly_move": 99,"def": 0, "avo": 0,  "heal": 0},
-    "floor":    {"name": "床",   "move": 1,  "fly_move": 1, "def": 0, "avo": 0,  "heal": 0},
-    "cliff":    {"name": "崖",   "move": 99, "fly_move": 1, "def": 0, "avo": 10, "heal": 0}
+    "plain": {
+      "name": "平地",
+      "move": 1,
+      "fly_move": 1,
+      "def": 0,
+      "avo": 0,
+      "heal": 0
+    },
+    "forest": {
+      "name": "林",
+      "move": 2,
+      "fly_move": 1,
+      "def": 1,
+      "avo": 20,
+      "heal": 0
+    },
+    "fort": {
+      "name": "砦",
+      "move": 1,
+      "fly_move": 1,
+      "def": 2,
+      "avo": 20,
+      "heal": 2
+    },
+    "mountain": {
+      "name": "山",
+      "move": 3,
+      "fly_move": 1,
+      "def": 1,
+      "avo": 30,
+      "heal": 0
+    },
+    "river": {
+      "name": "川",
+      "move": 99,
+      "fly_move": 1,
+      "def": 0,
+      "avo": 0,
+      "heal": 0
+    },
+    "bridge": {
+      "name": "橋",
+      "move": 1,
+      "fly_move": 1,
+      "def": 0,
+      "avo": 0,
+      "heal": 0
+    },
+    "wall": {
+      "name": "壁",
+      "move": 99,
+      "fly_move": 99,
+      "def": 0,
+      "avo": 0,
+      "heal": 0
+    },
+    "floor": {
+      "name": "床",
+      "move": 1,
+      "fly_move": 1,
+      "def": 0,
+      "avo": 0,
+      "heal": 0
+    },
+    "cliff": {
+      "name": "崖",
+      "move": 99,
+      "fly_move": 1,
+      "def": 0,
+      "avo": 10,
+      "heal": 0
+    },
+    "sand": {
+      "name": "砂地",
+      "move": 2,
+      "fly_move": 1,
+      "def": 0,
+      "avo": 0,
+      "heal": 0
+    },
+    "rubble": {
+      "name": "瓦礫",
+      "move": 2,
+      "fly_move": 1,
+      "def": 1,
+      "avo": 10,
+      "heal": 0
+    },
+    "canal": {
+      "name": "運河",
+      "move": 99,
+      "fly_move": 1,
+      "def": 0,
+      "avo": 0,
+      "heal": 0
+    },
+    "gate": {
+      "name": "門",
+      "move": 1,
+      "fly_move": 1,
+      "def": 1,
+      "avo": 10,
+      "heal": 0
+    },
+    "throne": {
+      "name": "玉座",
+      "move": 1,
+      "fly_move": 1,
+      "def": 3,
+      "avo": 20,
+      "heal": 2
+    }
   },
   "combat": {
     "triangle_hit": 15,
     "triangle_dmg": 1,
-    "phys_triangle": {"sword": "axe", "axe": "lance", "lance": "sword"},
-    "magic_triangle": {"anima": "light", "light": "dark", "dark": "anima"},
-    "neutral_types": ["bow", "dagger", "staff"],
+    "phys_triangle": {
+      "sword": "axe",
+      "axe": "lance",
+      "lance": "sword"
+    },
+    "magic_triangle": {
+      "anima": "light",
+      "light": "dark",
+      "dark": "anima"
+    },
+    "neutral_types": [
+      "bow",
+      "dagger",
+      "staff"
+    ],
     "hit_skl_mult": 2,
     "hit_lck_div": 2,
     "avo_spd_mult": 2,
@@ -26,19 +141,247 @@
     "min_damage": 0
   },
   "weapons": {
-    "iron_sword": {"name": "鉄の剣",   "type": "sword",  "might": 5, "hit": 90, "crit": 0,  "rng_min": 1, "rng_max": 1, "magic": false},
-    "iron_lance": {"name": "鉄の槍",   "type": "lance",  "might": 6, "hit": 80, "crit": 0,  "rng_min": 1, "rng_max": 1, "magic": false},
-    "iron_axe":   {"name": "鉄の斧",   "type": "axe",    "might": 7, "hit": 70, "crit": 0,  "rng_min": 1, "rng_max": 1, "magic": false},
-    "iron_bow":   {"name": "鉄の弓",   "type": "bow",    "might": 5, "hit": 85, "crit": 0,  "rng_min": 2, "rng_max": 2, "magic": false},
-    "iron_dagger":{"name": "鉄の短剣", "type": "dagger", "might": 4, "hit": 95, "crit": 0,  "rng_min": 1, "rng_max": 2, "magic": false},
-    "anima_tome": {"name": "導晶の理", "type": "anima",  "might": 5, "hit": 90, "crit": 0,  "rng_min": 1, "rng_max": 2, "magic": true},
-    "light_tome": {"name": "光の魔道", "type": "light",  "might": 4, "hit": 95, "crit": 0,  "rng_min": 1, "rng_max": 2, "magic": true},
-    "dark_tome":  {"name": "闇の魔道", "type": "dark",   "might": 7, "hit": 75, "crit": 0,  "rng_min": 1, "rng_max": 2, "magic": true},
-    "heal_staff": {"name": "癒しの杖", "type": "staff",  "might": 0, "hit": 0,  "crit": 0,  "rng_min": 1, "rng_max": 1, "magic": true, "heal": 10},
-    "steel_sword": {"name": "鋼の剣",  "type": "sword",  "might": 8, "hit": 80, "crit": 0,  "rng_min": 1, "rng_max": 1, "magic": false},
-    "steel_lance": {"name": "鋼の槍",  "type": "lance",  "might": 9, "hit": 70, "crit": 0,  "rng_min": 1, "rng_max": 1, "magic": false},
-    "steel_axe":   {"name": "鋼の斧",  "type": "axe",    "might": 10,"hit": 60, "crit": 0,  "rng_min": 1, "rng_max": 1, "magic": false},
-    "steel_bow":   {"name": "鋼の弓",  "type": "bow",    "might": 8, "hit": 75, "crit": 0,  "rng_min": 2, "rng_max": 2, "magic": false}
+    "iron_sword": {
+      "name": "鉄の剣",
+      "type": "sword",
+      "might": 5,
+      "hit": 90,
+      "crit": 0,
+      "rng_min": 1,
+      "rng_max": 1,
+      "magic": false
+    },
+    "iron_lance": {
+      "name": "鉄の槍",
+      "type": "lance",
+      "might": 6,
+      "hit": 80,
+      "crit": 0,
+      "rng_min": 1,
+      "rng_max": 1,
+      "magic": false
+    },
+    "iron_axe": {
+      "name": "鉄の斧",
+      "type": "axe",
+      "might": 7,
+      "hit": 70,
+      "crit": 0,
+      "rng_min": 1,
+      "rng_max": 1,
+      "magic": false
+    },
+    "iron_bow": {
+      "name": "鉄の弓",
+      "type": "bow",
+      "might": 5,
+      "hit": 85,
+      "crit": 0,
+      "rng_min": 2,
+      "rng_max": 2,
+      "magic": false
+    },
+    "iron_dagger": {
+      "name": "鉄の短剣",
+      "type": "dagger",
+      "might": 4,
+      "hit": 95,
+      "crit": 0,
+      "rng_min": 1,
+      "rng_max": 2,
+      "magic": false
+    },
+    "anima_tome": {
+      "name": "導晶の理",
+      "type": "anima",
+      "might": 5,
+      "hit": 90,
+      "crit": 0,
+      "rng_min": 1,
+      "rng_max": 2,
+      "magic": true
+    },
+    "light_tome": {
+      "name": "光の魔道",
+      "type": "light",
+      "might": 4,
+      "hit": 95,
+      "crit": 0,
+      "rng_min": 1,
+      "rng_max": 2,
+      "magic": true
+    },
+    "dark_tome": {
+      "name": "闇の魔道",
+      "type": "dark",
+      "might": 7,
+      "hit": 75,
+      "crit": 0,
+      "rng_min": 1,
+      "rng_max": 2,
+      "magic": true
+    },
+    "heal_staff": {
+      "name": "癒しの杖",
+      "type": "staff",
+      "might": 0,
+      "hit": 0,
+      "crit": 0,
+      "rng_min": 1,
+      "rng_max": 1,
+      "magic": true,
+      "heal": 10
+    },
+    "steel_sword": {
+      "name": "鋼の剣",
+      "type": "sword",
+      "might": 8,
+      "hit": 80,
+      "crit": 0,
+      "rng_min": 1,
+      "rng_max": 1,
+      "magic": false
+    },
+    "steel_lance": {
+      "name": "鋼の槍",
+      "type": "lance",
+      "might": 9,
+      "hit": 70,
+      "crit": 0,
+      "rng_min": 1,
+      "rng_max": 1,
+      "magic": false
+    },
+    "steel_axe": {
+      "name": "鋼の斧",
+      "type": "axe",
+      "might": 10,
+      "hit": 60,
+      "crit": 0,
+      "rng_min": 1,
+      "rng_max": 1,
+      "magic": false
+    },
+    "steel_bow": {
+      "name": "鋼の弓",
+      "type": "bow",
+      "might": 8,
+      "hit": 75,
+      "crit": 0,
+      "rng_min": 2,
+      "rng_max": 2,
+      "magic": false
+    },
+    "silver_sword": {
+      "name": "銀の剣",
+      "type": "sword",
+      "might": 10,
+      "hit": 82,
+      "crit": 0,
+      "rng_min": 1,
+      "rng_max": 1,
+      "magic": false
+    },
+    "silver_lance": {
+      "name": "銀の槍",
+      "type": "lance",
+      "might": 11,
+      "hit": 78,
+      "crit": 0,
+      "rng_min": 1,
+      "rng_max": 1,
+      "magic": false
+    },
+    "silver_axe": {
+      "name": "銀の斧",
+      "type": "axe",
+      "might": 12,
+      "hit": 65,
+      "crit": 0,
+      "rng_min": 1,
+      "rng_max": 1,
+      "magic": false
+    },
+    "silver_bow": {
+      "name": "銀の弓",
+      "type": "bow",
+      "might": 10,
+      "hit": 78,
+      "crit": 0,
+      "rng_min": 2,
+      "rng_max": 2,
+      "magic": false
+    },
+    "long_bow": {
+      "name": "長弓",
+      "type": "bow",
+      "might": 6,
+      "hit": 72,
+      "crit": 0,
+      "rng_min": 2,
+      "rng_max": 3,
+      "magic": false
+    },
+    "ballista": {
+      "name": "魔導砲台",
+      "type": "bow",
+      "might": 15,
+      "hit": 60,
+      "crit": 0,
+      "rng_min": 3,
+      "rng_max": 6,
+      "magic": false
+    },
+    "black_iron_axe": {
+      "name": "黒鉄の戦斧",
+      "type": "axe",
+      "might": 14,
+      "hit": 72,
+      "crit": 5,
+      "rng_min": 1,
+      "rng_max": 1,
+      "magic": false
+    },
+    "regalia_lance": {
+      "name": "覇槍カレヴ",
+      "type": "lance",
+      "might": 15,
+      "hit": 85,
+      "crit": 5,
+      "rng_min": 1,
+      "rng_max": 1,
+      "magic": false
+    },
+    "wind_cutter": {
+      "name": "風切りの弓",
+      "type": "bow",
+      "might": 11,
+      "hit": 85,
+      "crit": 5,
+      "rng_min": 2,
+      "rng_max": 3,
+      "magic": false
+    },
+    "shadow_dagger": {
+      "name": "影縫いの短剣",
+      "type": "dagger",
+      "might": 8,
+      "hit": 90,
+      "crit": 10,
+      "rng_min": 1,
+      "rng_max": 2,
+      "magic": false
+    },
+    "command_blade": {
+      "name": "隊長の剣",
+      "type": "sword",
+      "might": 12,
+      "hit": 80,
+      "crit": 0,
+      "rng_min": 1,
+      "rng_max": 1,
+      "magic": false
+    }
   },
   "growth": {
     "mode": "random",
@@ -52,7 +395,11 @@
     "points_per_adjacent_turn": 3,
     "points_per_combat_together": 2,
     "points_per_base_talk": 8,
-    "thresholds": {"C": 20, "B": 60, "A": 120},
+    "thresholds": {
+      "C": 20,
+      "B": 60,
+      "A": 120
+    },
     "max_rank_academy": "B",
     "a_requires_war_phase": true
   },
@@ -68,44 +415,280 @@
     "war_level_cap": 20
   },
   "classes": {
-    "cadet":        {"name": "士官候補生", "tier": "base", "mov": 5, "promotes_to": ["officer_sword", "officer_lance"]},
-    "guard_cadet":  {"name": "近衛候補生", "tier": "base", "mov": 5, "promotes_to": ["royal_guard", "lancer"]},
-    "light_knight": {"name": "軽騎士",     "tier": "base", "mov": 7, "promotes_to": ["heavy_lancer", "tactician_knight"]},
-    "hunter":       {"name": "猟兵",       "tier": "base", "mov": 5, "promotes_to": ["sniper", "ranger"]},
-    "mage":         {"name": "導晶術師",   "tier": "base", "mov": 5, "promotes_to": ["tactician_mage", "sage"]},
-    "cleric":       {"name": "救護僧侶",   "tier": "base", "mov": 5, "promotes_to": ["field_medic", "bishop"]},
-    "pegasus":      {"name": "天馬騎士",   "tier": "base", "mov": 7, "flyer": true, "promotes_to": ["white_wing", "falcon"]},
-    "mercenary":    {"name": "斧傭兵",     "tier": "base", "mov": 5, "promotes_to": ["war_axer", "berserker"]},
-    "scout":        {"name": "斥候",       "tier": "base", "mov": 6, "promotes_to": ["spy_master", "assassin"]},
-    "wyvern_app":   {"name": "見習い竜騎士", "tier": "base", "mov": 6, "flyer": true, "promotes_to": ["black_iron_wyvern"]},
-    "instructor":   {"name": "指揮将校",   "tier": "base", "mov": 6, "promotes_to": []},
-
-    "officer_sword":   {"name": "白橋隊指揮官", "tier": "advanced", "mov": 6},
-    "royal_guard":     {"name": "帝国摂政皇女", "tier": "advanced", "mov": 6},
-    "heavy_lancer":    {"name": "重槍騎士",     "tier": "advanced", "mov": 7},
-    "tactician_knight":{"name": "戦術騎士",     "tier": "advanced", "mov": 7},
-    "sniper":          {"name": "狙撃隊長",     "tier": "advanced", "mov": 6},
-    "tactician_mage":  {"name": "戦術術師",     "tier": "advanced", "mov": 6},
-    "field_medic":     {"name": "野戦医官",     "tier": "advanced", "mov": 6},
-    "white_wing":      {"name": "白翼騎士長",   "tier": "advanced", "mov": 8, "flyer": true},
-    "war_axer":        {"name": "戦斧士",       "tier": "advanced", "mov": 6},
-    "spy_master":      {"name": "諜報頭領",     "tier": "advanced", "mov": 7},
-    "black_iron_wyvern":{"name": "黒鉄竜騎将",  "tier": "advanced", "mov": 8, "flyer": true},
-    "strategist":      {"name": "参謀",         "tier": "advanced", "mov": 6}
+    "cadet": {
+      "name": "士官候補生",
+      "tier": "base",
+      "mov": 5,
+      "promotes_to": [
+        "officer_sword",
+        "officer_lance"
+      ]
+    },
+    "guard_cadet": {
+      "name": "近衛候補生",
+      "tier": "base",
+      "mov": 5,
+      "promotes_to": [
+        "royal_guard",
+        "lancer"
+      ]
+    },
+    "light_knight": {
+      "name": "軽騎士",
+      "tier": "base",
+      "mov": 7,
+      "promotes_to": [
+        "heavy_lancer",
+        "tactician_knight"
+      ]
+    },
+    "hunter": {
+      "name": "猟兵",
+      "tier": "base",
+      "mov": 5,
+      "promotes_to": [
+        "sniper",
+        "ranger"
+      ]
+    },
+    "mage": {
+      "name": "導晶術師",
+      "tier": "base",
+      "mov": 5,
+      "promotes_to": [
+        "tactician_mage",
+        "sage"
+      ]
+    },
+    "cleric": {
+      "name": "救護僧侶",
+      "tier": "base",
+      "mov": 5,
+      "promotes_to": [
+        "field_medic",
+        "bishop"
+      ]
+    },
+    "pegasus": {
+      "name": "天馬騎士",
+      "tier": "base",
+      "mov": 7,
+      "flyer": true,
+      "promotes_to": [
+        "white_wing",
+        "falcon"
+      ]
+    },
+    "mercenary": {
+      "name": "斧傭兵",
+      "tier": "base",
+      "mov": 5,
+      "promotes_to": [
+        "war_axer",
+        "berserker"
+      ]
+    },
+    "scout": {
+      "name": "斥候",
+      "tier": "base",
+      "mov": 6,
+      "promotes_to": [
+        "spy_master",
+        "assassin"
+      ]
+    },
+    "wyvern_app": {
+      "name": "見習い竜騎士",
+      "tier": "base",
+      "mov": 6,
+      "flyer": true,
+      "promotes_to": [
+        "black_iron_wyvern"
+      ]
+    },
+    "instructor": {
+      "name": "指揮将校",
+      "tier": "base",
+      "mov": 6,
+      "promotes_to": []
+    },
+    "officer_sword": {
+      "name": "白橋隊指揮官",
+      "tier": "advanced",
+      "mov": 6
+    },
+    "royal_guard": {
+      "name": "帝国摂政皇女",
+      "tier": "advanced",
+      "mov": 6
+    },
+    "heavy_lancer": {
+      "name": "重槍騎士",
+      "tier": "advanced",
+      "mov": 7
+    },
+    "tactician_knight": {
+      "name": "戦術騎士",
+      "tier": "advanced",
+      "mov": 7
+    },
+    "sniper": {
+      "name": "狙撃隊長",
+      "tier": "advanced",
+      "mov": 6
+    },
+    "tactician_mage": {
+      "name": "戦術術師",
+      "tier": "advanced",
+      "mov": 6
+    },
+    "field_medic": {
+      "name": "野戦医官",
+      "tier": "advanced",
+      "mov": 6
+    },
+    "white_wing": {
+      "name": "白翼騎士長",
+      "tier": "advanced",
+      "mov": 8,
+      "flyer": true
+    },
+    "war_axer": {
+      "name": "戦斧士",
+      "tier": "advanced",
+      "mov": 6
+    },
+    "spy_master": {
+      "name": "諜報頭領",
+      "tier": "advanced",
+      "mov": 7
+    },
+    "black_iron_wyvern": {
+      "name": "黒鉄竜騎将",
+      "tier": "advanced",
+      "mov": 8,
+      "flyer": true
+    },
+    "strategist": {
+      "name": "参謀",
+      "tier": "advanced",
+      "mov": 6
+    },
+    "officer_lance": {
+      "name": "槍将校",
+      "tier": "advanced",
+      "mov": 6
+    },
+    "lancer": {
+      "name": "槍闘士",
+      "tier": "advanced",
+      "mov": 6
+    },
+    "ranger": {
+      "name": "弓騎兵",
+      "tier": "advanced",
+      "mov": 8
+    },
+    "sage": {
+      "name": "賢者",
+      "tier": "advanced",
+      "mov": 6
+    },
+    "bishop": {
+      "name": "司教",
+      "tier": "advanced",
+      "mov": 6
+    },
+    "falcon": {
+      "name": "隼騎士",
+      "tier": "advanced",
+      "mov": 8,
+      "flyer": true
+    },
+    "berserker": {
+      "name": "狂戦士",
+      "tier": "advanced",
+      "mov": 6
+    },
+    "assassin": {
+      "name": "暗殺者",
+      "tier": "advanced",
+      "mov": 7
+    },
+    "iron_guard": {
+      "name": "重歩兵",
+      "tier": "base",
+      "mov": 4,
+      "promotes_to": [
+        "general"
+      ]
+    },
+    "general": {
+      "name": "将軍",
+      "tier": "advanced",
+      "mov": 5
+    },
+    "wyvern_rider": {
+      "name": "竜騎兵",
+      "tier": "advanced",
+      "mov": 7,
+      "flyer": true
+    },
+    "balista_turret": {
+      "name": "砲台",
+      "tier": "advanced",
+      "mov": 0
+    }
   },
   "skills": {
-    "mixed_heart":      {"name": "混成の要",   "desc": "隣接する味方の出身国か兵種が自分と異なるとき、双方の命中+10・回避+5"},
-    "crown_pressure":   {"name": "帝冠の重圧", "desc": "自軍フェイズに自分から攻撃したとき攻撃+3。周囲2マスに味方がいないとさらに必殺+10"},
-    "vanguard_red":     {"name": "先陣の赤",   "desc": "味方より先に敵へ攻撃したターン、守備+3。ニクラスと隣接時はさらに回避+10"},
-    "cold_abacus":      {"name": "冷徹な算盤", "desc": "敵の攻撃範囲内に味方がいるとき命中+15。自分が反撃するとき被ダメージ-2"},
-    "measured_arrow":   {"name": "採算の矢",   "desc": "敵から反撃を受けない距離で攻撃したとき与ダメージ+3"},
-    "crystal_analysis": {"name": "導晶解析",   "desc": "戦闘した敵の魔防をターン終了まで-3。魔導系敵に対して命中+15"},
-    "styptic_hand":     {"name": "止血の手",   "desc": "杖で回復した味方のHPをさらに+4し、次の敵フェイズの被必殺率-10"},
-    "highland_tailwind":{"name": "高地の追い風","desc": "自分が山・林・崖などの特殊地形上にいるとき速さ+3・回避+10"},
-    "wilderness_grit":  {"name": "荒野の底力", "desc": "自分のHPが50%以下のとき攻撃+4・必殺+15"},
-    "shadow_eye":       {"name": "影の目利き", "desc": "敵がアイテム所持、または森・砦などの地形にいるとき回避+15・必殺+10"},
-    "veteran_eye":      {"name": "古強者の眼", "desc": "周囲2マスの味方の命中+10・回避+10"},
-    "black_iron_pride": {"name": "黒鉄の矜持", "desc": "自分のHPが満タンのとき攻撃+3・守備+3。特効ダメージを軽減"}
+    "mixed_heart": {
+      "name": "混成の要",
+      "desc": "隣接する味方の出身国か兵種が自分と異なるとき、双方の命中+10・回避+5"
+    },
+    "crown_pressure": {
+      "name": "帝冠の重圧",
+      "desc": "自軍フェイズに自分から攻撃したとき攻撃+3。周囲2マスに味方がいないとさらに必殺+10"
+    },
+    "vanguard_red": {
+      "name": "先陣の赤",
+      "desc": "味方より先に敵へ攻撃したターン、守備+3。ニクラスと隣接時はさらに回避+10"
+    },
+    "cold_abacus": {
+      "name": "冷徹な算盤",
+      "desc": "敵の攻撃範囲内に味方がいるとき命中+15。自分が反撃するとき被ダメージ-2"
+    },
+    "measured_arrow": {
+      "name": "採算の矢",
+      "desc": "敵から反撃を受けない距離で攻撃したとき与ダメージ+3"
+    },
+    "crystal_analysis": {
+      "name": "導晶解析",
+      "desc": "戦闘した敵の魔防をターン終了まで-3。魔導系敵に対して命中+15"
+    },
+    "styptic_hand": {
+      "name": "止血の手",
+      "desc": "杖で回復した味方のHPをさらに+4し、次の敵フェイズの被必殺率-10"
+    },
+    "highland_tailwind": {
+      "name": "高地の追い風",
+      "desc": "自分が山・林・崖などの特殊地形上にいるとき速さ+3・回避+10"
+    },
+    "wilderness_grit": {
+      "name": "荒野の底力",
+      "desc": "自分のHPが50%以下のとき攻撃+4・必殺+15"
+    },
+    "shadow_eye": {
+      "name": "影の目利き",
+      "desc": "敵がアイテム所持、または森・砦などの地形にいるとき回避+15・必殺+10"
+    },
+    "veteran_eye": {
+      "name": "古強者の眼",
+      "desc": "周囲2マスの味方の命中+10・回避+10"
+    },
+    "black_iron_pride": {
+      "name": "黒鉄の矜持",
+      "desc": "自分のHPが満タンのとき攻撃+3・守備+3。特効ダメージを軽減"
+    }
   },
   "meta": {
     "loss_mode_default": "classic",
