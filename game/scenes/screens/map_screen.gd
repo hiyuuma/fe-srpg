@@ -1,0 +1,334 @@
+extends Control
+## U02–U04, U07: tactical map + battle flow UI.
+
+const MapLoader = preload("res://src/ui/map_loader.gd")
+const CombatResolve = preload("res://src/ui/combat_resolve.gd")
+const Combat = preload("res://src/core/combat.gd")
+const EnemyAI = preload("res://src/core/enemy_ai.gd")
+const SaveSystem = preload("res://src/core/save_system.gd")
+
+enum ActionMode { SELECT, MOVE, ATTACK, FORECAST }
+
+var map_data: Dictionary
+var grid: MapGrid
+var units: Array = []
+var cbt: Combat
+var ai: EnemyAI
+var rng := RandomNumberGenerator.new()
+var turn_side: String = "player"
+var selected: Unit
+var mode: ActionMode = ActionMode.SELECT
+var move_cost_map: Dictionary = {}
+var path_preview: Array = []
+var forecast_data: Dictionary = {}
+var attack_target: Unit
+
+var board: Control
+var hud: Label
+var forecast_panel: PanelContainer
+var result_panel: PanelContainer
+
+func _ready() -> void:
+	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	rng.randomize()
+	var loaded := MapLoader.load_map(GameFlow.db, "res://data/maps/prologue_training.json")
+	map_data = loaded["meta"]
+	grid = loaded["grid"]
+	units = MapLoader.spawn_units(GameFlow.db, map_data)
+	cbt = Combat.new(GameFlow.db)
+	ai = EnemyAI.new(GameFlow.db)
+	_build_ui()
+	_begin_player_turn()
+
+func _build_ui() -> void:
+	var top := HBoxContainer.new()
+	top.set_anchors_and_offsets_preset(Control.PRESET_TOP_WIDE)
+	top.offset_bottom = 48
+	add_child(top)
+	hud = Label.new()
+	hud.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	top.add_child(hud)
+	_add_top_btn(top, "ステータス (U)", _open_status)
+	_add_top_btn(top, "巻き戻し", _rewind)
+	_add_top_btn(top, "設定", func():
+		add_child(preload("res://scenes/screens/settings_panel.gd").new()))
+	board = preload("res://scenes/screens/map_board.gd").new()
+	board.grid = grid
+	board.units = units
+	board.cursor = Vector2i(3, 6)
+	board.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	board.offset_top = 48
+	board.tile_clicked.connect(_on_tile)
+	add_child(board)
+	forecast_panel = _make_side_panel()
+	forecast_panel.visible = false
+	add_child(forecast_panel)
+	result_panel = _make_result_panel()
+	result_panel.visible = false
+	add_child(result_panel)
+	_update_hud()
+
+func _add_top_btn(parent: Node, text: String, cb: Callable) -> void:
+	var b := Button.new()
+	b.text = text
+	b.pressed.connect(cb)
+	parent.add_child(b)
+
+func _make_side_panel() -> PanelContainer:
+	var p := PanelContainer.new()
+	p.set_anchors_and_offsets_preset(Control.PRESET_CENTER_RIGHT)
+	p.offset_left = -320
+	p.offset_top = -200
+	p.offset_right = -16
+	p.offset_bottom = 200
+	var vb := VBoxContainer.new()
+	p.add_child(vb)
+	vb.set_meta("body", Label.new())
+	vb.add_child(vb.get_meta("body"))
+	var ok := Button.new()
+	ok.text = "攻撃実行"
+	ok.pressed.connect(_confirm_attack)
+	vb.add_child(ok)
+	var cancel := Button.new()
+	cancel.text = "やめる"
+	cancel.pressed.connect(_cancel_attack)
+	vb.add_child(cancel)
+	return p
+
+func _make_result_panel() -> PanelContainer:
+	var p := PanelContainer.new()
+	p.set_anchors_and_offsets_preset(Control.PRESET_CENTER)
+	p.offset_left = -200
+	p.offset_top = -80
+	p.offset_right = 200
+	p.offset_bottom = 80
+	var vb := VBoxContainer.new()
+	p.add_child(vb)
+	vb.set_meta("body", Label.new())
+	vb.add_child(vb.get_meta("body"))
+	var ok := Button.new()
+	ok.text = "OK"
+	ok.pressed.connect(func(): result_panel.visible = false)
+	vb.add_child(ok)
+	return p
+
+func _begin_player_turn() -> void:
+	turn_side = "player"
+	for u in units:
+		if u.faction == "player" and u.is_alive():
+			u.acted = false
+	GameFlow.store_turn_snapshot(units, {"turn_side": turn_side})
+	mode = ActionMode.SELECT
+	selected = null
+	move_cost_map = {}
+	path_preview = []
+	_refresh_board()
+	_update_hud()
+
+func _update_hud() -> void:
+	hud.text = "%s | フェーズ: %s | 巻き戻し残: %d" % [
+		map_data.get("title", "マップ"),
+		"味方" if turn_side == "player" else "敵",
+		GameFlow.rewinds_left,
+	]
+
+func _refresh_board() -> void:
+	board.units = units
+	board.move_range = move_cost_map
+	board.path_cells = path_preview
+	board.queue_redraw()
+
+func _on_tile(cell: Vector2i) -> void:
+	board.cursor = cell
+	if turn_side != "player":
+		return
+	match mode:
+		ActionMode.SELECT:
+			var u := _unit_at(cell)
+			if u and u.faction == "player" and not u.acted:
+				_select_unit(u)
+		ActionMode.MOVE:
+			if move_cost_map.has(cell) and selected:
+				path_preview = grid.find_path(selected.pos, cell, move_cost_map, selected.flyer, _enemy_block())
+				if not path_preview.is_empty():
+					_execute_move(path_preview)
+		ActionMode.ATTACK:
+			var tgt := _unit_at(cell)
+			if tgt and tgt.faction == "enemy" and selected and cbt.in_range(selected, tgt):
+				attack_target = tgt
+				_show_forecast(selected, tgt)
+		ActionMode.FORECAST:
+			pass
+	_refresh_board()
+
+func _select_unit(u: Unit) -> void:
+	selected = u
+	mode = ActionMode.MOVE
+	move_cost_map = grid.reachable_range(u.pos, u.mov(GameFlow.db), u.flyer, _enemy_block())
+	path_preview = []
+	_refresh_board()
+
+func _enemy_block() -> Dictionary:
+	var b := {}
+	for o in units:
+		if not o.is_alive():
+			continue
+		if o.faction == "enemy":
+			b[o.pos] = true
+	return b
+
+func _unit_at(p: Vector2i) -> Unit:
+	for u in units:
+		if u.is_alive() and u.pos == p:
+			return u
+	return null
+
+func _execute_move(path: Array) -> void:
+	if path.is_empty():
+		return
+	path_preview = path
+	_refresh_board()
+	var tween := create_tween()
+	for i in range(1, path.size()):
+		var step: Vector2i = path[i]
+		tween.tween_callback(_step_move.bind(step))
+		tween.tween_interval(0.06)
+	tween.tween_callback(_finish_move_after_path)
+
+func _step_move(p: Vector2i) -> void:
+	if selected:
+		selected.pos = p
+		board.queue_redraw()
+
+func _finish_move_after_path() -> void:
+	mode = ActionMode.ATTACK
+	move_cost_map = {}
+	path_preview = []
+	_refresh_board()
+
+func _show_forecast(att: Unit, def: Unit) -> void:
+	mode = ActionMode.FORECAST
+	forecast_data = cbt.forecast(att, def, grid)
+	forecast_panel.visible = true
+	var vb: VBoxContainer = forecast_panel.get_child(0)
+	var body: Label = vb.get_meta("body")
+	var fa: Dictionary = forecast_data["attacker"]
+	var lines := "戦闘予測\n与ダメ: %d  命中: %d%%  必殺: %d%%" % [fa["dmg"], fa["hit"], fa["crit"]]
+	if fa["attacks"] > 1:
+		lines += "\n追撃あり"
+	if forecast_data.get("defender"):
+		var fd: Dictionary = forecast_data["defender"]
+		lines += "\n反撃 与ダメ: %d  命中: %d%%" % [fd["dmg"], fd["hit"]]
+	else:
+		lines += "\n反撃なし"
+	body.text = lines
+
+func _confirm_attack() -> void:
+	if selected == null or attack_target == null:
+		return
+	var before_hp := {"att": selected.hp, "def": attack_target.hp}
+	var res: Dictionary = CombatResolve.resolve_round(cbt, selected, attack_target, grid, rng)
+	forecast_panel.visible = false
+	selected.acted = true
+	_check_deaths()
+	var body: Label = result_panel.get_child(0).get_meta("body")
+	body.text = "戦闘結果\nHP %d→%d / %d→%d" % [
+		before_hp["att"], selected.hp, before_hp["def"], attack_target.hp]
+	result_panel.visible = true
+	mode = ActionMode.SELECT
+	selected = null
+	attack_target = null
+	_refresh_board()
+	if _check_victory():
+		return
+	if _all_player_acted():
+		_enemy_phase()
+
+func _cancel_attack() -> void:
+	forecast_panel.visible = false
+	mode = ActionMode.ATTACK
+	attack_target = null
+
+func _all_player_acted() -> bool:
+	for u in units:
+		if u.faction == "player" and u.is_alive() and not u.acted:
+			return false
+	return true
+
+func _enemy_phase() -> void:
+	turn_side = "enemy"
+	_update_hud()
+	await get_tree().create_timer(0.3).timeout
+	for u in units:
+		if u.faction != "enemy" or not u.is_alive():
+			continue
+		var act: Dictionary = ai.decide(u, grid, units)
+		if act["action"] == "move" and act["dest"] != u.pos:
+			u.pos = act["dest"]
+			board.queue_redraw()
+			await get_tree().create_timer(0.15).timeout
+		elif act["action"] == "attack" and act["target"]:
+			CombatResolve.resolve_round(cbt, u, act["target"], grid, rng)
+			board.queue_redraw()
+			_check_deaths()
+			if _check_victory():
+				return
+			await get_tree().create_timer(0.2).timeout
+	_begin_player_turn()
+
+func _check_deaths() -> void:
+	for u in units:
+		if u.hp <= 0:
+			u.alive = false
+			u.hp = 0
+		if not u.is_alive() and u.faction == "player":
+			var sig := GameFlow.handle_unit_death(u)
+			if sig == "lost":
+				hud.text = "ロスト（クラシック）— タイトルで再開してください"
+			elif sig == "retreat":
+				hud.text = "撤退（カジュアル）"
+
+func _check_victory() -> bool:
+	var enemies := false
+	for u in units:
+		if u.faction == "enemy" and u.is_alive():
+			enemies = true
+			break
+	if not enemies:
+		hud.text = "演習クリア！ 拠点へ"
+		GameFlow.store_turn_snapshot(units)
+		get_tree().create_timer(0.8).timeout.connect(func(): GameFlow.on_map_victory())
+		return true
+	return false
+
+func _open_status() -> void:
+	var u := selected if selected else _first_player_alive()
+	if u:
+		var panel := preload("res://scenes/screens/status_panel.gd").new(u)
+		add_child(panel)
+		panel.popup_centered()
+
+func _first_player_alive() -> Unit:
+	for u in units:
+		if u.faction == "player" and u.is_alive():
+			return u
+	return null
+
+func _rewind() -> void:
+	var snap: Dictionary = GameFlow.rewind_turn()
+	if snap.is_empty():
+		hud.text = "巻き戻せません"
+		return
+	units = SaveSystem.units_from_state(snap)
+	GameFlow.support.from_dict(snap.get("supports", {}))
+	_begin_player_turn()
+
+func _unhandled_input(event: InputEvent) -> void:
+	if event is InputEventKey and event.pressed and event.keycode == KEY_U:
+		_open_status()
+	if event.is_action_pressed("ui_cancel"):
+		mode = ActionMode.SELECT
+		move_cost_map = {}
+		path_preview = []
+		forecast_panel.visible = false
+		_refresh_board()

@@ -1,0 +1,30 @@
+{
+  "id": "prologue_training",
+  "title": "北演習場",
+  "width": 14,
+  "height": 10,
+  "tiles": [
+    "plain","plain","plain","plain","forest","plain","plain","plain","plain","plain","plain","plain","plain","plain",
+    "plain","plain","floor","floor","plain","plain","river","river","river","plain","plain","forest","plain","plain",
+    "plain","floor","floor","floor","plain","bridge","bridge","bridge","plain","plain","plain","plain","plain","plain",
+    "plain","plain","plain","plain","plain","plain","plain","plain","plain","fort","plain","plain","plain","plain",
+    "forest","plain","plain","plain","plain","plain","plain","plain","plain","plain","plain","mountain","mountain","plain",
+    "plain","plain","plain","plain","plain","plain","plain","plain","plain","plain","plain","mountain","cliff","plain",
+    "plain","plain","plain","plain","plain","plain","plain","plain","plain","plain","plain","plain","plain","plain",
+    "plain","wall","wall","plain","plain","plain","plain","plain","plain","forest","plain","plain","plain","plain",
+    "plain","wall","wall","plain","plain","plain","plain","plain","plain","plain","plain","plain","plain","plain",
+    "plain","plain","plain","plain","plain","plain","plain","plain","plain","plain","plain","plain","plain","plain"
+  ],
+  "player_spawns": [
+    {"id": "ren", "x": 2, "y": 6},
+    {"id": "dirk", "x": 3, "y": 7},
+    {"id": "goran", "x": 2, "y": 8},
+    {"id": "killian", "x": 1, "y": 7}
+  ],
+  "enemy_spawns": [
+    {"id": "lydia", "x": 10, "y": 3, "boss": true},
+    {"id": "severina", "x": 11, "y": 4},
+    {"id": "emile", "x": 9, "y": 5}
+  ],
+  "victory": "defeat_all"
+}

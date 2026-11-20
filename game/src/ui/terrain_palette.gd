@@ -1,0 +1,38 @@
+extends RefCounted
+## Terrain colors / simple patterns for map rendering (9 types from balance.json).
+
+const COLORS := {
+	"plain": Color(0.45, 0.62, 0.38),
+	"forest": Color(0.22, 0.48, 0.28),
+	"fort": Color(0.55, 0.52, 0.42),
+	"mountain": Color(0.5, 0.48, 0.52),
+	"river": Color(0.25, 0.45, 0.75),
+	"bridge": Color(0.6, 0.5, 0.35),
+	"wall": Color(0.35, 0.35, 0.38),
+	"floor": Color(0.72, 0.68, 0.62),
+	"cliff": Color(0.42, 0.4, 0.45),
+}
+
+static func color_for(id: String) -> Color:
+	return COLORS.get(id, Color.GRAY)
+
+static func draw_tile(canvas: CanvasItem, rect: Rect2, id: String) -> void:
+	var col := color_for(id)
+	canvas.draw_rect(rect, col)
+	canvas.draw_rect(rect, Color(0, 0, 0, 0.15), false, 1.0)
+	match id:
+		"forest":
+			canvas.draw_circle(rect.position + rect.size * 0.35, rect.size.x * 0.12, col.lightened(0.15))
+			canvas.draw_circle(rect.position + rect.size * 0.65, rect.size.x * 0.1, col.darkened(0.1))
+		"river", "bridge":
+			canvas.draw_line(rect.position, rect.end, col.lightened(0.2), 2.0)
+		"mountain":
+			var c := rect.get_center()
+			canvas.draw_colored_polygon(
+				PackedVector2Array([c + Vector2(0, -rect.size.y * 0.3), c + Vector2(-rect.size.x * 0.25, rect.size.y * 0.2), c + Vector2(rect.size.x * 0.25, rect.size.y * 0.2)]),
+				col.lightened(0.12)
+			)
+		"fort":
+			canvas.draw_rect(rect.grow(-rect.size.x * 0.25), col.darkened(0.15))
+		_:
+			pass

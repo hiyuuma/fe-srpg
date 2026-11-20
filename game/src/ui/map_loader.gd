@@ -1,0 +1,35 @@
+extends RefCounted
+
+const MapGrid = preload("res://src/core/map_grid.gd")
+
+static func load_map(db: DataDB, path: String) -> Dictionary:
+	var f := FileAccess.open(path, FileAccess.READ)
+	assert(f != null, "cannot open map " + path)
+	var data: Dictionary = JSON.parse_string(f.get_as_text())
+	var w: int = int(data["width"])
+	var h: int = int(data["height"])
+	var grid := MapGrid.new(db, w, h)
+	var tiles: Array = data["tiles"]
+	for y in h:
+		for x in w:
+			grid.set_terrain(Vector2i(x, y), str(tiles[y * w + x]))
+	return {"meta": data, "grid": grid}
+
+static func spawn_units(db: DataDB, data: Dictionary) -> Array:
+	var units: Array = []
+	for sp in data.get("player_spawns", []):
+		units.append(_spawn_one(db, sp, "player"))
+	for sp in data.get("enemy_spawns", []):
+		var u = _spawn_one(db, sp, "enemy")
+		u.is_boss = sp.get("boss", false)
+		units.append(u)
+	return units
+
+static func _spawn_one(db: DataDB, sp: Dictionary, faction: String) -> Unit:
+	var id: String = sp["id"]
+	var def: Dictionary = db.char_def(id)
+	var cls: Dictionary = db.class_def(def["academy_class"])
+	var u := Unit.from_char_def(id, def, cls)
+	u.faction = faction
+	u.pos = Vector2i(int(sp["x"]), int(sp["y"]))
+	return u
