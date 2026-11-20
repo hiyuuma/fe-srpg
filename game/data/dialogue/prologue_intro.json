@@ -1,0 +1,45 @@
+{
+  "id": "prologue_intro",
+  "title": "序章『境界の教室』導入",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "大陸暦842年4月。中立都市ルヴェンの士官学校に、五国から新入生が集う。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "stern",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "……特待生、と言ったな。ルヴェンの平民がどれほどのものか、まずは背後を預けられるかどうかで見極めさせてもらう。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "grin",
+      "bg": "academy_courtyard",
+      "text": "へっ、帝国の姫さんがずいぶんご立派な口上だな。こっちは貴族様のお守りをするつもりはねぇよ。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "angry",
+      "bg": "academy_courtyard",
+      "text": "おい、口を慎め！ 相手はカレヴの――"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "drill_theme",
+      "text": "そこまでだ、第七班。ここでは爵位も国境も校門の外に置いてこい。……特待生レン、お前がこの班の仮指揮官だ。全員を動かして、私から一本取ってみせろ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "academy_courtyard",
+      "text": "了解しました、教官。――みんな、一度だけ俺の合図に合わせてくれ。"
+    }
+  ]
+}
