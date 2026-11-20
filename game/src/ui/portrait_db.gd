@@ -14,7 +14,7 @@ const BUST := {
 	"emile": "res://assets/portraits/EMIL_ACADEMY.png",
 	"sigrid": "res://assets/portraits/SIGRID_ACADEMY.png",
 	"kaya": "res://assets/portraits/KAYA_ACADEMY.png",
-	"lothar": "res://assets/portraits/DIRK_ACADEMY.png",
+	"lothar": "res://assets/portraits/LOTHAR_PORTRAIT.png",
 }
 
 const BG := {
