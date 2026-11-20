@@ -1,13 +1,160 @@
 {
   "id": "ending",
-  "title": "ending（ダミー）",
+  "title": "エンディング『白橋の春』",
   "scenes": [
     {
       "speaker": "narrator",
       "expression": "",
-      "bg": "field_camp",
-      "bgm": "war_theme",
-      "text": "（ending：会話データ未着・シナリオレーン納品待ちのダミー）"
+      "bg": "luven_white_bridge",
+      "bgm": "ending_spring_bridge",
+      "text": "カレヴ帝都での決戦ののち、五国の代表は再びレティス大河の合流点へ集い、新たな講和条約を結んだ。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "luven_white_bridge",
+      "bgm": "ending_spring_bridge",
+      "text": "元老院強硬派と軍需商会は裁かれ、白嶺の導晶石は五国共同の民生資源として管理されることになった。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "luven_white_bridge",
+      "bgm": "ending_spring_bridge",
+      "text": "季節が巡り、再建の槌音が響くルヴェン。春の風が吹き抜ける『白橋』の上に、懐かしい顔ぶれが集った。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "calm",
+      "bg": "luven_white_bridge",
+      "bgm": "ending_spring_bridge",
+      "text": "……こうしてまた白橋の石畳を踏める日が来るとは思いませんでした。風が気持ちいいですね、レン。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "luven_white_bridge",
+      "bgm": "ending_spring_bridge",
+      "text": "ああ。まだ焦げ跡は残っているが、川の水も街の声も、少しずつ五年前を取り戻している。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "luven_white_bridge",
+      "bgm": "ending_spring_bridge",
+      "text": "レンは欄干に白い花をそっと手向けた。断崖で散った宿敵と、戻れなかったすべての命への祈りだった。"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "calm",
+      "bg": "luven_white_bridge",
+      "bgm": "ending_spring_bridge",
+      "text": "ロタールも、戦火の中で倒れた者たちも、この春を見てくれていればいいがな。"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "smile",
+      "bg": "luven_white_bridge",
+      "bgm": "ending_spring_bridge",
+      "text": "私はルヴェンに残り、士官学校の再建を手伝うつもりだ。次は剣ではなく、言葉を交わす学び舎にする。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "resolve",
+      "bg": "luven_white_bridge",
+      "bgm": "ending_spring_bridge",
+      "text": "俺はソレンティアへ戻り、領地とホルン村の復興に力を尽くすぜ。騎士の誓いは、これからが本番だ。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "smile",
+      "bg": "luven_white_bridge",
+      "bgm": "ending_spring_bridge",
+      "text": "わたしは共和国で導晶石の民生利用を進めます。もう二度と、人の冬を奪う兵器にはさせません。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "resolve",
+      "bg": "luven_white_bridge",
+      "bgm": "ending_spring_bridge",
+      "text": "私も白翼と共にハルシアへ戻る。割れた氏族を一つにまとめ、高地の空に穏やかな風を呼び戻してみせる。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "smile",
+      "bg": "luven_white_bridge",
+      "bgm": "ending_spring_bridge",
+      "text": "ダリオンはようやく自治権を勝ち取ったぜ。誰にも踏まれねぇ故郷を作るよ。鍋も磨いとくからな！"
+    },
+    {
+      "speaker": "emile",
+      "expression": "smile",
+      "bg": "luven_white_bridge",
+      "bgm": "ending_spring_bridge",
+      "text": "僕はルヴェンの救護院を立て直します。どこにいても、怪我をしたらすぐ戻ってきてくださいね。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "calm",
+      "bg": "luven_white_bridge",
+      "bgm": "ending_spring_bridge",
+      "text": "……帝国の罪は、私一代で終わるほど軽くはない。だが、二度と民を飢えと戦火へ追いやりはせぬ。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "smile",
+      "bg": "luven_white_bridge",
+      "bgm": "ending_spring_bridge",
+      "text": "ありがとう、レン。……五年前の約束を、最後まで手放さずにいてくれて。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "luven_white_bridge",
+      "bgm": "ending_spring_bridge",
+      "text": "礼を言うのはこっちだ。お前たちがいたから、俺は中立の橋を守り抜くことができた。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "smile",
+      "bg": "luven_white_bridge",
+      "bgm": "ending_spring_bridge",
+      "text": "おいレン、これからお前はどうするんだ？ 白橋隊の隊長も、今日でひと区切りだろ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "luven_white_bridge",
+      "bgm": "ending_spring_bridge",
+      "text": "しばらく五国を巡り、復興の橋渡しをするつもりだ。みんながそれぞれの場所でどう生きるか、確かめにな。"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "smile",
+      "bg": "luven_white_bridge",
+      "bgm": "ending_spring_bridge",
+      "text": "お前らしいな、仮指揮官。――さあ第七班、これにて卒業だ。胸を張って自分の道へ行け。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "luven_white_bridge",
+      "bgm": "ending_spring_bridge",
+      "text": "卒業の鐘は五年遅れたが、ここで終わりじゃない。――またいつか、この白橋で会おう。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "luven_white_bridge",
+      "bgm": "ending_spring_bridge",
+      "text": "レティス大河を渡る春の風が、白い花びらを空へ運んでいく。灰の中から、新しい時代が歩み出した。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "luven_white_bridge",
+      "bgm": "ending_spring_bridge",
+      "text": "それぞれの故郷へ散った第七班の若者たちは、やがてオルテアの歴史に新たな名を刻んでゆく。"
     }
   ]
 }
