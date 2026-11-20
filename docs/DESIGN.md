@@ -68,5 +68,5 @@
 - 正式タイトル：**『蒼天と灰の士官学校 — オルテア戦記』**（候補4案からユーザーが選定）。縦スライスは検収合格で G2 通過。
 
 ## 運用注記（2026-11-20）
-- agy（Antigravity）の使用は停止中（ユーザーの決定、2026-11-20。個人の Google AI Pro ログインを他社エージェント経由で使うことが Antigravity 追加規約 §6 に抵触するため）。今後のシナリオ／会話文レーンは予備とされていた Codex に切り替える。API 経由（Vertex AI 等）への移行はユーザーの別途判断待ち。
+- agy（Antigravity）の使用は停止中（ユーザーの決定、2026-11-20。個人の Google AI Pro ログインを他社エージェント経由で使うことが Antigravity 追加規約 §6 に抵触するため）。今後のシナリオ／会話文レーンは、Vertex AI 経由の Gemini 4 Neon（ヘルパー `~/workspace/custom-connectors/custom.vertex-gemini/bin/vertex_gemini.py`、global エンドポイント固定、課金は GDP クレジット口座）を第一選択とし、Codex を予備として維持する（2026-11-20 に代替レーン開通・検証済み）。
 - DeepSeek の整合性チェック（OpenCode Go の API 直接呼び出し）は Antigravity と無関係のため従来どおり使用可。
