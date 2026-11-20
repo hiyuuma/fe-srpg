@@ -1,13 +1,153 @@
 {
   "id": "ch15_intro",
-  "title": "ch15_intro（ダミー）",
+  "title": "第15章『約束の橋の向こう』導入",
   "scenes": [
     {
       "speaker": "narrator",
       "expression": "",
-      "bg": "field_camp",
-      "bgm": "war_theme",
-      "text": "（ch15_intro：会話データ未着・シナリオレーン納品待ちのダミー）"
+      "bg": "white_castle_hall",
+      "bgm": "final_battle_prelude",
+      "text": "カレヴ帝都・白城大回廊。高い天井から差し込む光の下、玉座の前に摂政皇女セヴェリーナが立っていた。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "white_castle_hall",
+      "bgm": "final_battle_prelude",
+      "text": "周囲を固めるのは最後まで皇女へ忠誠を誓った近衛親衛隊。重い沈黙の中、レンたちが足を止める。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "cold",
+      "bg": "white_castle_hall",
+      "bgm": "final_battle_prelude",
+      "text": "……来たか、レン。そして第七班の面々、リディア教官までご無事だったのだな。"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "bitter",
+      "bg": "white_castle_hall",
+      "bgm": "final_battle_prelude",
+      "text": "セヴェリーナ。……五年もの間、お前一人にそんな重い鉄冠を背負わせてしまって、すまなかったな。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "stern",
+      "bg": "white_castle_hall",
+      "bgm": "final_battle_prelude",
+      "text": "教官が謝る必要はありません。父の遺骸を抱えて帰国したあの日、この道を選んだのは私自身です。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "troubled",
+      "bg": "white_castle_hall",
+      "bgm": "final_battle_prelude",
+      "text": "セヴェリーナさん！ 学園で一緒に夢見たのは、帝国の冬を温める導晶石だったはずじゃないですか！"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "bitter",
+      "bg": "white_castle_hall",
+      "bgm": "final_battle_prelude",
+      "text": "どうして、人を温めるはずの技術が兵器に変わり、みんなが殺し合うことになったんですか……！"
+    },
+    {
+      "speaker": "severina",
+      "expression": "bitter",
+      "bg": "white_castle_hall",
+      "bgm": "final_battle_prelude",
+      "text": "……すまない、ミレイユ。枯渇する導晶石を奪い合ううちに、国は剣を握るしかなかったのだ。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "resolve",
+      "bg": "white_castle_hall",
+      "bgm": "final_battle_prelude",
+      "text": "セヴェリーナ殿下！ あんたの高潔さは今も信じている。だが、討たれて幕を引くなど俺は認めん！"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "serious",
+      "bg": "white_castle_hall",
+      "bgm": "final_battle_prelude",
+      "text": "敗者の首を差し出しても憎しみは消えぬ。生き残った者同士で傷を背負い、償い合うしか道はないのだ！"
+    },
+    {
+      "speaker": "goran",
+      "expression": "serious",
+      "bg": "white_castle_hall",
+      "bgm": "final_battle_prelude",
+      "text": "へっ、お姫様は相変わらず真面目すぎんだよ。全部一人で抱え込んで死ぬなんざ、一番の逃げだぜ。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "troubled",
+      "bg": "white_castle_hall",
+      "bgm": "final_battle_prelude",
+      "text": "セヴェリーナさん、どうか槍を降ろしてください。僕たちはあなたを殺すために来たわけじゃないんです。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "cold",
+      "bg": "white_castle_hall",
+      "bgm": "final_battle_prelude",
+      "text": "優しい言葉だな。だが五年分の血の代償を、誰かが払わねば五国の剣は収まらない。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "resolve",
+      "bg": "white_castle_hall",
+      "bgm": "final_battle_prelude",
+      "text": "帝国百万の民を報復から守るため、私が悪役としてここで倒れる。――それが私の答えだ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "white_castle_hall",
+      "bgm": "final_battle_prelude",
+      "text": "……その答えは受け取れない、セヴェリーナ。お前一人を犠牲にして成り立つ平和など、偽物だ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "white_castle_hall",
+      "bgm": "final_battle_prelude",
+      "text": "元老院は砕き、偽旗の証拠も帝都へ晒した。それに――ロタールが最期に託した遺剣もここにある。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "surprised",
+      "bg": "white_castle_hall",
+      "bgm": "final_battle_prelude",
+      "text": "……！ ロタールの、黒鉄の剣か……。あいつは、最後までお前たちと全力で戦ったのだな。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "stern",
+      "bg": "white_castle_hall",
+      "bgm": "final_battle_prelude",
+      "text": "ならばなおさら、私も手加減はできぬ。――親衛隊、陣を敷け！ 我が覇槍を打ち破ってみせよ、レン！"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "resolve",
+      "bg": "white_castle_hall",
+      "bgm": "final_battle_prelude",
+      "text": "大回廊は左右からの挟撃が来るぞ。総員、最後の戦いだ。セヴェリーナの元へレンを送り届けろ！"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "white_castle_hall",
+      "bgm": "final_battle_prelude",
+      "text": "行くぞ、みんな！ 約束の橋の向こうへ戻るため――俺たちが、この戦争を終わらせる！"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "white_castle_hall",
+      "bgm": "final_battle_prelude",
+      "text": "白城の長い回廊に槍と剣が鳴り響く。五年の歳月を懸けた、最後の戦いが今始まった。"
     }
   ]
 }
