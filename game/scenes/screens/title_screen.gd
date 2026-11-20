@@ -14,13 +14,14 @@ func _ready() -> void:
 	center.offset_bottom = 120
 	add_child(center)
 	var logo := Label.new()
-	logo.text = "士官学校と五年後の戦争"
+	logo.text = "蒼天と灰の士官学校"
 	logo.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	logo.add_theme_font_size_override("font_size", 42)
 	center.add_child(logo)
 	var sub := Label.new()
-	sub.text = "（仮ロゴ・スライス Phase 3 UI）"
+	sub.text = "— オルテア戦記 —"
 	sub.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	sub.add_theme_font_size_override("font_size", 28)
 	center.add_child(sub)
 	var start := Button.new()
 	start.text = "はじめから（序章）"
