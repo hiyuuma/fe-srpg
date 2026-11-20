@@ -1,13 +1,139 @@
 {
   "id": "ch11_intro",
-  "title": "ch11_intro（ダミー）",
+  "title": "第11章『砂塵の密約』導入",
   "scenes": [
     {
       "speaker": "narrator",
       "expression": "",
-      "bg": "field_camp",
-      "bgm": "war_theme",
-      "text": "（ch11_intro：会話データ未着・シナリオレーン納品待ちのダミー）"
+      "bg": "darion_rock_camp",
+      "bgm": "camp_night_quiet",
+      "text": "乾いた風が吹き抜けるダリオン荒野の岩陰野営地。焚き火の明かりが、ミレイユの手元を静かに照らす。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "bitter",
+      "bg": "darion_rock_camp",
+      "bgm": "camp_night_quiet",
+      "text": "……運河脇で拾った割れた懐中時計と、古い勘定書の切れ端。見るたびに胸が痛みます。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "calm",
+      "bg": "darion_rock_camp",
+      "bgm": "camp_night_quiet",
+      "text": "キリアンさんの歩んだ道は、僕たちが抱えて進んでいくしかありません。もう誰も無駄にはしませんよ。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "serious",
+      "bg": "darion_rock_camp",
+      "bgm": "camp_night_quiet",
+      "text": "……なあ、レン。俺は昔っから馬鹿だからよ、密約だの独立だの、小難しい駆け引きは分かんねぇ。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "resolve",
+      "bg": "darion_rock_camp",
+      "bgm": "camp_night_quiet",
+      "text": "だからせめて、ダチくらいは殴って目を覚まさせてやるさ。枯れ谷の夜営砦はもう目の前だぜ。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "sandstorm_ambush",
+      "text": "砂嵐が視界を奪うダリオン辺境・枯れ谷の夜営砦。岩壁の陰に砂塵色の忍び外套を纏う影が現れた。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "cold",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "sandstorm_ambush",
+      "text": "おっと、ずいぶん賑やかなお客さんだね。……デカブツにレンまで、よくこの砂嵐を嗅ぎつけたじゃん。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "angry",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "sandstorm_ambush",
+      "text": "カヤ！ 帝国の奴らと秘密協定を結ぶだと！？ そいつは罠だ、今すぐその手を引け！"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "bitter",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "sandstorm_ambush",
+      "text": "はっ、熱いだけで中身がないね、ゴラン。帝国と手を組まなければ、ダリオンは真っ先に潰される。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "stern",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "sandstorm_ambush",
+      "text": "綺麗な言葉じゃダリオンの子供は明日も生きられない。あたしが悪者になって済むなら、安い取引さ。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "angry",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "sandstorm_ambush",
+      "text": "嘘を吐いて故郷を売り渡すのが守ることかよ！ 帝国は最初から、お前ら辺境部隊ごと使い捨てる気だぞ！"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "cold",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "sandstorm_ambush",
+      "text": "……薄々わかってるよ、そんなことくらい。でも他にダリオンを食わせる札がないんだ、仕方ないじゃん！"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "serious",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "sandstorm_ambush",
+      "text": "レン、砦の奥に帝国へ引き渡される予定の民間人質が囚われているぞ。周囲には罠も張られている！"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "serious",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "sandstorm_ambush",
+      "text": "カヤさん、待ってください！ 東運河で押収した帝国の『辺境処分指令書』を持っています！"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "cold",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "sandstorm_ambush",
+      "text": "口先だけのハッタリは聞き飽きたよ、ミレイユ。――総員、砂嵐に乗じて包囲しろ！ 砦を通すな！"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "serious",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "sandstorm_ambush",
+      "text": "視界が悪い上に、四方から奇襲が来るぞ！ どう動く、レン！"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "sandstorm_ambush",
+      "text": "まず砦の奥にいる人質を救出しろ。その上で帝国の裏切り証拠を突きつけ、カヤの仮面を剥がす！"
+    },
+    {
+      "speaker": "goran",
+      "expression": "resolve",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "sandstorm_ambush",
+      "text": "上等だ！ おいチビ、逃げ回るんじゃねぇぞ。お前のくだらねぇ芝居、ここでぶち壊してやる！"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "sandstorm_ambush",
+      "text": "渦巻く砂塵と罠の張り巡らされた枯れ谷の砦で、ダリオンの誇りと生存を懸けた戦いが始まった。"
     }
   ]
 }
