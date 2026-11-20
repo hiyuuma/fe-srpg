@@ -1,13 +1,111 @@
 {
   "id": "ch15_boss_severina",
-  "title": "ch15_boss_severina（ダミー）",
+  "title": "第15章『約束の橋の向こう』敵将セヴェリーナ会話",
   "scenes": [
     {
-      "speaker": "narrator",
-      "expression": "",
-      "bg": "field_camp",
-      "bgm": "war_theme",
-      "text": "（ch15_boss_severina：会話データ未着・シナリオレーン納品待ちのダミー）"
+      "speaker": "severina",
+      "expression": "stern",
+      "bg": "white_castle_hall",
+      "bgm": "boss_severina",
+      "text": "親衛隊を突破してここまで来たか、レン。――かつての特待生も、ずいぶん鋭い目になったな。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "white_castle_hall",
+      "bgm": "boss_severina",
+      "text": "約束したはずだ、セヴェリーナ。『五年後に敵になっても、真っ直ぐ来い』と。だから真っ直ぐ来た。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "bitter",
+      "bg": "white_castle_hall",
+      "bgm": "boss_severina",
+      "text": "……よく覚えていたな。学園の夜、国を背負う重さで言い争ったときに交わした言葉だ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "white_castle_hall",
+      "bgm": "boss_severina",
+      "text": "平民街の串焼きを『栄養価の確認だ』と頬張っていたお前も、食堂の安いスープで笑った顔も覚えている。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "troubled",
+      "bg": "white_castle_hall",
+      "bgm": "boss_severina",
+      "text": "やめるのだ、レン！ あの頃の私はもう死んだ。今の私は、五国の血を背負ったカレヴの摂政だ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "white_castle_hall",
+      "bgm": "boss_severina",
+      "text": "違う。お前は生きている。元老院の偽旗を暴き、帝都も真相を知った。もう一人で被る必要はない。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "white_castle_hall",
+      "bgm": "boss_severina",
+      "text": "ロタールは断崖で散る間際、この遺剣と共に『殿下を頼む』と言った。お前に生きてほしかったんだ。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "troubled",
+      "bg": "white_castle_hall",
+      "bgm": "boss_severina",
+      "text": "……ロタールまで……。だが、私が生き残って五国が納得するはずがない。帝国が報復されたらどうする！"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "white_castle_hall",
+      "bgm": "boss_severina",
+      "text": "誰にも報復はさせない。王国の騎士も、連邦の翼も、共和国の学者も、辺境の戦士も俺の背後にいる。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "white_castle_hall",
+      "bgm": "boss_severina",
+      "text": "お前が死んで終わる戦争は、次の憎しみを生むだけだ。罪ごと生きて償え、セヴェリーナ。白橋へ帰ろう！"
+    },
+    {
+      "speaker": "severina",
+      "expression": "bitter",
+      "bg": "white_castle_hall",
+      "bgm": "boss_severina",
+      "text": "……感情で国は守れない。そう言ったはずだぞ、レン。だが、お前のその無謀さは嫌いではなかった。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "stern",
+      "bg": "white_castle_hall",
+      "bgm": "boss_severina",
+      "text": "それでも――言葉を支える絆も証拠も足りぬなら、私は決して槍を降ろさぬ。私を討って終わらせろ！"
+    },
+    {
+      "speaker": "ren",
+      "expression": "bitter",
+      "bg": "white_castle_hall",
+      "bgm": "boss_severina",
+      "text": "……お前が槍を引かぬなら、俺も仲間と未来を守るために斬るしかない。それがどれほど苦しくても。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "resolve",
+      "bg": "white_castle_hall",
+      "bgm": "boss_severina",
+      "text": "それでこそ第七班の指揮官だ。生かして未来を掴むか、私を討って終わるか――この一撃で決めよう！"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "white_castle_hall",
+      "bgm": "boss_severina",
+      "text": "絶対に死なせはしない！ ――受け止めろ、セヴェリーナ！ 五年分の想いを、全部ここへぶつける！"
     }
   ]
 }
