@@ -1,13 +1,97 @@
 {
   "id": "ch10_fall_killian",
-  "title": "ch10_fall_killian（ダミー）",
+  "title": "第10章『勘定書の向こう側』キリアン決別討伐",
   "scenes": [
+    {
+      "speaker": "killian",
+      "expression": "bitter",
+      "bg": "east_canal_fortress",
+      "bgm": "wind_river_quiet",
+      "text": "……チッ、とんだ赤字になっちまったな……。おいレン、俺の部下たちは……見逃してやれよ……。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "troubled",
+      "bg": "east_canal_fortress",
+      "bgm": "wind_river_quiet",
+      "text": "ミレイユ……お嬢、修理費のツケは……もう、チャラでいいから……な……。"
+    },
     {
       "speaker": "narrator",
       "expression": "",
-      "bg": "field_camp",
-      "bgm": "war_theme",
-      "text": "（ch10_fall_killian：会話データ未着・シナリオレーン納品待ちのダミー）"
+      "bg": "east_canal_fortress",
+      "bgm": "wind_river_quiet",
+      "text": "狙撃隊長が膝を折った瞬間、要塞の共和国兵たちは動揺し、積荷を捨てて一斉に運河の外へ退却した。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "east_canal_fortress",
+      "bgm": "wind_river_quiet",
+      "text": "水路脇の石畳に、風防の割れた懐中時計と、学園時代の勘定書の切れ端だけが取り残された。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "east_canal_fortress",
+      "bgm": "wind_river_quiet",
+      "text": "水音だけが響く静かな要塞。ミレイユが震える指先で、水しぶきに濡れた紙片を拾い上げた。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "troubled",
+      "bg": "east_canal_fortress",
+      "bgm": "wind_river_quiet",
+      "text": "……これ、学園の実験室を焦がしたときの修理費の勘定書です……。ずっと持っていたんですね。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "bitter",
+      "bg": "east_canal_fortress",
+      "bgm": "wind_river_quiet",
+      "text": "利子をつけるって、あんなに笑っていたのに……。どうして、こんな契約で命を落とすんですか……！"
+    },
+    {
+      "speaker": "emile",
+      "expression": "troubled",
+      "bg": "east_canal_fortress",
+      "bgm": "wind_river_quiet",
+      "text": "ミレイユさん……。キリアンさんは最後まで、部下たちの退路を守って倒れたんです。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "bitter",
+      "bg": "east_canal_fortress",
+      "bgm": "wind_river_quiet",
+      "text": "……済まない、キリアン。私はお前を金だけの男だと罵った。だが、お前はお前なりの義を通したのだな。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "bitter",
+      "bg": "east_canal_fortress",
+      "bgm": "wind_river_quiet",
+      "text": "……割に合わねぇ仕事だったな、キリアン。せめて、あの世じゃ安い酒でも飲んでやがれ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "bitter",
+      "bg": "east_canal_fortress",
+      "bgm": "wind_river_quiet",
+      "text": "……すまない、キリアン。お前の部下たちは追わない。懐中時計と勘定書は、ミレイユが預かってくれ。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "resolve",
+      "bg": "east_canal_fortress",
+      "bgm": "wind_river_quiet",
+      "text": "はい……。この懐中時計が止まった時刻を、わたしは一生忘れません。商会の嘘を必ず終わらせます。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "east_canal_fortress",
+      "bgm": "wind_river_quiet",
+      "text": "運河を見下ろす石垣の陰にキリアンを弔い、白橋隊は濡れた勘定書の重みを胸に次なる戦場へ向かった。"
     }
   ]
 }
