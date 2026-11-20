@@ -28,6 +28,9 @@ func terrain(id: String) -> Dictionary:
 func weapon(id: String) -> Dictionary:
 	return balance["weapons"].get(id, {})
 
+func skill(id: String) -> Dictionary:
+	return balance.get("skills", {}).get(id, {})
+
 func class_def(id: String) -> Dictionary:
 	return balance["classes"].get(id, {})
 

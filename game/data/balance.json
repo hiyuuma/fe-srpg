@@ -89,6 +89,20 @@
     "black_iron_wyvern":{"name": "黒鉄竜騎将",  "tier": "advanced", "mov": 8, "flyer": true},
     "strategist":      {"name": "参謀",         "tier": "advanced", "mov": 6}
   },
+  "skills": {
+    "mixed_heart":      {"name": "混成の要",   "desc": "隣接する味方の出身国か兵種が自分と異なるとき、双方の命中+10・回避+5"},
+    "crown_pressure":   {"name": "帝冠の重圧", "desc": "自軍フェイズに自分から攻撃したとき攻撃+3。周囲2マスに味方がいないとさらに必殺+10"},
+    "vanguard_red":     {"name": "先陣の赤",   "desc": "味方より先に敵へ攻撃したターン、守備+3。ニクラスと隣接時はさらに回避+10"},
+    "cold_abacus":      {"name": "冷徹な算盤", "desc": "敵の攻撃範囲内に味方がいるとき命中+15。自分が反撃するとき被ダメージ-2"},
+    "measured_arrow":   {"name": "採算の矢",   "desc": "敵から反撃を受けない距離で攻撃したとき与ダメージ+3"},
+    "crystal_analysis": {"name": "導晶解析",   "desc": "戦闘した敵の魔防をターン終了まで-3。魔導系敵に対して命中+15"},
+    "styptic_hand":     {"name": "止血の手",   "desc": "杖で回復した味方のHPをさらに+4し、次の敵フェイズの被必殺率-10"},
+    "highland_tailwind":{"name": "高地の追い風","desc": "自分が山・林・崖などの特殊地形上にいるとき速さ+3・回避+10"},
+    "wilderness_grit":  {"name": "荒野の底力", "desc": "自分のHPが50%以下のとき攻撃+4・必殺+15"},
+    "shadow_eye":       {"name": "影の目利き", "desc": "敵がアイテム所持、または森・砦などの地形にいるとき回避+15・必殺+10"},
+    "veteran_eye":      {"name": "古強者の眼", "desc": "周囲2マスの味方の命中+10・回避+10"},
+    "black_iron_pride": {"name": "黒鉄の矜持", "desc": "自分のHPが満タンのとき攻撃+3・守備+3。特効ダメージを軽減"}
+  },
   "meta": {
     "loss_mode_default": "classic",
     "rewind_per_chapter": 3
