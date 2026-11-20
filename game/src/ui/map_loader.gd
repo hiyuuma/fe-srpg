@@ -23,13 +23,23 @@ static func spawn_units(db: DataDB, data: Dictionary) -> Array:
 		var u = _spawn_one(db, sp, "enemy")
 		u.is_boss = sp.get("boss", false)
 		units.append(u)
+	for sp in data.get("npc_spawns", []):
+		units.append(_spawn_one(db, sp, "npc"))
 	return units
 
 static func _spawn_one(db: DataDB, sp: Dictionary, faction: String) -> Unit:
 	var id: String = sp["id"]
 	var def: Dictionary = db.char_def(id)
-	var cls: Dictionary = db.class_def(def["academy_class"])
+	var class_id: String = sp.get("class_id", def["academy_class"])
+	var cls: Dictionary = db.class_def(class_id)
 	var u := Unit.from_char_def(id, def, cls)
+	u.class_id = class_id
+	u.weapon_id = sp.get("weapon", u.weapon_id)
+	if sp.has("stats"):
+		u.stats.merge(sp["stats"], true)
+		u.hp = u.stats.get("hp", 1)
+	u.level = int(sp.get("level", u.level))
+	u.flag_on_death = sp.get("flag_on_death", "")
 	u.faction = faction
 	u.pos = Vector2i(int(sp["x"]), int(sp["y"]))
 	return u

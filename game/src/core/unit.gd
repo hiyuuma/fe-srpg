@@ -14,6 +14,7 @@ var exp: int = 0
 var alive: bool = true
 var flyer: bool = false
 var is_boss: bool = false             # F03: bosses hold position
+var flag_on_death: String = ""        # set into GameFlow.flags when this unit dies
 var growth_acc: Dictionary = {}        # fixed-growth accumulators (F04)
 var acted: bool = false
 
@@ -41,7 +42,8 @@ func to_dict() -> Dictionary:
 		"id": id, "faction": faction, "class_id": class_id, "weapon_id": weapon_id,
 		"pos": [pos.x, pos.y], "stats": stats.duplicate(), "hp": hp,
 		"level": level, "exp": exp, "alive": alive, "flyer": flyer,
-		"is_boss": is_boss, "growth_acc": growth_acc.duplicate(),
+		"is_boss": is_boss, "flag_on_death": flag_on_death,
+		"growth_acc": growth_acc.duplicate(),
 	}
 
 static func from_dict(d: Dictionary) -> Unit:
@@ -59,5 +61,6 @@ static func from_dict(d: Dictionary) -> Unit:
 	u.alive = d.get("alive", true)
 	u.flyer = d.get("flyer", false)
 	u.is_boss = d.get("is_boss", false)
+	u.flag_on_death = d.get("flag_on_death", "")
 	u.growth_acc = d.get("growth_acc", {}).duplicate()
 	return u

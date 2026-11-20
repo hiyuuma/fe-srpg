@@ -34,7 +34,11 @@
     "anima_tome": {"name": "導晶の理", "type": "anima",  "might": 5, "hit": 90, "crit": 0,  "rng_min": 1, "rng_max": 2, "magic": true},
     "light_tome": {"name": "光の魔道", "type": "light",  "might": 4, "hit": 95, "crit": 0,  "rng_min": 1, "rng_max": 2, "magic": true},
     "dark_tome":  {"name": "闇の魔道", "type": "dark",   "might": 7, "hit": 75, "crit": 0,  "rng_min": 1, "rng_max": 2, "magic": true},
-    "heal_staff": {"name": "癒しの杖", "type": "staff",  "might": 0, "hit": 0,  "crit": 0,  "rng_min": 1, "rng_max": 1, "magic": true, "heal": 10}
+    "heal_staff": {"name": "癒しの杖", "type": "staff",  "might": 0, "hit": 0,  "crit": 0,  "rng_min": 1, "rng_max": 1, "magic": true, "heal": 10},
+    "steel_sword": {"name": "鋼の剣",  "type": "sword",  "might": 8, "hit": 80, "crit": 0,  "rng_min": 1, "rng_max": 1, "magic": false},
+    "steel_lance": {"name": "鋼の槍",  "type": "lance",  "might": 9, "hit": 70, "crit": 0,  "rng_min": 1, "rng_max": 1, "magic": false},
+    "steel_axe":   {"name": "鋼の斧",  "type": "axe",    "might": 10,"hit": 60, "crit": 0,  "rng_min": 1, "rng_max": 1, "magic": false},
+    "steel_bow":   {"name": "鋼の弓",  "type": "bow",    "might": 8, "hit": 75, "crit": 0,  "rng_min": 2, "rng_max": 2, "magic": false}
   },
   "growth": {
     "mode": "random",
