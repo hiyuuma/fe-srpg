@@ -98,7 +98,7 @@
       "expression": "serious",
       "bg": "east_highway_bridge",
       "bgm": "ambush_crisis",
-      "text": "腹を括るしかないな。敵は街道を塞いでる、特使の馬車を守りつつ隊長を叩くしかない。"
+      "text": "腹を括るしかないな。敵は街道を塞いでる。特使の馬車を守りつつ、隊長を叩くぞ。"
     },
     {
       "speaker": "killian",
@@ -112,7 +112,7 @@
       "expression": "resolve",
       "bg": "east_highway_bridge",
       "bgm": "ambush_crisis",
-      "text": "手が震えてますけど……導晶術は正確に通します。特使の方々を見殺しにはできません！"
+      "text": "手が震えてますけど……導晶術は正確に放ちます。特使の方々を見殺しにはできません！"
     },
     {
       "speaker": "emile",
