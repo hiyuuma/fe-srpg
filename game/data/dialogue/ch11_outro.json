@@ -1,13 +1,111 @@
 {
   "id": "ch11_outro",
-  "title": "ch11_outro（ダミー）",
+  "title": "第11章『砂塵の密約』戦闘後",
   "scenes": [
     {
       "speaker": "narrator",
       "expression": "",
-      "bg": "field_camp",
-      "bgm": "war_theme",
-      "text": "（ch11_outro：会話データ未着・シナリオレーン納品待ちのダミー）"
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "wind_river_quiet",
+      "text": "砂嵐が弱まった枯れ谷の夜営砦で、白橋隊は人質を無事保護し、帝国密使の部隊を制圧した。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "bitter",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "wind_river_quiet",
+      "text": "……まいったね、完全に一本取られたよ。人質も助けて、帝国の裏切り密書まで突きつけるなんてさ。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "angry",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "wind_river_quiet",
+      "text": "当たり前だ、馬鹿チビ！ 一人で悪者ぶって死ぬ気だったのかよ、二度とそんな真似するんじゃねぇ！"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "smile",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "wind_river_quiet",
+      "text": "はいはい、悪かったよデカブツ。……あんたたちといる方が、ダリオンを救う確率が高そうだね。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "wind_river_quiet",
+      "text": "おかえり、カヤ。お前の諜報網と鍵開けの腕があれば、元老院の奥まで踏み込める。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "conspiracy_revealed",
+      "text": "そのとき、救出された人質の一人から、帝国の密使が隠し持っていた極秘の捜索命令書が差し出された。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "surprised",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "conspiracy_revealed",
+      "text": "おいレン、これを見ろ！ 元老院の粛清部隊が、ルヴェン郊外の旧条約文書庫を包囲しようとしている！"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "surprised",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "conspiracy_revealed",
+      "text": "対象は『五年前の先帝暗殺の決定的証拠を握る元中立軍将校』……！ 添えられた筆跡、これ……！"
+    },
+    {
+      "speaker": "emile",
+      "expression": "surprised",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "conspiracy_revealed",
+      "text": "まさか……！ あの白橋で殿を務めて消息を絶った、リディア教官が生きておられるんですか！？"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "conspiracy_revealed",
+      "text": "間違いない。演習の講評で何度も見た筆跡だ。リディア教官は五年間、一人で証拠を追い続けていたんだ。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "resolve",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "conspiracy_revealed",
+      "text": "粛清部隊が文書庫へ踏み込む前に、私たちが間に合わねばならん。今すぐルヴェン郊外へ引き返そう！"
+    },
+    {
+      "speaker": "goran",
+      "expression": "smile",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "conspiracy_revealed",
+      "text": "へっ、あの鬼教官がくたばるわけねぇと思ってたぜ。五年分の恩返しに行くか！"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "resolve",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "conspiracy_revealed",
+      "text": "ああ！ 教官を助け出して決定証拠を掴めば、セヴェリーナ殿下にも五年前の真相を突きつけられる！"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "conspiracy_revealed",
+      "text": "全員、急行の準備をしろ。――次はルヴェン郊外、旧条約文書庫だ。リディア教官を迎えに行くぞ！"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "conspiracy_revealed",
+      "text": "五年前の証人が生きているという一筋の希望を胸に、白橋隊は急ぎルヴェン郊外へと反転した。"
     }
   ]
 }
