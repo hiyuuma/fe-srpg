@@ -101,7 +101,7 @@ mkdir -p build/windows
 - 章進行は `GameFlow.SLICE_SCRIPT` が駆動する。会話 ID・マップ ID・拠点 AP 種別は
   `GameFlow.current_*` 経由で各画面に渡る。
 - 章区切りで `user://slice_save.json` にセーブ（タイトルの「つづきから」で再開）。
-- `data/maps/ch8_model.json` の `init_supports` が `nicholas|ren` / `dirk|nicholas`
+- `data/maps/ch8.json` の `init_supports` が `nicholas|ren` / `dirk|nicholas`
   を B 相当（60pt）で初期化する。スライスで説得分岐を踏みやすくするための
   データ側の仕掛け（実際の支援値ではなくデモ用プリセット）。
 - 説得デモ：`persuade` ブロック — レン or ディルクがニクラスに隣接し「会話」を

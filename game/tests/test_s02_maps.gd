@@ -1,5 +1,5 @@
 extends TestBase
-## S02: slice maps ch1 / ch2 / ch8_model load correctly and carry the
+## S02: slice maps ch1 / ch2 / ch8 load correctly and carry the
 ## metadata the flow needs (victory, protect, reinforcements, overrides).
 
 const MapLoader = preload("res://src/ui/map_loader.gd")
