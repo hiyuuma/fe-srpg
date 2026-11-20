@@ -1,0 +1,7 @@
+; Godot 4.7 project — FE風オリジナルSRPG Phase 2 engine
+config_version=5
+
+[application]
+
+config/name="ShikanSRPG"
+config/features=PackedStringArray("4.7")

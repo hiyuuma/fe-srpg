@@ -1,0 +1,92 @@
+{
+  "terrain": {
+    "plain":    {"name": "平地", "move": 1,  "fly_move": 1, "def": 0, "avo": 0,  "heal": 0},
+    "forest":   {"name": "林",   "move": 2,  "fly_move": 1, "def": 1, "avo": 20, "heal": 0},
+    "fort":     {"name": "砦",   "move": 1,  "fly_move": 1, "def": 2, "avo": 20, "heal": 2},
+    "mountain": {"name": "山",   "move": 3,  "fly_move": 1, "def": 1, "avo": 30, "heal": 0},
+    "river":    {"name": "川",   "move": 99, "fly_move": 1, "def": 0, "avo": 0,  "heal": 0},
+    "bridge":   {"name": "橋",   "move": 1,  "fly_move": 1, "def": 0, "avo": 0,  "heal": 0},
+    "wall":     {"name": "壁",   "move": 99, "fly_move": 99,"def": 0, "avo": 0,  "heal": 0},
+    "floor":    {"name": "床",   "move": 1,  "fly_move": 1, "def": 0, "avo": 0,  "heal": 0},
+    "cliff":    {"name": "崖",   "move": 99, "fly_move": 1, "def": 0, "avo": 10, "heal": 0}
+  },
+  "combat": {
+    "triangle_hit": 15,
+    "triangle_dmg": 1,
+    "phys_triangle": {"sword": "axe", "axe": "lance", "lance": "sword"},
+    "magic_triangle": {"anima": "light", "light": "dark", "dark": "anima"},
+    "neutral_types": ["bow", "dagger", "staff"],
+    "hit_skl_mult": 2,
+    "hit_lck_div": 2,
+    "avo_spd_mult": 2,
+    "avo_lck_mult": 1,
+    "crit_skl_div": 2,
+    "crit_multiplier": 3,
+    "followup_speed_diff": 4,
+    "min_damage": 0
+  },
+  "weapons": {
+    "iron_sword": {"name": "鉄の剣",   "type": "sword",  "might": 5, "hit": 90, "crit": 0,  "rng_min": 1, "rng_max": 1, "magic": false},
+    "iron_lance": {"name": "鉄の槍",   "type": "lance",  "might": 6, "hit": 80, "crit": 0,  "rng_min": 1, "rng_max": 1, "magic": false},
+    "iron_axe":   {"name": "鉄の斧",   "type": "axe",    "might": 7, "hit": 70, "crit": 0,  "rng_min": 1, "rng_max": 1, "magic": false},
+    "iron_bow":   {"name": "鉄の弓",   "type": "bow",    "might": 5, "hit": 85, "crit": 0,  "rng_min": 2, "rng_max": 2, "magic": false},
+    "iron_dagger":{"name": "鉄の短剣", "type": "dagger", "might": 4, "hit": 95, "crit": 0,  "rng_min": 1, "rng_max": 2, "magic": false},
+    "anima_tome": {"name": "導晶の理", "type": "anima",  "might": 5, "hit": 90, "crit": 0,  "rng_min": 1, "rng_max": 2, "magic": true},
+    "light_tome": {"name": "光の魔道", "type": "light",  "might": 4, "hit": 95, "crit": 0,  "rng_min": 1, "rng_max": 2, "magic": true},
+    "dark_tome":  {"name": "闇の魔道", "type": "dark",   "might": 7, "hit": 75, "crit": 0,  "rng_min": 1, "rng_max": 2, "magic": true},
+    "heal_staff": {"name": "癒しの杖", "type": "staff",  "might": 0, "hit": 0,  "crit": 0,  "rng_min": 1, "rng_max": 1, "magic": true, "heal": 10}
+  },
+  "growth": {
+    "mode": "random",
+    "level_cap": 20,
+    "exp_base": 30,
+    "exp_level_diff_mult": 3,
+    "exp_kill_bonus": 20,
+    "exp_staff": 15
+  },
+  "support": {
+    "points_per_adjacent_turn": 3,
+    "points_per_combat_together": 2,
+    "points_per_base_talk": 8,
+    "thresholds": {"C": 20, "B": 60, "A": 120},
+    "max_rank_academy": "B",
+    "a_requires_war_phase": true
+  },
+  "base": {
+    "ap_first_chapter": 2,
+    "ap_academy": 3,
+    "ap_field_camp": 1,
+    "train_exp": 10,
+    "talk_support_points": 8
+  },
+  "timeskip": {
+    "war_level_bonus": 5,
+    "war_level_cap": 20
+  },
+  "classes": {
+    "cadet":        {"name": "士官候補生", "tier": "base", "mov": 5, "promotes_to": ["officer_sword", "officer_lance"]},
+    "guard_cadet":  {"name": "近衛候補生", "tier": "base", "mov": 5, "promotes_to": ["royal_guard", "lancer"]},
+    "light_knight": {"name": "軽騎士",     "tier": "base", "mov": 7, "promotes_to": ["heavy_lancer", "tactician_knight"]},
+    "hunter":       {"name": "猟兵",       "tier": "base", "mov": 5, "promotes_to": ["sniper", "ranger"]},
+    "mage":         {"name": "導晶術師",   "tier": "base", "mov": 5, "promotes_to": ["tactician_mage", "sage"]},
+    "cleric":       {"name": "救護僧侶",   "tier": "base", "mov": 5, "promotes_to": ["field_medic", "bishop"]},
+    "pegasus":      {"name": "天馬騎士",   "tier": "base", "mov": 7, "flyer": true, "promotes_to": ["white_wing", "falcon"]},
+    "mercenary":    {"name": "斧傭兵",     "tier": "base", "mov": 5, "promotes_to": ["war_axer", "berserker"]},
+    "scout":        {"name": "斥候",       "tier": "base", "mov": 6, "promotes_to": ["spy_master", "assassin"]},
+    "wyvern_app":   {"name": "見習い竜騎士", "tier": "base", "mov": 6, "flyer": true, "promotes_to": ["black_iron_wyvern"]},
+    "instructor":   {"name": "指揮将校",   "tier": "base", "mov": 6, "promotes_to": []},
+
+    "officer_sword":   {"name": "白橋隊指揮官", "tier": "advanced", "mov": 6},
+    "royal_guard":     {"name": "帝国摂政皇女", "tier": "advanced", "mov": 6},
+    "heavy_lancer":    {"name": "重槍騎士",     "tier": "advanced", "mov": 7},
+    "tactician_knight":{"name": "戦術騎士",     "tier": "advanced", "mov": 7},
+    "sniper":          {"name": "狙撃隊長",     "tier": "advanced", "mov": 6},
+    "tactician_mage":  {"name": "戦術術師",     "tier": "advanced", "mov": 6},
+    "field_medic":     {"name": "野戦医官",     "tier": "advanced", "mov": 6},
+    "white_wing":      {"name": "白翼騎士長",   "tier": "advanced", "mov": 8, "flyer": true},
+    "war_axer":        {"name": "戦斧士",       "tier": "advanced", "mov": 6},
+    "spy_master":      {"name": "諜報頭領",     "tier": "advanced", "mov": 7},
+    "black_iron_wyvern":{"name": "黒鉄竜騎将",  "tier": "advanced", "mov": 8, "flyer": true},
+    "strategist":      {"name": "参謀",         "tier": "advanced", "mov": 6}
+  }
+}
