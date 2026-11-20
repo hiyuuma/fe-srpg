@@ -28,14 +28,14 @@
       "expression": "serious",
       "bg": "grey_bridge_fog",
       "bgm": "boss_nicholas",
-      "text": "覚えているぞ。学園の夜、お前が落とした妹さんへの手紙のことも、あの時の言葉も。"
+      "text": "覚えているぞ。学園の夜、お前が落とした妹さんへの手紙のことも、あのときの言葉も。"
     },
     {
       "speaker": "nicholas",
       "expression": "surprised",
       "bg": "grey_bridge_fog",
       "bgm": "boss_nicholas",
-      "text": "……ちっ、まだ覚えてやがったのか。『国同士が戦ったら、俺は迷わず家族を選ぶ』ってやつか。"
+      "text": "……ふん、まだ覚えてやがったのか。『国同士が戦ったら、俺は迷わず家族を選ぶ』ってやつか。"
     },
     {
       "speaker": "ren",
@@ -77,7 +77,7 @@
       "expression": "stern",
       "bg": "grey_bridge_fog",
       "bgm": "boss_nicholas",
-      "text": "いいだろう。あの夜の話をまだ本気で信じるなら、まず目付を黙らせてみせろ。話はそれからだ。"
+      "text": "いいだろう。あの夜の言葉を覆す気があるなら、まず目付を黙らせてみせろ。話はそれからだ。"
     },
     {
       "speaker": "ren",
