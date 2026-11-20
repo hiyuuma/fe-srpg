@@ -14,6 +14,7 @@ const TESTS := [
 	"res://tests/test_s01_units.gd",
 	"res://tests/test_s02_maps.gd",
 	"res://tests/test_s03_flow.gd",
+	"res://tests/test_s04_persuade.gd",
 ]
 
 func _init() -> void:

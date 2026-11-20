@@ -40,6 +40,17 @@ static func evaluate(meta: Dictionary, units: Array) -> String:
 				return "victory"
 	return "ongoing"
 
+## S04: persuasion success — the persuaded boss retreats from the map and
+## the victory condition degrades to routing the remaining enemies.
+static func apply_persuade(meta: Dictionary, units: Array, target_id: String) -> bool:
+	var u := _find(units, target_id)
+	if u == null or not u.is_alive():
+		return false
+	u.alive = false
+	u.hp = 0
+	meta["victory"] = {"type": "defeat_all"}
+	return true
+
 static func _find(units: Array, id: String) -> Unit:
 	for u in units:
 		if u.id == id:

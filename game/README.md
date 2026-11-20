@@ -81,6 +81,18 @@ echo "main boot exit: $?"
 `--quit-after 120` でメインシーン（`scenes/main.tscn`）を初期化し、stderr にスクリプトエラーが無いことを目視確認する。
 GUI ありの操作確認は同バイナリで `project.godot` を開き、F5 実行。
 
+## スライス実装メモ（Phase 4 / S03-S04）
+
+- 章進行は `GameFlow.SLICE_SCRIPT` が駆動する。会話 ID・マップ ID・拠点 AP 種別は
+  `GameFlow.current_*` 経由で各画面に渡る。
+- 章区切りで `user://slice_save.json` にセーブ（タイトルの「つづきから」で再開）。
+- `data/maps/ch8_model.json` の `init_supports` が `nicholas|ren` / `dirk|nicholas`
+  を B 相当（60pt）で初期化する。スライスで説得分岐を踏みやすくするための
+  データ側の仕掛け（実際の支援値ではなくデモ用プリセット）。
+- 説得デモ：`persuade` ブロック — レン or ディルクがニクラスに隣接し「会話」を
+  選ぶと `ch8_boss_nicholas` 再生後に F05 条件（支援B以上 ＋ 目付将校撃破
+  `watcher_down` フラグ）を評価。成功でニクラス撤退・勝利条件が残敵掃討へ変更。
+
 ## 設計メモ（Phase 2）
 
 - 武器相性・支援・拠点 AP・セーブ形式は `data/balance.json` を参照。

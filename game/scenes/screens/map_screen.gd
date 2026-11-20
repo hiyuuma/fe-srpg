@@ -7,6 +7,8 @@ const CombatResolve = preload("res://src/ui/combat_resolve.gd")
 const Combat = preload("res://src/core/combat.gd")
 const EnemyAI = preload("res://src/core/enemy_ai.gd")
 const SaveSystem = preload("res://src/core/save_system.gd")
+const DialoguePlayer = preload("res://src/core/dialogue.gd")
+const PortraitDB = preload("res://src/ui/portrait_db.gd")
 
 enum ActionMode { SELECT, MOVE, ATTACK, FORECAST }
 
@@ -28,6 +30,10 @@ var board: Control
 var hud: Label
 var forecast_panel: PanelContainer
 var result_panel: PanelContainer
+var persuade_panel: PanelContainer
+var talk_win: Window
+var talk_player: DialoguePlayer
+var talk_on_close: Callable
 var turn_count: int = 0
 var battle_over: bool = false
 
@@ -90,6 +96,9 @@ func _build_ui() -> void:
 	result_panel = _make_result_panel()
 	result_panel.visible = false
 	add_child(result_panel)
+	persuade_panel = _make_persuade_panel()
+	persuade_panel.visible = false
+	add_child(persuade_panel)
 	_update_hud()
 
 func _add_top_btn(parent: Node, text: String, cb: Callable) -> void:
@@ -192,7 +201,10 @@ func _on_tile(cell: Vector2i) -> void:
 			var tgt := _unit_at(cell)
 			if tgt and tgt.faction == "enemy" and selected and cbt.in_range(selected, tgt):
 				attack_target = tgt
-				_show_forecast(selected, tgt)
+				if _can_talk_to(tgt):
+					_show_persuade_choice(tgt)
+				else:
+					_show_forecast(selected, tgt)
 		ActionMode.FORECAST:
 			pass
 	_refresh_board()
@@ -271,6 +283,134 @@ func _confirm_attack() -> void:
 	body.text = "戦闘結果\nHP %d→%d / %d→%d" % [
 		before_hp["att"], selected.hp, before_hp["def"], attack_target.hp]
 	result_panel.visible = true
+	mode = ActionMode.SELECT
+	selected = null
+	attack_target = null
+	_refresh_board()
+	if _check_victory():
+		return
+	if _all_player_acted():
+		_enemy_phase()
+
+## ----- S04: persuade / boss-talk demo -----
+
+func _persuade_block() -> Dictionary:
+	return map_data.get("persuade", {})
+
+## "会話" command available when a listed talker stands next to the target.
+func _can_talk_to(tgt: Unit) -> bool:
+	var p := _persuade_block()
+	if p.is_empty() or tgt.id != String(p.get("target", "")):
+		return false
+	if not (selected and selected.id in p.get("talkers", [])):
+		return false
+	var d: int = absi(selected.pos.x - tgt.pos.x) + absi(selected.pos.y - tgt.pos.y)
+	return d == 1
+
+func _make_persuade_panel() -> PanelContainer:
+	var p := PanelContainer.new()
+	p.set_anchors_and_offsets_preset(Control.PRESET_CENTER_RIGHT)
+	p.offset_left = -320
+	p.offset_top = -120
+	p.offset_right = -16
+	p.offset_bottom = 120
+	var vb := VBoxContainer.new()
+	p.add_child(vb)
+	vb.set_meta("body", Label.new())
+	vb.add_child(vb.get_meta("body"))
+	var talk := Button.new()
+	talk.text = "会話"
+	talk.pressed.connect(_do_boss_talk)
+	vb.add_child(talk)
+	var atk := Button.new()
+	atk.text = "攻撃"
+	atk.pressed.connect(func():
+		persuade_panel.visible = false
+		_show_forecast(selected, attack_target))
+	vb.add_child(atk)
+	var cancel := Button.new()
+	cancel.text = "やめる"
+	cancel.pressed.connect(func():
+		persuade_panel.visible = false
+		mode = ActionMode.ATTACK)
+	vb.add_child(cancel)
+	return p
+
+func _show_persuade_choice(tgt: Unit) -> void:
+	mode = ActionMode.FORECAST
+	var body: Label = persuade_panel.get_child(0).get_meta("body")
+	body.text = "%s に隣接した。どうする？" % tgt.id
+	persuade_panel.visible = true
+
+func _do_boss_talk() -> void:
+	persuade_panel.visible = false
+	var dlg_id: String = _persuade_block().get("dialogue", "")
+	_show_talk_window(dlg_id, _resolve_persuade)
+
+## Simple in-map dialogue window (DialoguePlayer + advance button).
+func _show_talk_window(dlg_id: String, on_close: Callable) -> void:
+	talk_on_close = on_close
+	talk_win = Window.new()
+	talk_win.title = "会話"
+	talk_win.size = Vector2i(720, 300)
+	var vb := VBoxContainer.new()
+	vb.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	talk_win.add_child(vb)
+	var lbl := RichTextLabel.new()
+	lbl.fit_content = true
+	lbl.scroll_active = false
+	lbl.custom_minimum_size = Vector2(0, 200)
+	vb.add_child(lbl)
+	var nxt := Button.new()
+	nxt.text = "次へ"
+	vb.add_child(nxt)
+	talk_win.set_meta("lbl", lbl)
+	talk_win.close_requested.connect(_close_talk_window)
+	var path := GameFlow.dialogue_path(dlg_id)
+	talk_player = DialoguePlayer.new()
+	if FileAccess.file_exists(path):
+		talk_player = DialoguePlayer.load_file(path)
+	else:
+		talk_player.load_string('{"id":"x","scenes":[{"speaker":"narrator","text":"（%s：会話データ未着）"}]}' % dlg_id)
+	nxt.pressed.connect(_advance_talk)
+	add_child(talk_win)
+	_advance_talk()
+
+func _advance_talk() -> void:
+	var s: Dictionary = talk_player.next()
+	if s.is_empty():
+		_close_talk_window()
+		return
+	var lbl: RichTextLabel = talk_win.get_meta("lbl")
+	var n := PortraitDB.display_name(GameFlow.db, s.get("speaker", ""))
+	lbl.text += (n if n else "") + ": " + s.get("text", "") + "\n\n"
+
+func _close_talk_window() -> void:
+	if talk_win and is_instance_valid(talk_win):
+		talk_win.queue_free()
+	talk_win = null
+	if talk_on_close.is_valid():
+		talk_on_close.call()
+	talk_on_close = Callable()
+
+## After the boss talk: evaluate the F05 persuade conditions.
+func _resolve_persuade() -> void:
+	var p := _persuade_block()
+	var alive := {}
+	for u in units:
+		if u.faction == "player":
+			alive[u.id] = u.is_alive()
+	var ctx := {
+		"war_phase": bool(map_data.get("war", false)),
+		"flags": GameFlow.flags,
+		"alive": alive,
+	}
+	var ok := GameFlow.support.can_persuade(p.get("cond", {}), ctx)
+	if ok and MapRules.apply_persuade(map_data, units, String(p["target"])):
+		selected.acted = true
+		hud.text = "説得成功！ %s が撤退した。残敵を掃討せよ！" % String(p["target"])
+	else:
+		hud.text = "説得は届かなかった……"
 	mode = ActionMode.SELECT
 	selected = null
 	attack_target = null
