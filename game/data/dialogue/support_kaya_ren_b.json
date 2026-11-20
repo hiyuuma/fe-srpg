@@ -1,0 +1,139 @@
+{
+  "id": "support_kaya_ren_b",
+  "title": "支援B：カヤ × レン『誰も騙さずに眠れた夜』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "夜更けの中庭。寮の明かりが消えた静かな石段に、カヤが膝を抱えて座っていた。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "カヤか。こんな遅くまで外にいて、風邪を引かないか？"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "おや、見回り？ あたしは夜目が利くからね。……それに、昔からの癖で深く眠れないんだよ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "ダリオンにいた頃の癖か。隣に座ってもいいか？"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "smirk",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "どうぞご自由に。……ねえレン、あんたはさ、誰かにずっと嘘をつき続けて生きたことある？"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "ないな。橋下区でも、その場しのぎのハッタリくらいはあったが、ずっとは無理だ。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "bitter",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "だよね。あたしはずっとそうだった。評議会に拾われてから、本音を隠すのが仕事だったからさ。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "troubled",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "誰が味方で誰が売り飛ばすか分からない毎日でね。笑って話してる間も、ずっと逃げ道を探してた。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "……だから、入学したての頃も出入口ばかり見ていたのか。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "bitter",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "そう。でもさ……変な話なんだけど、第七班の寮に来てから、初めて誰も騙さずに眠れたんだよね。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "ディルクはうるさいし、ゴランは怒鳴るし、あんたは真っ直ぐすぎるし……嘘をつく隙がないんだもん。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "それは褒め言葉として受け取っておく。ここでは誰も、お前を売り飛ばしたりしない。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "bitter",
+      "bg": "academy_courtyard",
+      "bgm": "winter_tension",
+      "text": "……それが一番困るんだよ、レン。あたしにはダリオンの密命がある。ずっとここにはいられない。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "troubled",
+      "bg": "academy_courtyard",
+      "bgm": "winter_tension",
+      "text": "もし国同士がやり合えば、あたしはまた嘘と裏切りの仕事に戻る。あんたたちを騙す側になるんだよ？"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "academy_courtyard",
+      "bgm": "winter_tension",
+      "text": "お前が嘘の仮面を被っても、今夜の素顔まで消えるわけじゃない。俺はちゃんと覚えておく。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "academy_courtyard",
+      "bgm": "winter_tension",
+      "text": "もし騙し合いの世界に引き戻されても、お前が嘘をつかずに戻れる場所は、俺が守っておく。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "…………っ。ほんと、とんでもない殺し文句を真顔で言うね、あんた。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "ふふ……じゃあ今夜くらいは、密偵の看板を下ろしてぐっすり寝るよ。おやすみ、レン。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "石段を降りていくカヤの足元から、もう鍵束の音は聞こえなかった。"
+    }
+  ]
+}

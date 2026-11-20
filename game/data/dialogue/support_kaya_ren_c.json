@@ -1,0 +1,111 @@
+{
+  "id": "support_kaya_ren_c",
+  "title": "支援C：カヤ × レン『鍵束の音と焼き菓子』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "午後の士官学校・中庭。回廊の柱の陰から他班の様子を覗いていたカヤの後ろに、レンが立った。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "第一特進班の編成を数えているのか、カヤ。……腰の鍵束、微かに鳴っているぞ。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "うわっ！？ ちょ、ちょっとレン、気配消して後ろに立たないでよ！ 心臓止まるかと思ったじゃん！"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "消してない。お前がロタールたちの歩幅を測るのに夢中になっていただけだ。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "smirk",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "へぇ……ただの平民特待生にしちゃ、ずいぶん目が効くじゃん。いつから気づいてたのさ？"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "入学式の翌日からだ。誰とも目を合わせないのに、部屋の鍵穴と出入口だけは一秒で見ていたな。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "troubled",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "うっ、そこも見られてたわけ？ ……おっと、秘密は高くつくよ？ 教官にチクるつもり？"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "まさか。第七班の仲間が優秀な斥候なのは心強い。敵の癖を調べるなら俺にも教えてくれ。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "……へっ？ 疑わないんだ。あたし、ダリオン辺境の密偵かもしれないんだよ？"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "密偵でも何でも、今は同じ班だ。……それに、腰の袋から甘い匂いがする密偵はあまり怖くない。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "shy",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "っ、鼻まで効くのかよ！ これは街のパン屋で買った蜂蜜ビスケット！ ……一個あげるから黙っててよ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "ありがとう、いただく。……うん、甘くて美味いな。橋下区にはこんな上等な菓子はなかった。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "grin",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "ふふ、口止め料は安くついたってわけさ。じゃあ代わりに、第一班の弱点はあとでこっそり教えてあげる。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "助かる。……ただし、鍵束に布を巻いておけ。本物の偵察で音が鳴ったら危ないぞ。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "smirk",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "はいはい、お説教ありがとう仮指揮官さま。――ほんと、やりにくい奴だねあんたは。"
+    }
+  ]
+}

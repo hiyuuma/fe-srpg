@@ -1,0 +1,153 @@
+{
+  "id": "support_kaya_ren_a",
+  "title": "支援A：カヤ × レン『騙さなくていい明日』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "darion_rock_camp",
+      "bgm": "camp_night_quiet",
+      "text": "ダリオン荒野の岩陰野営地・夜。見張りから戻ったレンへ、カヤが小さな紙包みを放り投げた。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "grin",
+      "bg": "darion_rock_camp",
+      "bgm": "camp_night_quiet",
+      "text": "ほら、差し入れだよ指揮官さま。辺境の行商人から買い付けた、甘めの干し果物さ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "darion_rock_camp",
+      "bgm": "camp_night_quiet",
+      "text": "ありがとう、カヤ。……毒見は済んでいるか？"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "laugh",
+      "bg": "darion_rock_camp",
+      "bgm": "camp_night_quiet",
+      "text": "あはは、ひどい言われようだね！ もう一個も隠してないから安心して食べなよ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "darion_rock_camp",
+      "bgm": "camp_night_quiet",
+      "text": "冗談だ。……枯れ谷の砦からこっち、よく眠れているか？"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "bitter",
+      "bg": "darion_rock_camp",
+      "bgm": "camp_night_quiet",
+      "text": "……正直、ここへ戻った最初の夜は、嬉しすぎて逆に目が冴えちゃったよ。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "troubled",
+      "bg": "darion_rock_camp",
+      "bgm": "camp_night_quiet",
+      "text": "あの五年間、帝国と渡り合って、評議会の裏を掻いて……正直、ずっと限界だったんだ。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "bitter",
+      "bg": "darion_rock_camp",
+      "bgm": "camp_night_quiet",
+      "text": "いつ裏切られるか分からないまま、誰かを騙し続けて。……戻れる場所なんて、もうないと思ってた。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "darion_rock_camp",
+      "bgm": "reunion_warmth",
+      "text": "あると言ったはずだ。五年前の中庭で、お前が嘘をつかずに戻れる場所は守っておくと約束した。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "surprised",
+      "bg": "darion_rock_camp",
+      "bgm": "reunion_warmth",
+      "text": "……ねえレン。あたし、あんたに罠を仕掛けて本気で殺しかけたんだよ？ それでもまだ信じてくれるの？"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "darion_rock_camp",
+      "bgm": "reunion_warmth",
+      "text": "信じる。お前は人質を助け、帝国の裏切りを知った瞬間に迷わず短剣を引いた。それだけで十分だ。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "shy",
+      "bg": "darion_rock_camp",
+      "bgm": "reunion_warmth",
+      "text": "…………っ。ほんと敵わないや。どんな鍵でも開けられるけど、あんたの頑固さだけは無理だね。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "darion_rock_camp",
+      "bgm": "reunion_warmth",
+      "text": "それに、今のお前が白橋隊にいるおかげで、斥候も情報戦も一気に楽になった。感謝している。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "smile",
+      "bg": "darion_rock_camp",
+      "bgm": "reunion_warmth",
+      "text": "へぇ、じゃあ今後はもっと高い報酬を請求しようかな。……って言っても、金貨じゃないよ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "darion_rock_camp",
+      "bgm": "reunion_warmth",
+      "text": "何が欲しいんだ？ 言ってみろ。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "resolve",
+      "bg": "darion_rock_camp",
+      "bgm": "reunion_warmth",
+      "text": "あんたが約束した『騙さなくていい明日』だよ。戦争が終わったら、ルヴェンのパン屋に付き合って。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "smile",
+      "bg": "darion_rock_camp",
+      "bgm": "reunion_warmth",
+      "text": "蜂蜜ビスケットを袋いっぱい買って、誰の顔色もうかがわずに白橋の上で笑いながら食べるの。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "darion_rock_camp",
+      "bgm": "reunion_warmth",
+      "text": "いいな、それ。安い報酬だ。パン屋が焼け落ちていたら、街一番の職人を探してでも用意しよう。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "laugh",
+      "bg": "darion_rock_camp",
+      "bgm": "reunion_warmth",
+      "text": "ふふ、約束だよレン！ ――もう逃げ道は探さない。あたしの居場所は、あんたの背中が見えるここさ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "darion_rock_camp",
+      "bgm": "reunion_warmth",
+      "text": "ああ、任せたぞカヤ。お前の目と耳があれば、どんな闇の中でも道を見失わない。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "darion_rock_camp",
+      "bgm": "reunion_warmth",
+      "text": "干し果物を分け合いながら、カヤはいつになく穏やかな笑みで夜空を見上げた。"
+    }
+  ]
+}
