@@ -88,5 +88,9 @@
     "spy_master":      {"name": "諜報頭領",     "tier": "advanced", "mov": 7},
     "black_iron_wyvern":{"name": "黒鉄竜騎将",  "tier": "advanced", "mov": 8, "flyer": true},
     "strategist":      {"name": "参謀",         "tier": "advanced", "mov": 6}
+  },
+  "meta": {
+    "loss_mode_default": "classic",
+    "rewind_per_chapter": 3
   }
 }
