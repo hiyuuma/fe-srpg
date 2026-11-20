@@ -1,13 +1,97 @@
 {
   "id": "ch13_fall_lothar",
-  "title": "ch13_fall_lothar（ダミー）",
+  "title": "第13章『黒鉄の空、落日の翼』ロタール撃破",
   "scenes": [
+    {
+      "speaker": "lothar",
+      "expression": "bitter",
+      "bg": "cliff_fortress_wind",
+      "bgm": "wind_river_quiet",
+      "text": "……見事だ、レン……第七班。模擬戦の外でも、貴様らの理想は折れなかったか……。"
+    },
+    {
+      "speaker": "lothar",
+      "expression": "calm",
+      "bg": "cliff_fortress_wind",
+      "bgm": "wind_river_quiet",
+      "text": "セヴェリーナ殿下は、一人で帝国の罪を背負うおつもりだ……。どうか、殿下を……頼む……。"
+    },
     {
       "speaker": "narrator",
       "expression": "",
-      "bg": "field_camp",
-      "bgm": "war_theme",
-      "text": "（ch13_fall_lothar：会話データ未着・シナリオレーン納品待ちのダミー）"
+      "bg": "cliff_fortress_wind",
+      "bgm": "wind_river_quiet",
+      "text": "最後の言葉を残し、ロタールは傷ついた愛竜と共に崩れゆく断崖の頂で静かに事切れた。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "cliff_fortress_wind",
+      "bgm": "wind_river_quiet",
+      "text": "団長を失った黒鉄竜騎団の残存兵たちは、深い敬礼を捧げたあと、帝都の空へと翼を返していった。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "cliff_fortress_wind",
+      "bgm": "wind_river_quiet",
+      "text": "風の強まる断崖の端。レンは岩に突き刺さったままの、黒鉄の紋章が刻まれた遺剣へ歩み寄った。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "serious",
+      "bg": "cliff_fortress_wind",
+      "bgm": "wind_river_quiet",
+      "text": "……大した男だったぜ、ロタール。最後まで一歩も退かず、一族の罪ごと空で散りやがった。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "bitter",
+      "bg": "cliff_fortress_wind",
+      "bgm": "wind_river_quiet",
+      "text": "空に生き、空に散った武人だ。……同じ飛兵として、せめて敬礼を捧げさせてくれ。"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "bitter",
+      "bg": "cliff_fortress_wind",
+      "bgm": "wind_river_quiet",
+      "text": "立派な将軍になったな、ロタール。……もし別の時代であれば、お前も第七班の隣で笑えたかもしれん。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "troubled",
+      "bg": "cliff_fortress_wind",
+      "bgm": "wind_river_quiet",
+      "text": "レン、その遺剣はどうするんですか？ 断崖の墓標として、ここに残していきますか？"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "cliff_fortress_wind",
+      "bgm": "wind_river_quiet",
+      "text": "いや、この黒鉄の剣は俺が収めて持っていく。断崖には竜紋のマントを結んで弔おう。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "serious",
+      "bg": "cliff_fortress_wind",
+      "bgm": "wind_river_quiet",
+      "text": "セヴェリーナのところへ届けるつもりか、レン。……あいつ、最期に殿下を頼むって言ってたもんな。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "cliff_fortress_wind",
+      "bgm": "wind_river_quiet",
+      "text": "ああ。ロタールが命を懸けて託した想いを、俺が直接セヴェリーナへ届ける。――安らかに眠れ、宿敵。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "cliff_fortress_wind",
+      "bgm": "wind_river_quiet",
+      "text": "夕暮れの断崖に黒竜紋のマントがはためく。レンはロタールの遺剣を腰に帯び、帝都の方角を見据えた。"
     }
   ]
 }
