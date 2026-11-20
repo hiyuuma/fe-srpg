@@ -1,13 +1,132 @@
 {
   "id": "ch13_intro",
-  "title": "ch13_intro（ダミー）",
+  "title": "第13章『黒鉄の空、落日の翼』導入",
   "scenes": [
     {
       "speaker": "narrator",
       "expression": "",
-      "bg": "field_camp",
-      "bgm": "war_theme",
-      "text": "（ch13_intro：会話データ未着・シナリオレーン納品待ちのダミー）"
+      "bg": "cliff_fortress_wind",
+      "bgm": "black_iron_wings",
+      "text": "山風が吹き荒れるカレヴ国境・蒼天の断崖要塞。落日の雲の下、黒鉄の竜騎隊が整然と翼を広げた。"
+    },
+    {
+      "speaker": "lothar",
+      "expression": "cold",
+      "bg": "cliff_fortress_wind",
+      "bgm": "black_iron_wings",
+      "text": "よくここまで辿り着いたな、第七班。だがカレヴ帝国の空は、ここで閉じさせてもらう。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "cliff_fortress_wind",
+      "bgm": "black_iron_wings",
+      "text": "ロタール、聞いてくれ！ 五年前の先帝暗殺は、帝国元老院の強硬派と共和国軍需商会の偽旗作戦だった。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "cliff_fortress_wind",
+      "bgm": "black_iron_wings",
+      "text": "ここに署名入りの原本がある。この戦争に大義はない。矛を収め、共に元老院を裁こう！"
+    },
+    {
+      "speaker": "lothar",
+      "expression": "stern",
+      "bg": "cliff_fortress_wind",
+      "bgm": "black_iron_wings",
+      "text": "……ふっ。わざわざその紙切れを見せに来たのか、特待生。そんな真相は、とうに知っている。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "surprised",
+      "bg": "cliff_fortress_wind",
+      "bgm": "black_iron_wings",
+      "text": "知っていたんですか！？ それなのに、どうして偽りの戦争を続けるんですか！"
+    },
+    {
+      "speaker": "lothar",
+      "expression": "cold",
+      "bg": "cliff_fortress_wind",
+      "bgm": "black_iron_wings",
+      "text": "我がクロイツ家もまた、その汚れた歯車の一部であった。だが、五年間で既に無数の血が流れたのだ。"
+    },
+    {
+      "speaker": "lothar",
+      "expression": "stern",
+      "bg": "cliff_fortress_wind",
+      "bgm": "black_iron_wings",
+      "text": "開戦の始まりがどれほど汚れていようと、今ここで翼を畳めば帝国の民が報復で焼かれる。"
+    },
+    {
+      "speaker": "lothar",
+      "expression": "resolve",
+      "bg": "cliff_fortress_wind",
+      "bgm": "black_iron_wings",
+      "text": "ゆえに私は、罪ごと空を飛ぶ。帝国軍人として、そして黒鉄竜騎団長として、貴様らを阻むのだ！"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "angry",
+      "bg": "cliff_fortress_wind",
+      "bgm": "black_iron_wings",
+      "text": "……なんて頑固な奴だ！ 罪も誇りも一人で抱えて、俺たちを全部跳ね返すってのかよ！"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "serious",
+      "bg": "cliff_fortress_wind",
+      "bgm": "black_iron_wings",
+      "text": "強風の中でも隊列が微塵も乱れていない。……同じ空を駆ける者として、侮れぬ相手だ。"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "stern",
+      "bg": "cliff_fortress_wind",
+      "bgm": "black_iron_wings",
+      "text": "あの男は言葉では引かんぞ、レン。自らの手で退路を断ち、セヴェリーナの盾となる覚悟を決めている。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "troubled",
+      "bg": "cliff_fortress_wind",
+      "bgm": "black_iron_wings",
+      "text": "……ロタールさんも、帝国の民とセヴェリーナさんを守るために、悪役を引き受けているんですね。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "resolve",
+      "bg": "cliff_fortress_wind",
+      "bgm": "black_iron_wings",
+      "text": "だったら中途半端な情けは失礼ってもんだぜ。こっちも全力でぶち抜いてやるしかねぇ！"
+    },
+    {
+      "speaker": "lothar",
+      "expression": "stern",
+      "bg": "cliff_fortress_wind",
+      "bgm": "black_iron_wings",
+      "text": "来い、レン、第七班！ 学園の模擬戦ではなかった『血の乗った刃』で、私の空を落としてみせろ！"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "serious",
+      "bg": "cliff_fortress_wind",
+      "bgm": "black_iron_wings",
+      "text": "対空陣地を押さえ、竜騎団の波状攻撃を凌げ。強風で弓の射線が変わることも忘れるな！"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "cliff_fortress_wind",
+      "bgm": "black_iron_wings",
+      "text": "お前の覚悟は受け取った、ロタール。――白橋隊、全軍展開！ 蒼天の断崖を突破する！"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "cliff_fortress_wind",
+      "bgm": "black_iron_wings",
+      "text": "落日の光を背に受けた黒鉄の翼が急降下する。五年の因縁を決する断崖の決戦が幕を開けた。"
     }
   ]
 }
