@@ -1,0 +1,160 @@
+{
+  "id": "support_killian_mireille_a",
+  "title": "支援A：キリアン × ミレイユ『破り捨てた契約書の先』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "canal_warehouse_camp",
+      "bgm": "camp_night_quiet",
+      "text": "運河畔の占領倉庫・夜。明かりの下で暗号手帳を広げるミレイユの机に、温かい茶杯が置かれた。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "calm",
+      "bg": "canal_warehouse_camp",
+      "bgm": "camp_night_quiet",
+      "text": "まだ起きてたのか、お嬢。五年前と変わらねぇな、図面を広げると寝食を忘れる癖は。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "surprised",
+      "bg": "canal_warehouse_camp",
+      "bgm": "camp_night_quiet",
+      "text": "キリアン……！ ありがとうございます。でも、あなたのほうこそ傷の具合はもう大丈夫なんですか？"
+    },
+    {
+      "speaker": "killian",
+      "expression": "smirk",
+      "bg": "canal_warehouse_camp",
+      "bgm": "camp_night_quiet",
+      "text": "かすり傷だよ。それより、あの東運河で契約書を破り捨てたおかげで、今や俺も立派な無職だぜ。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "bitter",
+      "bg": "canal_warehouse_camp",
+      "bgm": "camp_night_quiet",
+      "text": "……ごめんなさい。五年前「兵器の数式は書かない」と言ったのに、結局わたしは書かされて……。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "troubled",
+      "bg": "canal_warehouse_camp",
+      "bgm": "camp_night_quiet",
+      "text": "家族を盾に取られて逆らえなかった。ルヴェンの橋が焼かれたとき、自分が許せなくて逃げ出したんです。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "calm",
+      "bg": "canal_warehouse_camp",
+      "bgm": "camp_night_quiet",
+      "text": "謝るなよ、ミレイユ。俺も同じだ。部下を食わせるためだと言い訳して、血塗れの契約を守ってた。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "bitter",
+      "bg": "canal_warehouse_camp",
+      "bgm": "camp_night_quiet",
+      "text": "でもな、お前が兵器局から亡命したと聞いた日から、矢を番える指が妙に重くなってたんだよ。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "surprised",
+      "bg": "canal_warehouse_camp",
+      "bgm": "reunion_warmth",
+      "text": "キリアン……？ それで、東運河でわたしとレンさんを撃たずに契約を破ってくれたんですか？"
+    },
+    {
+      "speaker": "killian",
+      "expression": "smile",
+      "bg": "canal_warehouse_camp",
+      "bgm": "reunion_warmth",
+      "text": "五年前の夕暮れ、お嬢に『人を焼く道具』って睨まれた顔が、ずっと頭から離れなくてな。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "grin",
+      "bg": "canal_warehouse_camp",
+      "bgm": "reunion_warmth",
+      "text": "採算も日当も最悪だが、たまには金にならない理想に賭けるのも悪くないってワケさ。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "shy",
+      "bg": "canal_warehouse_camp",
+      "bgm": "reunion_warmth",
+      "text": "……ふふ、もう。そうやってすぐ軽口で誤魔化すところ、昔と少しも変わってませんね。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "resolve",
+      "bg": "canal_warehouse_camp",
+      "bgm": "reunion_warmth",
+      "text": "でも嬉しいです。あなたとまた同じ側で、嘘を暴くために頭を使えることが。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "calm",
+      "bg": "canal_warehouse_camp",
+      "bgm": "reunion_warmth",
+      "text": "ああ。……ところで、戦争が終わったらお嬢はどうするつもりだ？ 共和国へ戻るのか？"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "smile",
+      "bg": "canal_warehouse_camp",
+      "bgm": "reunion_warmth",
+      "text": "はい。導晶石を兵器じゃなく、寒い土地を温める炉として広め直します。きっと儲かりませんけど。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "smirk",
+      "bg": "canal_warehouse_camp",
+      "bgm": "reunion_warmth",
+      "text": "そいつは大赤字だな。……まあ、放っておくとお嬢はまた実験室を吹っ飛ばすからな。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "smile",
+      "bg": "canal_warehouse_camp",
+      "bgm": "reunion_warmth",
+      "text": "よかったら、その赤字研究の護衛と会計係、俺に回してくれないか？ 報酬は安くて構わねぇ。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "surprised",
+      "bg": "canal_warehouse_camp",
+      "bgm": "reunion_warmth",
+      "text": "えっ……いいんですか！？ でも、お給金は本当に少ししかお出しできませんよ？"
+    },
+    {
+      "speaker": "killian",
+      "expression": "laugh",
+      "bg": "canal_warehouse_camp",
+      "bgm": "reunion_warmth",
+      "text": "構わねぇよ。学園時代の修理費のツケ、一生かけて分割で返してもらうつもりだからな。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "smile",
+      "bg": "canal_warehouse_camp",
+      "bgm": "reunion_warmth",
+      "text": "あはは、それなら利子だけは負けてくださいね。……では契約成立です、キリアン！"
+    },
+    {
+      "speaker": "killian",
+      "expression": "grin",
+      "bg": "canal_warehouse_camp",
+      "bgm": "reunion_warmth",
+      "text": "おう、毎度あり。……ほら、茶が冷めるぞ。今夜はもう手帳を閉じて寝ろよ、お嬢。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "canal_warehouse_camp",
+      "bgm": "reunion_warmth",
+      "text": "運河の波音が響く倉庫の隅で、二人は新しい契約を交わすように穏やかに笑い合った。"
+    }
+  ]
+}

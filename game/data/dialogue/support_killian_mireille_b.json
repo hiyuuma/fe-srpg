@@ -1,0 +1,139 @@
+{
+  "id": "support_killian_mireille_b",
+  "title": "支援B：キリアン × ミレイユ『値札のつかない技術』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "winter_tension",
+      "text": "夕暮れの中庭。本国メルカからの報告書を読み終えたミレイユが、珍しく険しい顔で立ち止まっていた。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "winter_tension",
+      "text": "おや、お嬢。珍しいな、本を読みながら歩いて転ばないなんて。……どうかしたのか？"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "serious",
+      "bg": "academy_courtyard",
+      "bgm": "winter_tension",
+      "text": "キリアン……共和国の軍需商会が、白嶺の導晶石を使った大型兵器の試作を始めたそうです。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "winter_tension",
+      "text": "ふーん、大口契約が取れたってワケだ。まあ、戦争の気配が濃くなれば武器が売れるのは道理だろ。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "道理……？ わたしたちが研究してきた精製理論が、街を焼く兵器に使われるんですよ！？"
+    },
+    {
+      "speaker": "killian",
+      "expression": "bitter",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "おいおい、そんな顔すんな。導晶石は商品だ。暖房炉でも砲弾でも、稼げるならやるのがメルカさ。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "angry",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "……やめてください！ 導晶石は冬の凍えを消す技術です。人を焼く道具を『商品』と呼ばないで！"
+    },
+    {
+      "speaker": "killian",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "…………っ。珍しく本気で怒ったな、お嬢。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "serious",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "わたしの家が導晶石を研究してきたのは、寒い夜に子どもが凍えないようにするためです。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "resolve",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "もし国が兵器を作れと命じても、わたしは絶対に数式を書きません。採算より大事な線があります！"
+    },
+    {
+      "speaker": "killian",
+      "expression": "bitter",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "……綺麗な理屈だな。だがなミレイユ、商会に逆らえばお前の家族も奨学金も、一晩で潰されるんだぜ。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "cold",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "俺たちは傭兵と研究者の端くれだ。契約書に判を押されたら、黙って日当分だけ働くしかねぇんだよ。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "troubled",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "キリアンはそれで納得してるんですか？ 誰かが死ぬ契約でも、お金さえもらえれば平気なんですか？"
+    },
+    {
+      "speaker": "killian",
+      "expression": "bitter",
+      "bg": "academy_courtyard",
+      "bgm": "winter_tension",
+      "text": "…………平気なわけあるかよ。……ちっ、今のなしだ。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "winter_tension",
+      "text": "キリアン……？"
+    },
+    {
+      "speaker": "killian",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "winter_tension",
+      "text": "これ以上喋ると割に合わん。……お嬢はそのまま、人を温める研究だけしてりゃいいんだよ。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "serious",
+      "bg": "academy_courtyard",
+      "bgm": "winter_tension",
+      "text": "待ってください！ あなたの本心、まだ聞けていません……！"
+    },
+    {
+      "speaker": "killian",
+      "expression": "bitter",
+      "bg": "academy_courtyard",
+      "bgm": "winter_tension",
+      "text": "本心なんて金にならねぇよ。――じゃあな、ミレイユ。夜露で眼鏡が曇る前に帰れ。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "winter_tension",
+      "text": "軽口で煙に巻いて立ち去るキリアンの背中が、その夕暮れだけは少し小さく見えた。"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "support_killian_mireille_c",
+  "title": "支援C：キリアン × ミレイユ『煙の上がった請求書』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "午後の士官学校・中庭。煤だらけの顔で咳き込むミレイユの前に、キリアンが一枚の紙を突きつけた。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "bitter",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "やれやれ……お嬢、また実験室を吹っ飛ばしたのか？ 今月だけで三回目だぜ。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "troubled",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "けほっ……ち、違います！ 導晶石の配列を変えれば、理論上は火力が三割増えるはずで……！"
+    },
+    {
+      "speaker": "killian",
+      "expression": "smirk",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "で、三割増えた火力が机と窓枠を丸焦げにしたってワケだ。ほら、こいつが修理費の請求書。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "ひゃっ！？ 銀貨百二十枚……！？ ちょっと待ってください、昨日より桁が増えてますよ！"
+    },
+    {
+      "speaker": "killian",
+      "expression": "grin",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "先月立て替えた分と合算して三桁突破だ。メルカ商業共和国の流儀で、ちゃんと利子も乗せてあるぜ。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "troubled",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "えっ、利子がつくんですか！？ 来月の奨学金から分割でお支払いしますから、どうか利率だけは……！"
+    },
+    {
+      "speaker": "killian",
+      "expression": "laugh",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "ははっ、泣きそうな顔すんなよ。――ほら、顔に煤がついてるぜ。じっとしてろ。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "キリアンは手巾でミレイユの頬の煤を雑に拭うと、懐から新しい羊皮紙の束を取り出した。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "あっ……それ、さっき焦がしてしまった研究ノートと同じ規格の羊皮紙じゃないですか！"
+    },
+    {
+      "speaker": "killian",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "どうせまた燃やすと思って、街の文具屋で安いのを見繕っておいたのさ。ありがたく使え。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "ありがとうございます、キリアン！ ……あ、でもこれ、請求書に上乗せされるんじゃ……。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "smirk",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "おっと、そいつは別料金だぜ。ただし、今度の演習で俺の弓の援護をしてくれるならチャラにしてやる。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "resolve",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "もちろんです！ 今すぐ導晶石の配列を再計算して、完璧な援護魔法を仕上げますね！"
+    },
+    {
+      "speaker": "killian",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "おい待て、実験室へ戻る前に袖の火の粉を消せ！ ……ったく、目が離せねぇお嬢だぜ。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "きゃっ、本当だ、また焦がしましたーっ！"
+    }
+  ]
+}
