@@ -39,6 +39,11 @@ func run() -> void:
 		Ph.DIALOGUE, Ph.PREP, Ph.MAP, Ph.DIALOGUE, Ph.BASE,      # prologue + first base
 		Ph.DIALOGUE, Ph.PREP, Ph.MAP, Ph.DIALOGUE, Ph.BASE,      # ch1 + academy base
 		Ph.DIALOGUE, Ph.PREP, Ph.MAP, Ph.DIALOGUE, Ph.BASE,      # ch2 + academy base
+		Ph.DIALOGUE, Ph.PREP, Ph.MAP, Ph.DIALOGUE, Ph.BASE,      # ch3 + academy base
+		Ph.DIALOGUE, Ph.PREP, Ph.MAP, Ph.DIALOGUE, Ph.BASE,      # ch4 + academy base
+		Ph.DIALOGUE, Ph.PREP, Ph.MAP, Ph.DIALOGUE, Ph.BASE,      # ch5 + academy base
+		Ph.DIALOGUE, Ph.PREP, Ph.MAP, Ph.DIALOGUE,               # ch6 (no base: school dissolves)
+		Ph.DIALOGUE,                                           # interlude_intro
 		Ph.DIALOGUE, Ph.BASE, Ph.PREP, Ph.MAP, Ph.DIALOGUE,      # ch8 intro + field camp + map + outro
 		Ph.END,
 	]

@@ -11,7 +11,7 @@ func _ready() -> void:
 	vb.offset_bottom = 80
 	add_child(vb)
 	var lbl := Label.new()
-	lbl.text = "バーティカルスライス完了\n序章〜第2章＋第8章モデルを走破しました。"
+	lbl.text = "バーティカルスライス完了\n序章〜第6章＋幕間＋第8章モデルを走破しました。"
 	lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	vb.add_child(lbl)
 	var btn := Button.new()

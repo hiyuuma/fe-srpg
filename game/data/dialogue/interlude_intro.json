@@ -1,0 +1,13 @@
+{
+ "id": "interlude_intro",
+ "title": "幕間（ダミー）",
+ "scenes": [
+  {
+   "speaker": "narrator",
+   "expression": "",
+   "bg": "academy_courtyard",
+   "bgm": "academy_daily",
+   "text": "士官学校の解散から、五年の歳月が流れた。（ダミー）"
+  }
+ ]
+}

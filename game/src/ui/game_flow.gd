@@ -1,7 +1,7 @@
 extends Node
-## S03: Chapter flow coordinator — drives the vertical slice script:
-## title → prologue(dlg→map→dlg) → base → ch1 → base → ch2 → base
-##       → timeskip → ch8 model(base→map→dlg) → slice-complete screen.
+## S03/A02: Chapter flow coordinator — drives the slice script:
+## title → prologue → base → ch1..ch6 (each: dlg→map→dlg, academy base
+## after ch1-ch5) → interlude → timeskip → ch8 model → slice-complete.
 ## Holds shared session state for UI layers; does not mutate Phase-2 logic classes.
 
 enum Phase { TITLE, DIALOGUE, PREP, MAP, BASE, END }
@@ -23,6 +23,22 @@ const SLICE_SCRIPT := [
 	{"kind": "map", "id": "ch2"},
 	{"kind": "dialogue", "id": "ch2_outro"},
 	{"kind": "base", "ap": "academy"},
+	{"kind": "dialogue", "id": "ch3_intro"},
+	{"kind": "map", "id": "ch3"},
+	{"kind": "dialogue", "id": "ch3_outro"},
+	{"kind": "base", "ap": "academy"},
+	{"kind": "dialogue", "id": "ch4_intro"},
+	{"kind": "map", "id": "ch4"},
+	{"kind": "dialogue", "id": "ch4_outro"},
+	{"kind": "base", "ap": "academy"},
+	{"kind": "dialogue", "id": "ch5_intro"},
+	{"kind": "map", "id": "ch5"},
+	{"kind": "dialogue", "id": "ch5_outro"},
+	{"kind": "base", "ap": "academy"},
+	{"kind": "dialogue", "id": "ch6_intro"},
+	{"kind": "map", "id": "ch6"},
+	{"kind": "dialogue", "id": "ch6_outro"},
+	{"kind": "dialogue", "id": "interlude_intro"},
 	{"kind": "timeskip"},
 	{"kind": "dialogue", "id": "ch8_intro"},
 	{"kind": "base", "ap": "field_camp"},
