@@ -33,6 +33,9 @@ func _attack_cells(u: Unit, target: Unit, cells: Dictionary) -> Array[Vector2i]:
 ## units: all units on the map (used for occupancy + target list).
 ## Returns {"action": "attack"|"move"|"wait", "dest": Vector2i, "target": Unit|null}
 func decide(u: Unit, grid: MapGrid, units: Array) -> Dictionary:
+	# aftermath: units whose commander fell break off the attack
+	if u.retreating:
+		return {"action": "wait", "dest": u.pos, "target": null}
 	var foes: Array = []
 	var blocked := {}
 	for o in units:

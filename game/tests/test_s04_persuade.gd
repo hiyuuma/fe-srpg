@@ -10,7 +10,7 @@ var db: DataDB
 
 func run() -> void:
 	db = DataDB.load_default()
-	var loaded: Dictionary = MapLoader.load_map(db, "res://data/maps/ch8_model.json")
+	var loaded: Dictionary = MapLoader.load_map(db, "res://data/maps/ch8.json")
 	var meta: Dictionary = loaded["meta"]
 	var units: Array = MapLoader.spawn_units(db, meta)
 	var p: Dictionary = meta["persuade"]

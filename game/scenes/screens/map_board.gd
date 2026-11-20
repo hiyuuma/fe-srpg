@@ -11,6 +11,7 @@ var units: Array = []
 var cursor: Vector2i = Vector2i.ZERO
 var move_range: Dictionary = {}
 var path_cells: Array = []
+var relics: Array = []              # B03 aftermath relic markers {pos,name}
 var tile_px: float = 48.0
 var cam_offset: Vector2 = Vector2.ZERO
 var zoom: float = 1.0
@@ -74,6 +75,11 @@ func _draw() -> void:
 		draw_rect(rect, Color(1, 1, 0.35, 0.45))
 	var cur_rect := Rect2(Vector2(cursor) * tile_px * zoom + cam_offset, Vector2.ONE * tile_px * zoom)
 	draw_rect(cur_rect, Color(1, 1, 1, 0.9), false, 2.0)
+	for r in relics:
+		var rr := Rect2(Vector2(r["pos"]) * tile_px * zoom + cam_offset, Vector2.ONE * tile_px * zoom)
+		draw_rect(rr, Color(0.2, 0.15, 0.25, 0.55))
+		draw_string(ThemeDB.fallback_font, rr.position + Vector2(rr.size.x * 0.35, rr.size.y * 0.7),
+			"†", HORIZONTAL_ALIGNMENT_LEFT, -1, int(22 * zoom), Color(0.9, 0.85, 0.7))
 	for u in units:
 		if not u.is_alive():
 			continue

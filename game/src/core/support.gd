@@ -47,8 +47,13 @@ func rank(a: String, b: String, war_phase := false) -> String:
 ##   "pairs": [[a,b],...] the rank check applies to ANY of these pairs
 ##   "flags": [name,...] ctx.flags must mark all true (e.g. watcher defeated)
 ##   "allies_alive": [id,...] all must be alive in ctx.alive
+##   "never": true marks a boss who can never be persuaded (e.g. Lothar);
+##     the talk command still appears for the boss dialogue, but the
+##     persuade resolution always fails.
 ## ctx: {"war_phase": bool, "flags": Dictionary, "alive": Dictionary}
 func can_persuade(cond: Dictionary, ctx: Dictionary) -> bool:
+	if cond.get("never", false):
+		return false
 	var war: bool = ctx.get("war_phase", false)
 	var need_rank: String = cond.get("rank", "B")
 	var pairs: Array = cond.get("pairs", [])

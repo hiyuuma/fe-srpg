@@ -52,8 +52,49 @@ static func apply_persuade(meta: Dictionary, units: Array, target_id: String) ->
 		return false
 	u.alive = false
 	u.hp = 0
+	u.retreating = true   # withdrew, not slain — no aftermath relic/fall
 	meta["victory"] = {"type": "defeat_all"}
 	return true
+
+## B03: "倒した相手のその後" — data-driven aftermath for slain named
+## enemy commanders. meta["aftermath"] is a dict of enemy_id -> entry:
+##   {"fall_dialogue": "chN_fall_x",        # last words shown on kill
+##    "relic": {"name": "折れた剣..."},      # relic left on the death tile
+##    "squad_retreat": true}                # remaining grunts lose the will
+## For each dead enemy with an entry (once each, tracked in
+## meta["_aftermath_done"]): sets flags["fell_<id>"] (persisted to the
+## save via GameFlow.flags), records the relic + fall dialogue id, and
+## marks surviving non-boss enemies `retreating`.
+## Returns {"relics": [{pos,name}], "fall_dialogues": [ids],
+##          "retreated": int, "flags": {name: true}}.
+static func apply_aftermath(meta: Dictionary, units: Array, flags: Dictionary) -> Dictionary:
+	var out := {"relics": [], "fall_dialogues": [], "retreated": 0, "flags": {}}
+	var done: Array = meta.get("_aftermath_done", [])
+	var af: Dictionary = meta.get("aftermath", {})
+	for u in units:
+		if u.faction != "enemy" or u.is_alive() or u.retreating or u.id in done:
+			continue
+		var entry: Dictionary = af.get(u.id, {})
+		if entry.is_empty():
+			continue
+		done.append(u.id)
+		var flag: String = "fell_" + u.id
+		flags[flag] = true
+		out["flags"][flag] = true
+		if entry.has("relic"):
+			out["relics"].append({
+				"pos": u.pos,
+				"name": String(entry["relic"].get("name", "遺留品")),
+			})
+		if String(entry.get("fall_dialogue", "")) != "":
+			out["fall_dialogues"].append(String(entry["fall_dialogue"]))
+		if entry.get("squad_retreat", false):
+			for e in units:
+				if e.faction == "enemy" and e.is_alive() and not e.is_boss:
+					e.retreating = true
+					out["retreated"] += 1
+	meta["_aftermath_done"] = done
+	return out
 
 ## A03: scripted map events (e.g. ch6 truth reveal -> reinforcement wave
 ## + victory condition change). meta["events"] is a list of:

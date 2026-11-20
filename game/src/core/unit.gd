@@ -17,6 +17,7 @@ var is_boss: bool = false             # F03: bosses hold position
 var flag_on_death: String = ""        # set into GameFlow.flags when this unit dies
 var growth_acc: Dictionary = {}        # fixed-growth accumulators (F04)
 var acted: bool = false
+var retreating: bool = false           # aftermath: lost the will to fight, waits/withdraws
 
 static func from_char_def(char_id: String, def: Dictionary, cls: Dictionary) -> Unit:
 	var u := Unit.new()
@@ -43,7 +44,7 @@ func to_dict() -> Dictionary:
 		"pos": [pos.x, pos.y], "stats": stats.duplicate(), "hp": hp,
 		"level": level, "exp": exp, "alive": alive, "flyer": flyer,
 		"is_boss": is_boss, "flag_on_death": flag_on_death,
-		"growth_acc": growth_acc.duplicate(),
+		"growth_acc": growth_acc.duplicate(), "retreating": retreating,
 	}
 
 static func from_dict(d: Dictionary) -> Unit:
@@ -63,4 +64,5 @@ static func from_dict(d: Dictionary) -> Unit:
 	u.is_boss = d.get("is_boss", false)
 	u.flag_on_death = d.get("flag_on_death", "")
 	u.growth_acc = d.get("growth_acc", {}).duplicate()
+	u.retreating = d.get("retreating", false)
 	return u

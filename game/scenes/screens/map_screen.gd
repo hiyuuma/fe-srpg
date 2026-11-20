@@ -36,6 +36,9 @@ var talk_player: DialoguePlayer
 var talk_on_close: Callable
 var turn_count: int = 0
 var battle_over: bool = false
+var relics: Array = []              # B03 aftermath relic markers {pos,name}
+var pending_fall: Array = []        # B03 queued chN_fall_* dialogue ids
+var pending_victory: bool = false   # deferred until fall dialogue closed
 
 func _ready() -> void:
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
@@ -45,6 +48,7 @@ func _ready() -> void:
 	grid = loaded["grid"]
 	units = MapLoader.spawn_units(GameFlow.db, map_data)
 	_apply_roster()
+	_spawn_recruited()
 	_apply_init_supports()
 	cbt = Combat.new(GameFlow.db)
 	ai = EnemyAI.new(GameFlow.db)
@@ -59,6 +63,31 @@ func _apply_roster() -> void:
 		var r: Unit = GameFlow.roster[u.id]
 		u.stats = r.stats.duplicate()
 		u.hp = mini(u.stats.get("hp", 1), maxi(r.hp, 1))
+		u.level = r.level
+		u.exp = r.exp
+		u.class_id = r.class_id
+		u.weapon_id = r.weapon_id
+		u.flyer = r.flyer
+
+## B02/B04: classmates saved by persuasion join the roster; maps list
+## them under "deploy_if_roster" so they sortie only if recruited.
+func _spawn_recruited() -> void:
+	for sp in map_data.get("deploy_if_roster", []):
+		var id := String(sp["id"])
+		if not GameFlow.roster.has(id):
+			continue
+		var taken := false
+		for u in units:
+			if u.id == id:
+				taken = true
+		if taken:
+			continue
+		var u: Unit = MapLoader._spawn_one(GameFlow.db, sp, "player")
+		units.append(u)
+		# recruit carries the roster stats, not the spawn defaults
+		var r: Unit = GameFlow.roster[id]
+		u.stats = r.stats.duplicate()
+		u.hp = u.stats.get("hp", 1)
 		u.level = r.level
 		u.exp = r.exp
 		u.class_id = r.class_id
@@ -421,9 +450,14 @@ func _resolve_persuade() -> void:
 		"alive": alive,
 	}
 	var ok := GameFlow.support.can_persuade(p.get("cond", {}), ctx)
-	if ok and MapRules.apply_persuade(map_data, units, String(p["target"])):
+	var target_id := String(p["target"])
+	if ok and MapRules.apply_persuade(map_data, units, target_id):
 		selected.acted = true
-		hud.text = "説得成功！ %s が撤退した。残敵を掃討せよ！" % String(p["target"])
+		# B03: rescue branch — flag the save and optionally recruit the unit
+		GameFlow.flags["saved_" + target_id] = true
+		if p.get("join", false):
+			_recruit_target(target_id)
+		hud.text = "説得成功！ %s が撤退した。残敵を掃討せよ！" % target_id
 	else:
 		hud.text = "説得は届かなかった……"
 	mode = ActionMode.SELECT
@@ -434,6 +468,25 @@ func _resolve_persuade() -> void:
 		return
 	if _all_player_acted():
 		_enemy_phase()
+
+## Persuaded commander joins the persistent roster as a player unit.
+func _recruit_target(target_id: String) -> void:
+	for u in units:
+		if u.id != target_id:
+			continue
+		var r := Unit.new()
+		r.id = u.id
+		r.faction = "player"
+		r.class_id = u.class_id
+		r.weapon_id = u.weapon_id
+		r.stats = u.stats.duplicate()
+		r.hp = r.stats.get("hp", 1)
+		r.level = u.level
+		r.exp = u.exp
+		r.alive = true
+		r.flyer = u.flyer
+		GameFlow.roster[r.id] = r
+		return
 
 func _cancel_attack() -> void:
 	forecast_panel.visible = false
@@ -480,6 +533,20 @@ func _check_deaths() -> void:
 				hud.text = "ロスト（クラシック）— タイトルで再開してください"
 			elif sig == "retreat":
 				hud.text = "撤退（カジュアル）"
+	_apply_aftermath()
+
+## B03: data-driven aftermath — relic on the death tile, squad morale
+## break (retreat diff), fell_<id> flag into the save, fall dialogue queue.
+func _apply_aftermath() -> void:
+	var fx: Dictionary = MapRules.apply_aftermath(map_data, units, GameFlow.flags)
+	for r in fx["relics"]:
+		relics.append(r)
+		board.relics = relics
+		board.queue_redraw()
+	for d in fx["fall_dialogues"]:
+		pending_fall.append(d)
+	if int(fx["retreated"]) > 0:
+		hud.text = "敵将を討った！ 残兵は戦意を失い撤退を始めた"
 
 func _check_victory() -> bool:
 	if battle_over:
@@ -489,7 +556,12 @@ func _check_victory() -> bool:
 			battle_over = true
 			hud.text = "クリア！ 拠点へ"
 			GameFlow.store_turn_snapshot(units)
-			get_tree().create_timer(0.8).timeout.connect(func(): GameFlow.on_map_victory(units))
+			# B03: play queued fall dialogues before leaving the map
+			if not pending_fall.is_empty():
+				pending_victory = true
+				_show_talk_window(String(pending_fall[0]), _on_fall_dialogue_closed)
+			else:
+				get_tree().create_timer(0.8).timeout.connect(func(): GameFlow.on_map_victory(units))
 			return true
 		"defeat":
 			battle_over = true
@@ -500,6 +572,17 @@ func _check_victory() -> bool:
 			get_tree().create_timer(1.5).timeout.connect(func(): GameFlow._change(GameFlow.Phase.TITLE))
 			return true
 	return false
+
+## Chain remaining fall dialogues, then release the deferred victory.
+func _on_fall_dialogue_closed() -> void:
+	if not pending_fall.is_empty():
+		pending_fall.pop_front()
+	if not pending_fall.is_empty():
+		_show_talk_window(String(pending_fall[0]), _on_fall_dialogue_closed)
+		return
+	if pending_victory:
+		pending_victory = false
+		get_tree().create_timer(0.8).timeout.connect(func(): GameFlow.on_map_victory(units))
 
 func _open_status() -> void:
 	var u := selected if selected else _first_player_alive()
