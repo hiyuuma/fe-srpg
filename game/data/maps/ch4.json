@@ -1,0 +1,352 @@
+{
+ "id": "ch4",
+ "title": "ダリオン辺境・廃墟砦",
+ "chapter": "ch4",
+ "width": 16,
+ "height": 12,
+ "tiles": [
+  "forest",
+  "forest",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "forest",
+  "forest",
+  "forest",
+  "plain",
+  "plain",
+  "plain",
+  "wall",
+  "wall",
+  "wall",
+  "plain",
+  "plain",
+  "plain",
+  "wall",
+  "wall",
+  "wall",
+  "plain",
+  "plain",
+  "forest",
+  "plain",
+  "plain",
+  "plain",
+  "wall",
+  "floor",
+  "floor",
+  "floor",
+  "wall",
+  "plain",
+  "wall",
+  "floor",
+  "floor",
+  "floor",
+  "wall",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "wall",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "wall",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "wall",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "wall",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "wall",
+  "wall",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "wall",
+  "wall",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "wall",
+  "wall",
+  "floor",
+  "floor",
+  "wall",
+  "wall",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "forest",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "forest",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "forest",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "forest",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain"
+ ],
+ "player_spawns": [
+  {
+   "id": "ren",
+   "x": 7,
+   "y": 10
+  },
+  {
+   "id": "severina",
+   "x": 8,
+   "y": 10
+  },
+  {
+   "id": "dirk",
+   "x": 6,
+   "y": 10
+  },
+  {
+   "id": "nicholas",
+   "x": 9,
+   "y": 10
+  },
+  {
+   "id": "killian",
+   "x": 5,
+   "y": 11
+  },
+  {
+   "id": "mireille",
+   "x": 10,
+   "y": 11
+  },
+  {
+   "id": "emile",
+   "x": 7,
+   "y": 11
+  },
+  {
+   "id": "sigrid",
+   "x": 4,
+   "y": 10
+  },
+  {
+   "id": "goran",
+   "x": 11,
+   "y": 10
+  },
+  {
+   "id": "kaya",
+   "x": 8,
+   "y": 11
+  }
+ ],
+ "npc_spawns": [
+  {
+   "id": "inspector",
+   "x": 8,
+   "y": 3
+  }
+ ],
+ "enemy_spawns": [
+  {
+   "id": "volk",
+   "x": 8,
+   "y": 5,
+   "boss": true
+  },
+  {
+   "id": "rad_sword",
+   "x": 5,
+   "y": 3
+  },
+  {
+   "id": "rad_sword",
+   "x": 10,
+   "y": 3
+  },
+  {
+   "id": "rad_lance",
+   "x": 6,
+   "y": 4
+  },
+  {
+   "id": "rad_lance",
+   "x": 9,
+   "y": 4
+  },
+  {
+   "id": "rad_axe",
+   "x": 4,
+   "y": 4
+  },
+  {
+   "id": "rad_axe",
+   "x": 11,
+   "y": 4
+  },
+  {
+   "id": "rad_bow",
+   "x": 5,
+   "y": 2
+  },
+  {
+   "id": "rad_bow",
+   "x": 8,
+   "y": 2
+  },
+  {
+   "id": "rad_scout",
+   "x": 6,
+   "y": 6
+  },
+  {
+   "id": "rad_scout",
+   "x": 9,
+   "y": 6
+  },
+  {
+   "id": "rad_sword",
+   "x": 3,
+   "y": 8
+  },
+  {
+   "id": "rad_bow",
+   "x": 12,
+   "y": 8
+  }
+ ],
+ "reinforcements": [
+  {
+   "turn": 4,
+   "spawns": [
+    {
+     "id": "rad_scout",
+     "x": 15,
+     "y": 0
+    },
+    {
+     "id": "rad_axe",
+     "x": 14,
+     "y": 0
+    }
+   ]
+  }
+ ],
+ "victory": {
+  "type": "boss",
+  "boss": "volk",
+  "protect": [
+   "inspector"
+  ]
+ }
+}

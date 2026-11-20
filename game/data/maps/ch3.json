@@ -1,0 +1,347 @@
+{
+ "id": "ch3",
+ "title": "白嶺鉱床外縁・山道",
+ "chapter": "ch3",
+ "width": 16,
+ "height": 12,
+ "tiles": [
+  "cliff",
+  "cliff",
+  "mountain",
+  "mountain",
+  "mountain",
+  "mountain",
+  "mountain",
+  "mountain",
+  "mountain",
+  "mountain",
+  "mountain",
+  "mountain",
+  "mountain",
+  "mountain",
+  "cliff",
+  "cliff",
+  "cliff",
+  "mountain",
+  "mountain",
+  "fort",
+  "fort",
+  "mountain",
+  "mountain",
+  "mountain",
+  "mountain",
+  "mountain",
+  "mountain",
+  "fort",
+  "fort",
+  "mountain",
+  "cliff",
+  "cliff",
+  "mountain",
+  "mountain",
+  "plain",
+  "plain",
+  "plain",
+  "mountain",
+  "mountain",
+  "mountain",
+  "mountain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "mountain",
+  "cliff",
+  "mountain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "mountain",
+  "mountain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "mountain",
+  "cliff",
+  "plain",
+  "plain",
+  "forest",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "forest",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "mountain",
+  "plain",
+  "plain",
+  "forest",
+  "forest",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "forest",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "forest",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "forest",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "forest",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain"
+ ],
+ "player_spawns": [
+  {
+   "id": "ren",
+   "x": 1,
+   "y": 9
+  },
+  {
+   "id": "severina",
+   "x": 1,
+   "y": 10
+  },
+  {
+   "id": "dirk",
+   "x": 2,
+   "y": 9
+  },
+  {
+   "id": "nicholas",
+   "x": 2,
+   "y": 10
+  },
+  {
+   "id": "killian",
+   "x": 0,
+   "y": 9
+  },
+  {
+   "id": "mireille",
+   "x": 0,
+   "y": 10
+  },
+  {
+   "id": "emile",
+   "x": 1,
+   "y": 11
+  },
+  {
+   "id": "sigrid",
+   "x": 3,
+   "y": 9
+  },
+  {
+   "id": "goran",
+   "x": 3,
+   "y": 10
+  },
+  {
+   "id": "kaya",
+   "x": 2,
+   "y": 11
+  }
+ ],
+ "enemy_spawns": [
+  {
+   "id": "gotz",
+   "x": 11,
+   "y": 1,
+   "boss": true
+  },
+  {
+   "id": "smg_sword",
+   "x": 10,
+   "y": 2
+  },
+  {
+   "id": "smg_sword",
+   "x": 12,
+   "y": 3
+  },
+  {
+   "id": "smg_axe",
+   "x": 9,
+   "y": 3
+  },
+  {
+   "id": "smg_axe",
+   "x": 13,
+   "y": 4
+  },
+  {
+   "id": "smg_bow",
+   "x": 11,
+   "y": 2
+  },
+  {
+   "id": "smg_bow",
+   "x": 14,
+   "y": 3
+  },
+  {
+   "id": "smg_lance",
+   "x": 10,
+   "y": 4
+  },
+  {
+   "id": "clan_axe",
+   "x": 4,
+   "y": 3
+  },
+  {
+   "id": "clan_axe",
+   "x": 5,
+   "y": 4
+  },
+  {
+   "id": "clan_lance",
+   "x": 3,
+   "y": 5
+  }
+ ],
+ "reinforcements": [
+  {
+   "turn": 3,
+   "spawns": [
+    {
+     "id": "smg_sword",
+     "x": 15,
+     "y": 6
+    },
+    {
+     "id": "smg_bow",
+     "x": 15,
+     "y": 8
+    }
+   ]
+  },
+  {
+   "turn": 5,
+   "spawns": [
+    {
+     "id": "clan_axe",
+     "x": 0,
+     "y": 5
+    },
+    {
+     "id": "clan_lance",
+     "x": 1,
+     "y": 4
+    }
+   ]
+  }
+ ],
+ "victory": {
+  "type": "boss",
+  "boss": "gotz"
+ }
+}

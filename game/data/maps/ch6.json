@@ -1,0 +1,401 @@
+{
+ "id": "ch6",
+ "title": "ルヴェン条約会議場・白橋前庭",
+ "chapter": "ch6",
+ "width": 16,
+ "height": 12,
+ "tiles": [
+  "plain",
+  "plain",
+  "wall",
+  "wall",
+  "wall",
+  "wall",
+  "wall",
+  "wall",
+  "wall",
+  "wall",
+  "wall",
+  "wall",
+  "wall",
+  "wall",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "wall",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "wall",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "wall",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "wall",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "wall",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "wall",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "wall",
+  "wall",
+  "wall",
+  "plain",
+  "plain",
+  "floor",
+  "floor",
+  "plain",
+  "plain",
+  "wall",
+  "wall",
+  "wall",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "river",
+  "river",
+  "river",
+  "river",
+  "river",
+  "river",
+  "bridge",
+  "bridge",
+  "bridge",
+  "bridge",
+  "river",
+  "river",
+  "river",
+  "river",
+  "river",
+  "river",
+  "river",
+  "river",
+  "river",
+  "river",
+  "river",
+  "river",
+  "bridge",
+  "bridge",
+  "bridge",
+  "bridge",
+  "river",
+  "river",
+  "river",
+  "river",
+  "river",
+  "river",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "floor",
+  "floor",
+  "floor",
+  "floor",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain",
+  "plain"
+ ],
+ "player_spawns": [
+  {
+   "id": "ren",
+   "x": 7,
+   "y": 6
+  },
+  {
+   "id": "severina",
+   "x": 8,
+   "y": 6
+  },
+  {
+   "id": "dirk",
+   "x": 6,
+   "y": 6
+  },
+  {
+   "id": "nicholas",
+   "x": 9,
+   "y": 6
+  },
+  {
+   "id": "killian",
+   "x": 6,
+   "y": 7
+  },
+  {
+   "id": "mireille",
+   "x": 9,
+   "y": 7
+  },
+  {
+   "id": "emile",
+   "x": 7,
+   "y": 10
+  },
+  {
+   "id": "sigrid",
+   "x": 5,
+   "y": 7
+  },
+  {
+   "id": "goran",
+   "x": 10,
+   "y": 7
+  },
+  {
+   "id": "kaya",
+   "x": 8,
+   "y": 10
+  }
+ ],
+ "npc_spawns": [
+  {
+   "id": "delegates",
+   "x": 8,
+   "y": 2
+  }
+ ],
+ "enemy_spawns": [
+  {
+   "id": "mask_officer",
+   "x": 1,
+   "y": 0,
+   "boss": true
+  },
+  {
+   "id": "seal_bearer",
+   "x": 14,
+   "y": 5,
+   "flag_on_death": "truth_signal"
+  },
+  {
+   "id": "ff_sword",
+   "x": 3,
+   "y": 5
+  },
+  {
+   "id": "ff_sword",
+   "x": 12,
+   "y": 5
+  },
+  {
+   "id": "ff_lance",
+   "x": 2,
+   "y": 5
+  },
+  {
+   "id": "ff_lance",
+   "x": 13,
+   "y": 5
+  },
+  {
+   "id": "ff_axe",
+   "x": 4,
+   "y": 6
+  },
+  {
+   "id": "ff_axe",
+   "x": 11,
+   "y": 6
+  },
+  {
+   "id": "ff_bow",
+   "x": 1,
+   "y": 3
+  },
+  {
+   "id": "ff_bow",
+   "x": 14,
+   "y": 3
+  },
+  {
+   "id": "ff_mage",
+   "x": 0,
+   "y": 6
+  },
+  {
+   "id": "ff_mage",
+   "x": 15,
+   "y": 6
+  }
+ ],
+ "events": [
+  {
+   "id": "truth_reveal",
+   "when": {
+    "any": [
+     {
+      "turn": 4
+     },
+     {
+      "flags": [
+       "truth_signal"
+      ]
+     }
+    ]
+   },
+   "set_flags": [
+    "truth_revealed"
+   ],
+   "spawns": [
+    {
+     "id": "ff_sword",
+     "x": 0,
+     "y": 1
+    },
+    {
+     "id": "ff_lance",
+     "x": 15,
+     "y": 1
+    },
+    {
+     "id": "ff_axe",
+     "x": 0,
+     "y": 10
+    },
+    {
+     "id": "ff_bow",
+     "x": 15,
+     "y": 10
+    },
+    {
+     "id": "ff_mage",
+     "x": 8,
+     "y": 11
+    }
+   ],
+   "victory": {
+    "type": "defeat_all",
+    "protect": [
+     "delegates"
+    ]
+   }
+  }
+ ],
+ "reinforcements": [
+  {
+   "turn": 2,
+   "spawns": [
+    {
+     "id": "ff_sword",
+     "x": 0,
+     "y": 7
+    },
+    {
+     "id": "ff_bow",
+     "x": 15,
+     "y": 7
+    }
+   ]
+  }
+ ],
+ "victory": {
+  "type": "survive",
+  "turns": 6,
+  "protect": [
+   "delegates"
+  ]
+ }
+}
