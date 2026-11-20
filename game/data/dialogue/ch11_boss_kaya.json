@@ -1,13 +1,90 @@
 {
   "id": "ch11_boss_kaya",
-  "title": "ch11_boss_kaya（ダミー）",
+  "title": "第11章『砂塵の密約』敵将カヤ会話",
   "scenes": [
     {
-      "speaker": "narrator",
-      "expression": "",
-      "bg": "field_camp",
-      "bgm": "war_theme",
-      "text": "（ch11_boss_kaya：会話データ未着・シナリオレーン納品待ちのダミー）"
+      "speaker": "kaya",
+      "expression": "cold",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "boss_kaya",
+      "text": "へぇ、あたしの仕掛けた罠を全部くぐり抜けてきたんだ。相変わらず目が効くじゃん、レン。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "boss_kaya",
+      "text": "短剣を引け、カヤ。お前が今手にしている密約は、ダリオンを生かす札じゃない。処刑状だ。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "bitter",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "boss_kaya",
+      "text": "おっと、秘密は高くつくよ？ 帝国の裏切りを証明するってなら、まず口先以外の証拠を見せなよ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "boss_kaya",
+      "text": "東運河で押収した帝国軍の密書だ。独立承認の裏で、お前たち辺境部隊を粛清する手筈になっている。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "surprised",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "boss_kaya",
+      "text": "……ちっ、帝国軍務省の正規封蝋かよ。やっぱり、あたしたちを最初から使い捨てる気だったってわけさ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "boss_kaya",
+      "text": "学園の夜、お前は言ったな。第七班の寮で初めて、誰も騙さずに眠れたと。――また嘘の中に戻るな。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "troubled",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "boss_kaya",
+      "text": "……そんな昔の寝言、よく覚えてるね。でもさ、砦の人質が解放されてなきゃ、あたしは動けないよ。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "stern",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "boss_kaya",
+      "text": "評議会も帝国の密使に握られてる。人質を助け出し、裏切り証拠を叩きつけられるなら話は別だけどね。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "boss_kaya",
+      "text": "人質は必ず救い出す。ダリオンの居場所は、帝国の施しじゃなく俺たちと一緒に取り戻すんだ。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "cold",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "boss_kaya",
+      "text": "……もし人質も守れず、このままあたしを潰すつもりなら、遠慮なくその短剣で喉を掻き切るよ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "bitter",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "boss_kaya",
+      "text": "条件を整えられずにお前が刃を向けるなら、俺も斬るしかない。だが、お前をここで終わらせたくない。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "bitter",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "boss_kaya",
+      "text": "ふふ、優しい指揮官さまだこと。……じゃあ見せてよ、あんたの『騙さなくていい明日』ってやつをさ。"
     }
   ]
 }
