@@ -1,0 +1,118 @@
+{
+  "id": "support_dirk_sigrid_c",
+  "title": "支援C：ディルク × シグリッド『素振り二千本と丸太担ぎ』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "夜明け前の北演習場。模擬槍を振るっていたディルクの横で、シグリッドが天馬を降りて槍を構えた。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "calm",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "ほう、ソレンティアのディルクか。こんな時刻から自主鍛錬とは、感心な心がけだな。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "grin",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "おう、シグリッド！ 俺の毎朝の日課だぜ、槍の素振り千本！ お前も付き合うか？"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "stern",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "む……千本か。悪くはないが、ハルシアの白翼氏族では雪山で二千本振るのが朝の準備運動だぞ。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "surprised",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "なんだと、二千本！？ ソレンティアの騎士が連邦に負けるわけにはいかねぇ！ 俺も二千本だ！"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "grin",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "いい気概だ、ディルク！ では素振りのあと、演習場の外周を鎧姿のまま五十周走るとしよう。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "laugh",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "ははっ、最高だぜ！ どうせなら演習用の丸太も一本ずつ肩に担いで走ろうじゃねぇか！"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "resolve",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "丸太担ぎか、高地の伐採鍛錬に通じる名案だな！ よし、先に音を上げた方が負けだぞ！"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "一時間後。巨大な丸太を担いで爆走する二人の姿に、通りかかったニクラスとカヤが黙って踵を返した。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "grin",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "はぁっ……はぁっ……おいシグリッド、あいつら今、俺たちを見て逃げなかったか？"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "calm",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "ふっ……恐らく、我らの凄まじい気迫に圧倒されたのだろう。鍛錬不足の連中はこれだから困るな。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "laugh",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "違ぇねぇ！ よし、五十周完了だ！ ……さすがに腹が減ったな、食堂で肉を食おうぜ！"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "resolve",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "待て、鍛錬の直後に柔らかいパンは甘えだ。この山羊の干し肉を十本、顎で噛み砕くのが筋だろう！"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "grin",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "おう、顎まで鍛えるってか！ 望むところだ、干し肉十本勝負だ！ ……うぐっ、硬っ！"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "smile",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "ははっ、噛めば噛むほど力が湧くぞ！ 明日からは三千本に挑戦しよう、ディルク！"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "grin",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "おうっ、受けて立つぜ！ ――いや待て、さすがに明日の朝起きられるかな俺……。"
+    }
+  ]
+}

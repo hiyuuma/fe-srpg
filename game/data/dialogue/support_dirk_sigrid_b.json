@@ -1,0 +1,139 @@
+{
+  "id": "support_dirk_sigrid_b",
+  "title": "支援B：ディルク × シグリッド『堅物同士の肩の荷』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_training_ground",
+      "bgm": "camp_night_quiet",
+      "text": "夕暮れの北演習場。激しい訓練を終えた二人が芝生に座り、並んで水筒を傾けていた。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "calm",
+      "bg": "academy_training_ground",
+      "bgm": "camp_night_quiet",
+      "text": "ふぅ……お前と稽古すると気持ちいいな。だがシグリッド、今日の突きは少し肩に力が入りすぎてたぜ。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "surprised",
+      "bg": "academy_training_ground",
+      "bgm": "camp_night_quiet",
+      "text": "む……気づかれたか。さすがだなディルク。実は今朝、ハルシアの氏族長から急ぎの書状が届いてな。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "serious",
+      "bg": "academy_training_ground",
+      "bgm": "camp_night_quiet",
+      "text": "白嶺鉱床の件か？ ソレンティアとハルシアは同盟国だ、俺に話せることなら聞くぜ。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "bitter",
+      "bg": "academy_training_ground",
+      "bgm": "camp_night_quiet",
+      "text": "連邦で『帝国と妥協して鉱脈を分けよう』という氏族が増えたらしい。抗戦派の姉と対立している。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "troubled",
+      "bg": "academy_training_ground",
+      "bgm": "camp_night_quiet",
+      "text": "私は白翼の次期長女だ。私が弱音を吐いたり迷ったりすれば、山を守る仲間たちの士気が折れてしまう。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "bitter",
+      "bg": "academy_training_ground",
+      "bgm": "camp_night_quiet",
+      "text": "……分かるよ、その気持ち。俺もヴァルハイムの名と優秀な兄貴に追いつこうと必死だったからな。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "calm",
+      "bg": "academy_training_ground",
+      "bgm": "camp_night_quiet",
+      "text": "でもなシグリッド、一人で歯を食いしばってばかりいると、肝心なときに視野が狭くなるんだぜ。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "surprised",
+      "bg": "academy_training_ground",
+      "bgm": "camp_night_quiet",
+      "text": "……お前からその助言を受けるとはな。だが、丸太で五十周走ろうと言い出したのはお前ではないか！"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "laugh",
+      "bg": "academy_training_ground",
+      "bgm": "academy_warm",
+      "text": "ははっ、それは言うなよ！ お互い頑固な堅物同士、力を抜くのが下手くそってことだな。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "smile",
+      "bg": "academy_training_ground",
+      "bgm": "academy_warm",
+      "text": "……ふっ、たしかに否定できぬ。お前と話していると、どうにも張り詰めた気が緩んでしまうな。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "grin",
+      "bg": "academy_training_ground",
+      "bgm": "academy_warm",
+      "text": "ならいいじゃねぇか！ 俺たちは同盟同士だろ。お前が背負いきれない荷があるなら、半分俺に預けろ。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "calm",
+      "bg": "academy_training_ground",
+      "bgm": "academy_warm",
+      "text": "……ありがたい言葉だ、ディルク。では、お前が兄上の影に悩んだときは、私が空から頭を叩いてやろう。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "surprised",
+      "bg": "academy_training_ground",
+      "bgm": "academy_warm",
+      "text": "おい、叩くのは勘弁してくれ！ ……でも、空から背中を見ててくれる相棒がいるってのは心強いな。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "resolve",
+      "bg": "academy_training_ground",
+      "bgm": "academy_warm",
+      "text": "ああ。地上の槍はお前に任せ、空の風は私が押さえる。それならどんな戦場でも負けはしない。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "resolve",
+      "bg": "academy_training_ground",
+      "bgm": "academy_warm",
+      "text": "おう、地上と空の連携だ！ ハルシアが危なくなったら、ソレンティアの一番槍が一番に駆けつけるぜ！"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "smile",
+      "bg": "academy_training_ground",
+      "bgm": "academy_warm",
+      "text": "その約束、忘れるなよディルク。……さて、今夜は干し肉ではなく食堂の温かいスープにしようか。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "grin",
+      "bg": "academy_training_ground",
+      "bgm": "academy_warm",
+      "text": "賛成だ！ たまには柔らかいパンで息抜きするのも、騎士の鍛錬のうちってやつだな！"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_training_ground",
+      "bgm": "academy_warm",
+      "text": "夕焼けの演習場から、二人は少しだけ肩の力を抜いて食堂へと並んで歩いていった。"
+    }
+  ]
+}

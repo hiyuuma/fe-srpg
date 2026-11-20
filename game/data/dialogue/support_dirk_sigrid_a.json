@@ -1,0 +1,153 @@
+{
+  "id": "support_dirk_sigrid_a",
+  "title": "支援A：ディルク × シグリッド『地上の一番槍、蒼天の翼』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "border_camp_forest",
+      "bgm": "camp_night_quiet",
+      "text": "激戦を終えた前線野営地の夜。焚き火の横で鎧の傷を直すディルクへ、シグリッドが布を差し出した。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "calm",
+      "bg": "border_camp_forest",
+      "bgm": "camp_night_quiet",
+      "text": "ほらディルク、頬の煤を拭け。お前が正面で重装隊を食い止めてくれたおかげで、空から叩けたぞ。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "grin",
+      "bg": "border_camp_forest",
+      "bgm": "camp_night_quiet",
+      "text": "サンキュ！ お前が絶妙な合図で急降下してくれたから助かったぜ。俺たちの連携、白橋隊で一番だろ！"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "bitter",
+      "bg": "border_camp_forest",
+      "bgm": "camp_night_quiet",
+      "text": "……ああ、本当にそうだな。ディルク、精製廠で孤立していた私を助けに来てくれた日、覚えているか。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "calm",
+      "bg": "border_camp_forest",
+      "bgm": "camp_night_quiet",
+      "text": "当たり前だ。五年前『ハルシアが危なくなったら一番に駆けつける』って約束したじゃねぇか。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "troubled",
+      "bg": "border_camp_forest",
+      "bgm": "camp_night_quiet",
+      "text": "姉を失い、肩にこの青い羽飾りをつけて戦っていたとき、私はもう誰も頼れぬと思っていた。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "smile",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "だがお前が亡き兄上のマントを翻して飛び込んできた瞬間、五年前の言葉が嘘でなかったと知ったのだ。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "bitter",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "……俺の方こそ救われたんだよ、シグリッド。兄貴を亡くして、俺はずっと無理して笑ってた。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "serious",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "でも、お前が同じように傷を抱えながら凛と空を飛んでるのを見て……俺も前を向けたんだ。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "calm",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "……ディルク。私たちは二人とも、大事な兄や姉を戦火で失い、家の重荷を背負う身になったな。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "shy",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "それでも……今はお前が地上にいてくれると思えば、独りで抱え込まずに済む。変なものだな。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "shy",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "っ、そりゃ俺だって同じだよ！ 空を見上げてお前の白い翼が見えりゃ、どんな敵陣でも怖くねぇ。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "resolve",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "なあシグリッド。戦争が終わったら、ソレンティアとハルシアの同盟を俺たち二人の手で立て直そうぜ。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "surprised",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "私たち二人で、か。……ふっ、堅物同士の同盟となれば、随分と頑丈な絆になりそうだな。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "grin",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "ああ！ 困ったときはいつでも俺の領地へ飛んでこい。俺もハルシアの山まで何度だって駆けつける。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "smile",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "そのときは、ヴァルハイム家の温かい料理をご馳走になろう。……もちろん、たまには丸太担ぎもな。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "laugh",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "はははっ、やっぱりそれ言うか！ よし、平和になったら素振り三千本の続きも決着つけようぜ！"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "laugh",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "望むところだ、ディルク！ それまで互いに、決して無理をして倒れたりするなよ。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "resolve",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "おう、お前こそな！ 地上は俺が守る。お前は自由に空を飛べ、シグリッド！"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "resolve",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "ああ、背中は預けたぞ、一番槍！"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "傷だらけの鎧を並べ、二人は不器用に笑い合った。地上と空を結ぶ、誰より真っ直ぐな信頼だった。"
+    }
+  ]
+}
