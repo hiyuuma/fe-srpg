@@ -1,13 +1,174 @@
 {
- "id": "ch6_intro",
- "title": "第6章『卒業なき鐘』導入（ダミー）",
- "scenes": [
-  {
-   "speaker": "narrator",
-   "expression": "",
-   "bg": "academy_courtyard",
-   "bgm": "academy_daily",
-   "text": "大陸暦843年3月。延期された五国改定会議の当日、白橋の前庭は緊張に包まれていた。（ダミー）"
-  }
- ]
+  "id": "ch6_intro",
+  "title": "第6章『卒業なき鐘』導入",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "大陸暦843年3月。延期されていた五国条約改定会議の朝、ルヴェンに春の鐘が響いた。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "今日、父が和平継続案を通せば、帝国強硬派も抑えられる。……レン、卒業まであと一歩だな。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "ああ。一年前は言い争ってばかりだったのに、ここまで十人揃って来られたんだ。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "grin",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "会議が無事に終わったら、卒業祝いに食堂を貸し切るぞ！ なあニクラス！"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "luven_white_bridge",
+      "bgm": "crisis_assassination",
+      "text": "その願いを断ち切るように、条約会議場から激しい爆音と、非常を告げる鐘の乱打が響き渡った。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "surprised",
+      "bg": "luven_white_bridge",
+      "bgm": "crisis_assassination",
+      "text": "会議場から黒煙が上がっている！ 誰かが議場を襲撃したぞ！"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "luven_white_bridge",
+      "bgm": "crisis_assassination",
+      "text": "白橋の前庭へ駆けつけた第七班の耳に、血相を変えた伝令の叫びが突き刺さる。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "surprised",
+      "bg": "luven_white_bridge",
+      "bgm": "crisis_assassination",
+      "text": "そんな……カレヴ帝国の先帝陛下が、会議場で暗殺されたですって……！？"
+    },
+    {
+      "speaker": "severina",
+      "expression": "surprised",
+      "bg": "luven_white_bridge",
+      "bgm": "crisis_assassination",
+      "text": "……嘘だ。父上が、和平を訴えに来たこの中立都市で……！？"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "luven_white_bridge",
+      "bgm": "crisis_assassination",
+      "text": "現場から王国や連邦の関与を示す偽造書簡が見つかったと伝わり、各国護衛兵が白橋で激突した。"
+    },
+    {
+      "speaker": "lothar",
+      "expression": "angry",
+      "bg": "luven_white_bridge",
+      "bgm": "crisis_assassination",
+      "text": "先帝陛下を討たせた裏切り者どもを逃がすな！ 帝国近衛、白橋を封鎖せよ！"
+    },
+    {
+      "speaker": "lothar",
+      "expression": "stern",
+      "bg": "luven_white_bridge",
+      "bgm": "crisis_assassination",
+      "text": "皇女殿下、お下がりを！ ソレンティアと中立都市の謀略は明白ですぞ！"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "angry",
+      "bg": "luven_white_bridge",
+      "bgm": "crisis_assassination",
+      "text": "待てロタール！ ソレンティアが先帝暗殺なんて卑怯な真似をするわけねぇだろ！"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "luven_white_bridge",
+      "bgm": "crisis_assassination",
+      "text": "その混乱に紛れ、黒装束の武装部隊がセヴェリーナと第七班の口を封じるように四方から迫った。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "surprised",
+      "bg": "luven_white_bridge",
+      "bgm": "crisis_assassination",
+      "text": "ちょっと待って！ あの暗殺部隊の剣、東街道や運河の倉庫と同じ『刻印なき軍用武具』だよ！"
+    },
+    {
+      "speaker": "goran",
+      "expression": "angry",
+      "bg": "luven_white_bridge",
+      "bgm": "crisis_assassination",
+      "text": "間違いねぇ、やすりで制式刻印を削った跡までそっくりだ！ あの焼き入れは――"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "surprised",
+      "bg": "luven_white_bridge",
+      "bgm": "crisis_assassination",
+      "text": "懐の金属札も倉庫の燃え残りと一致します！ カレヴ軍工廠とメルカ軍需商会の暗号符です！"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "stern",
+      "bg": "luven_white_bridge",
+      "bgm": "crisis_assassination",
+      "text": "繋がったな。先帝暗殺は他国の仕業ではない――帝国元老院強硬派と共和国軍需商会の偽旗作戦だ！"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "angry",
+      "bg": "luven_white_bridge",
+      "bgm": "crisis_assassination",
+      "text": "和平派の先帝を排除して開戦の大義を作り、白嶺鉱床を山分けするのが奴らの本当の狙いだ！"
+    },
+    {
+      "speaker": "severina",
+      "expression": "bitter",
+      "bg": "luven_white_bridge",
+      "bgm": "crisis_assassination",
+      "text": "……帝国元老院が、父上を……！？ 東街道のあの剣の鍛造癖も、すべて身内の仕業だったのか……！"
+    },
+    {
+      "speaker": "lothar",
+      "expression": "cold",
+      "bg": "luven_white_bridge",
+      "bgm": "crisis_assassination",
+      "text": "……戯言を。だが、たとえ元老院に汚点があろうと、帝国を無防備にはできん。剣を抜け、特待生！"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "serious",
+      "bg": "luven_white_bridge",
+      "bgm": "crisis_assassination",
+      "text": "くそ、真相を聞いた黒幕の私兵まで口封じに押し寄せてきやがった！ 四方から包囲されるぞ！"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "luven_white_bridge",
+      "bgm": "crisis_assassination",
+      "text": "セヴェリーナをここで殺させはしない。偽旗の真相を背負って、全員で白橋を抜け出すぞ！"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "luven_white_bridge",
+      "bgm": "crisis_assassination",
+      "text": "これが第七班、最後の戦いだ。――誰も欠けるな、前庭を守り抜いて脱出路を開け！"
+    }
+  ]
 }
