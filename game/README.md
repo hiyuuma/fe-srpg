@@ -81,6 +81,21 @@ echo "main boot exit: $?"
 `--quit-after 120` でメインシーン（`scenes/main.tscn`）を初期化し、stderr にスクリプトエラーが無いことを目視確認する。
 GUI ありの操作確認は同バイナリで `project.godot` を開き、F5 実行。
 
+## Windows ビルド（S05）
+
+`export_presets.cfg` に "Windows Desktop" プリセットを定義済み（x86_64・release・
+`tests/` 除外・pck 分離）。エクスポートテンプレート 4.7.2.stable が必要。
+
+```sh
+GODOT=~/.local/opt/godot-4.7.2/Godot_v4.7.2-stable_linux.x86_64
+cd game
+mkdir -p build/windows
+"$GODOT" --headless --path . --export-release "Windows Desktop" build/windows/ShikanSRPG.exe
+```
+
+成果物：`build/windows/ShikanSRPG.exe` と `build/windows/ShikanSRPG.pck`
+（`build/` は git 管理外）。
+
 ## スライス実装メモ（Phase 4 / S03-S04）
 
 - 章進行は `GameFlow.SLICE_SCRIPT` が駆動する。会話 ID・マップ ID・拠点 AP 種別は

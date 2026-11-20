@@ -1,21 +1,146 @@
 {
   "id": "ch1_intro",
-  "title": "第1章導入（ダミー）",
+  "title": "第1章『翼の誇り、槍の意地』導入",
   "scenes": [
     {
       "speaker": "narrator",
       "expression": "",
-      "text": "【ダミー】大陸暦842年5月。月例対抗戦、相手はロタール率いる第一特進班。"
+      "bg": "academy_dining",
+      "bgm": "academy_daily",
+      "text": "大陸暦842年5月。入学から一か月が経ち、第七班の朝はすっかり騒がしくなっていた。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "troubled",
+      "bg": "academy_dining",
+      "bgm": "academy_daily",
+      "text": "む、この街のパンはずいぶん柔らかいな。噛みごたえがないと食べた気がしないのだが……"
+    },
+    {
+      "speaker": "emile",
+      "expression": "smile",
+      "bg": "academy_dining",
+      "bgm": "academy_daily",
+      "text": "ハルシアの保存食と比べると物足りないですよね。後で硬めのパンを焼いておきましょう。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "troubled",
+      "bg": "academy_dining",
+      "bgm": "academy_daily",
+      "text": "お嬢、また実験室を焦がしたのか？ 修理費のツケ、今月分でとうとう三桁行くぜ。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "surprised",
+      "bg": "academy_dining",
+      "bgm": "academy_daily",
+      "text": "火力が三割増えるはずだったんです！ 修理費は分割で……えっ、利子がつくんですか！？"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_dining",
+      "bgm": "academy_daily",
+      "text": "その話は対抗戦の後にしよう。そろそろ旧条約砦へ移動する時間だ。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "old_treaty_fort",
+      "bgm": "rival_tension",
+      "text": "午後の旧条約砦。月例対抗戦の相手は、学年首席ロタールが率いる第一特進班だった。"
     },
     {
       "speaker": "lothar",
-      "expression": "",
-      "text": "皇女殿下がこのような雑多な混成班に置かれるのは帝国の損失だ。"
+      "expression": "cold",
+      "bg": "old_treaty_fort",
+      "bgm": "rival_tension",
+      "text": "皇女殿下。このような雑多な混成班に置かれるのは、カレヴ帝国にとって大きな損失です。"
     },
     {
       "speaker": "severina",
-      "expression": "",
-      "text": "……行くぞ、第七班。班の誇りを見せつけてやる。"
+      "expression": "stern",
+      "bg": "old_treaty_fort",
+      "bgm": "rival_tension",
+      "text": "……ロタール。私の配属に口を出す権限が、いつから貴様に与えられた。"
+    },
+    {
+      "speaker": "lothar",
+      "expression": "stern",
+      "bg": "old_treaty_fort",
+      "bgm": "rival_tension",
+      "text": "甘やかな『多国籍の友情』ごっこは、帝都の元老院には通用しませんぞ。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "angry",
+      "bg": "old_treaty_fort",
+      "bgm": "rival_tension",
+      "text": "おい、随分な言い草だな！ 第七班を吹き溜まり扱いするなら、槍で黙らせてやるぜ！"
+    },
+    {
+      "speaker": "goran",
+      "expression": "angry",
+      "bg": "old_treaty_fort",
+      "bgm": "rival_tension",
+      "text": "チッ、すかした竜騎士様だな。てめぇのその高慢なツラ、俺の斧で叩き割ってやるよ！"
+    },
+    {
+      "speaker": "lothar",
+      "expression": "smirk",
+      "bg": "old_treaty_fort",
+      "bgm": "rival_tension",
+      "text": "国を持たぬ特待生が国家を背負う者を率いるか。その理想がどこまで通じるか測ってやろう。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "resolve",
+      "bg": "old_treaty_fort",
+      "bgm": "rival_tension",
+      "text": "黙りなさい、ロタール。誰を信じ、誰を背負うかは、私が決めることだ。"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "calm",
+      "bg": "old_treaty_fort",
+      "bgm": "drill_theme",
+      "text": "舌戦はそこまでだ。本日の課題は模擬攻城戦。城壁の狭間、西の高台、東の崖を使いこなせ。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "calm",
+      "bg": "old_treaty_fort",
+      "bgm": "drill_theme",
+      "text": "正面の狭間をディルクとゴランで塞ぎ、高台からキリアンとミレイユが叩くって計算だな。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "resolve",
+      "bg": "old_treaty_fort",
+      "bgm": "drill_theme",
+      "text": "東の崖は私とヴェントに任せろ。空から回り込み、奴らの陣形を崩してみせる。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "grin",
+      "bg": "old_treaty_fort",
+      "bgm": "drill_theme",
+      "text": "補給用の鍵付き箱も置いてあるみたいじゃん。お宝回収はあたしの仕事ってわけさ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "old_treaty_fort",
+      "bgm": "drill_theme",
+      "text": "国旗の色より、隣に立つ奴の背中の方が信用できる。――行くぞ、第七班。首席から一本取る。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "grin",
+      "bg": "old_treaty_fort",
+      "bgm": "drill_theme",
+      "text": "おう！ 俺たちの意地、第一特進班にたっぷり見せつけてやろうぜ！"
     }
   ]
 }

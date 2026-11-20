@@ -1,21 +1,146 @@
 {
   "id": "ch2_intro",
-  "title": "第2章導入（ダミー）",
+  "title": "第2章『刻印なき刃』導入",
   "scenes": [
     {
       "speaker": "narrator",
       "expression": "",
-      "text": "【ダミー】大陸暦842年7月。校外行軍演習の最中、渓谷から煙と悲鳴が上がる。"
+      "bg": "east_highway_bridge",
+      "bgm": "academy_daily",
+      "text": "大陸暦842年7月。第七班は夏の校外行軍として、霧の濃いルヴェン東街道を歩いていた。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "grin",
+      "bg": "east_highway_bridge",
+      "bgm": "academy_daily",
+      "text": "今夜の野営飯は俺の特製シチューだ。塩気が足りねぇとか文句を言う奴には食わせねぇぞ。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "grin",
+      "bg": "east_highway_bridge",
+      "bgm": "academy_daily",
+      "text": "デカブツのシチュー、見た目は最悪だけど味は悪くないんだよね。おかわり、大盛りで予約。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "smile",
+      "bg": "east_highway_bridge",
+      "bgm": "academy_daily",
+      "text": "道端で香草を摘んでおきましたよ。少し刻んで入れると、香りがぐっと良くなりますから。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "east_highway_bridge",
+      "bgm": "ambush_crisis",
+      "text": "その穏やかな空気を、前方の渓谷から上がった黒煙と鋭い悲鳴が引き裂いた。"
     },
     {
       "speaker": "sigrid",
-      "expression": "",
-      "text": "ハルシア高地連邦の特使馬車が襲われている！"
+      "expression": "angry",
+      "bg": "east_highway_bridge",
+      "bgm": "ambush_crisis",
+      "text": "レン、リディア教官！ 渓谷橋でハルシア高地連邦の特使馬車が武装集団に襲われている！"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "east_highway_bridge",
+      "bgm": "ambush_crisis",
+      "text": "条約改定の予備交渉に向かう特使団か……！ 護衛は持ちこたえているのか？"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "troubled",
+      "bg": "east_highway_bridge",
+      "bgm": "ambush_crisis",
+      "text": "いや、崖上からの伏兵に囲まれて押されている。このままでは馬車ごと落とされる！"
+    },
+    {
+      "speaker": "goran",
+      "expression": "stern",
+      "bg": "east_highway_bridge",
+      "bgm": "ambush_crisis",
+      "text": "おい待て、連中の格好はダリオンの傭兵だが……動きがおかしい。正規軍の隊列だぞ！"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "serious",
+      "bg": "east_highway_bridge",
+      "bgm": "ambush_crisis",
+      "text": "……本当だ。荒くれの盗賊にしては包囲の手際が良すぎるね。誰かが化けてるのかい？"
     },
     {
       "speaker": "lydia",
+      "expression": "stern",
+      "bg": "east_highway_bridge",
+      "bgm": "ambush_crisis",
+      "text": "私は中立都市へ増援要請の早馬を走らせる。第七班、荷馬車から実戦用の武器を取れ。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "surprised",
+      "bg": "east_highway_bridge",
+      "bgm": "ambush_crisis",
+      "text": "し、真剣ですか、教官！？ 俺たち、まだ実戦は一度も……"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "stern",
+      "bg": "east_highway_bridge",
+      "bgm": "ambush_crisis",
+      "text": "これは演習ではない。目の前で人が殺されかけている。――殺される前に止めろ。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "serious",
+      "bg": "east_highway_bridge",
+      "bgm": "ambush_crisis",
+      "text": "腹を括るしかないな。敵は街道を塞いでる、特使の馬車を守りつつ隊長を叩くしかない。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "serious",
+      "bg": "east_highway_bridge",
+      "bgm": "ambush_crisis",
+      "text": "……チッ、日当にも見合わねぇ初陣だな。だが背中は預けろ、外しはしねぇよ。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "resolve",
+      "bg": "east_highway_bridge",
+      "bgm": "ambush_crisis",
+      "text": "手が震えてますけど……導晶術は正確に通します。特使の方々を見殺しにはできません！"
+    },
+    {
+      "speaker": "emile",
+      "expression": "resolve",
+      "bg": "east_highway_bridge",
+      "bgm": "ambush_crisis",
+      "text": "僕も出ます。戦うのは怖くても、みんなが五体満足で戻るための杖は離しません。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "resolve",
+      "bg": "east_highway_bridge",
+      "bgm": "ambush_crisis",
+      "text": "カレヴの槍に恥じぬ働きを見せる。……レン、お前の指揮を信じるぞ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "east_highway_bridge",
+      "bgm": "ambush_crisis",
+      "text": "誰一人、ここで欠けさせるな。特使団を救い出す――第七班、出撃だ！"
+    },
+    {
+      "speaker": "narrator",
       "expression": "",
-      "text": "これは演習ではない。殺される前に止めろ。"
+      "bg": "east_highway_bridge",
+      "bgm": "ambush_crisis",
+      "text": "模擬刃を捨て、冷たい鉄を握りしめた十名が、霧の渓谷橋へと駆け出した。"
     }
   ]
 }

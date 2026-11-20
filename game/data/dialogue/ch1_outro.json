@@ -1,21 +1,118 @@
 {
   "id": "ch1_outro",
-  "title": "第1章締め（ダミー）",
+  "title": "第1章『翼の誇り、槍の意地』戦闘後",
   "scenes": [
     {
       "speaker": "narrator",
       "expression": "",
-      "text": "【ダミー】惜敗を認めたロタールは意味深な言葉を残して去る。"
+      "bg": "old_treaty_fort",
+      "bgm": "rival_tension",
+      "text": "激戦の末、砦中央で孤立したロタールが模擬斧を収め、静かに片膝をついた。"
     },
     {
       "speaker": "lothar",
-      "expression": "",
-      "text": "見事だ。だが、刃に血が乗ったとき、同じように笑っていられるか見ものだな。"
+      "expression": "stern",
+      "bg": "old_treaty_fort",
+      "bgm": "rival_tension",
+      "text": "……そこまでだ。認めよう、第七班は侮れん。特待生、お前の指揮には迷いがないな。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "old_treaty_fort",
+      "bgm": "rival_tension",
+      "text": "俺一人の力じゃない。正面を耐えて、崖を越えて、全員が役割をやり切った結果だ。"
+    },
+    {
+      "speaker": "lothar",
+      "expression": "cold",
+      "bg": "old_treaty_fort",
+      "bgm": "rival_tension",
+      "text": "見事だ。だが覚えておけ。戦場には『模擬戦のやり直し』はない。"
+    },
+    {
+      "speaker": "lothar",
+      "expression": "stern",
+      "bg": "old_treaty_fort",
+      "bgm": "rival_tension",
+      "text": "刃に血が乗ったとき、同じように笑っていられるか見ものだな。……では失礼する、殿下。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "troubled",
+      "bg": "old_treaty_fort",
+      "bgm": "academy_daily",
+      "text": "…………。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "old_treaty_fort",
+      "bgm": "academy_daily",
+      "text": "大丈夫か、セヴェリーナ。ロタールの言葉、ずいぶんと重かったな。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "stern",
+      "bg": "old_treaty_fort",
+      "bgm": "academy_daily",
+      "text": "気にするな。奴はただ、帝都の現実を口にしただけだ。……だが、今日勝ったのは私たちだ。"
     },
     {
       "speaker": "dirk",
+      "expression": "laugh",
+      "bg": "old_treaty_fort",
+      "bgm": "academy_warm",
+      "text": "そうだぜ！ 学年首席の連中を真正面からひっくり返したんだ、胸を張っていいだろ！"
+    },
+    {
+      "speaker": "goran",
+      "expression": "grin",
+      "bg": "old_treaty_fort",
+      "bgm": "academy_warm",
+      "text": "へっ、堅物どもの悔しそうな顔は最高だったな。これなら演習も悪くねぇや。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "smile",
+      "bg": "old_treaty_fort",
+      "bgm": "academy_warm",
+      "text": "高地と平地の兵が噛み合えば、ここまでの力になるのだな。ヴェントも誇らしげだ。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "grin",
+      "bg": "old_treaty_fort",
+      "bgm": "academy_warm",
+      "text": "補給箱の鍵も全部いただいたし、戦果は満点じゃん。次の演習でも期待してるよ、指揮官さん？"
+    },
+    {
+      "speaker": "killian",
+      "expression": "smirk",
+      "bg": "old_treaty_fort",
+      "bgm": "academy_warm",
+      "text": "ま、この調子で勝てるなら俺も悪くない。お嬢の魔法も今日は味方を焼かなかったしな。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "angry",
+      "bg": "old_treaty_fort",
+      "bgm": "academy_warm",
+      "text": "キリアン、あれは事故であって計算ミスでは……いえ、次はもっと精度を上げます！"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "……ふん。よくやった、第七班。次は夏の校外行軍だ。今のうちに英気を養っておけ。"
+    },
+    {
+      "speaker": "narrator",
       "expression": "",
-      "text": "勝ったぞ！ 今夜は祝杯だ、全員付き合え！"
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "笑い声に包まれる中庭の隅で、レンはロタールの残した冷たい言葉をふと思い返していた。"
     }
   ]
 }

@@ -1,21 +1,118 @@
 {
   "id": "prologue_outro",
-  "title": "序章 戦闘後（ダミー）",
+  "title": "序章『境界の教室』戦闘後",
   "scenes": [
     {
       "speaker": "narrator",
       "expression": "",
-      "text": "【ダミー】演習を終えた第七班。リディア教官の講評と、班の空気の変化。"
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "土煙が晴れる頃、リディア教官の背後に立てられた演習旗が第七班の手に落ちた。"
     },
     {
       "speaker": "lydia",
-      "expression": "",
-      "text": "悪くない連携だった。だが慢心するな。――解散。"
+      "expression": "calm",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "……そこまでだ。連携は荒削りだが、バラバラのまま潰れるよりはよほどマシだった。"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "stern",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "だが勘違いするな。戦場で一番高くつくのは無知と慢心だ。今のうちに何度でも恥をかけ。"
     },
     {
       "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "肝に銘じます、教官。次はもう少し綺麗に形を作ってみせます。"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "smile",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "悪くない返事だ。今日は解散とする。怪我の手当てを済ませて、食堂へでも行ってこい。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "calm",
+      "bg": "academy_training_ground",
+      "bgm": "academy_warm",
+      "text": "……レン。お前の指示、思ったより筋が通っていた。仮指揮官の座は当面認めてやろう。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "grin",
+      "bg": "academy_training_ground",
+      "bgm": "academy_warm",
+      "text": "へっ、姫さんが素直に折れるとはな。俺の斧の振りどころも悪くなかっただろが。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "smile",
+      "bg": "academy_training_ground",
+      "bgm": "academy_warm",
+      "text": "大きな怪我人が出なくて何よりです。戦うのが得意な人ばかりで、僕は助かりました。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "calm",
+      "bg": "academy_training_ground",
+      "bgm": "academy_warm",
+      "text": "空から見ていたが、誰が味方を守っているかよく分かった。……良い班になりそうだな。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "laugh",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "よし、初陣の勝利だ！ 食堂の肉料理、今日は全員分おごってやるぜ！"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "troubled",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "おい、財布の中身を見てから言え、馬鹿。どうせまた俺にツケを回す計算だろ。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "smirk",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "おっと、王国さんの奢りなら遠慮なく乗るぜ。安いシチューでもタダなら上等ってワケだ。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "smile",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "あ、わたしパンとスープだけで大丈夫です！ 食べながらさっきの陣形を記録したいので。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "grin",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "ふふ、さっきまで睨み合ってたのが嘘みたいじゃん。ほら、レンも席に着きなよ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "メシの勘定なら後でいい。まずは全員、五体満足で初日を越えられたことに乾杯だ。"
+    },
+    {
+      "speaker": "narrator",
       "expression": "",
-      "text": "（みんな、怪我なく帰ってこれた。まずはそれで十分だ）"
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "湯気の立つ卓を囲み、第七班のぎこちない一年が静かに動き出した。"
     }
   ]
 }
