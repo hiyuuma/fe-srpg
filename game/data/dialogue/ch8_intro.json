@@ -14,7 +14,7 @@
       "expression": "",
       "bg": "black",
       "bgm": "war_interlude",
-      "text": "――あの学園解散から、五年の歳月が流れた。大陸暦848年、春。"
+      "text": "あの学園解散から、五年の歳月が流れた。大陸暦848年、春。"
     },
     {
       "speaker": "narrator",
@@ -49,7 +49,7 @@
       "expression": "serious",
       "bg": "border_camp_forest",
       "bgm": "fog_border",
-      "text": "……冷えるな、レン。学園の食堂みたいに、帰れば温かい飯がある暮らしが遠い昔みたいだ。"
+      "text": "……冷えるな、レン。学園の食堂で温かい飯を食えた日々が、ずいぶん遠い昔に思えるぜ。"
     },
     {
       "speaker": "emile",
