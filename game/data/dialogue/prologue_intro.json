@@ -42,7 +42,7 @@
       "expression": "calm",
       "bg": "academy_courtyard",
       "bgm": "academy_daily",
-      "text": "やめとけ、ディルク。入学初日から大乱闘じゃ、どうせ連帯責任で減点されるのがオチだ。"
+      "text": "やめとけ、ディルク。入学初日から騒ぎを起こせば、どうせ連帯責任で減点だ。"
     },
     {
       "speaker": "kaya",
@@ -56,7 +56,7 @@
       "expression": "smirk",
       "bg": "academy_courtyard",
       "bgm": "academy_daily",
-      "text": "喧嘩なら外でやってくれよ。授業料の元を取る前に怪我しちゃ、俺の計算が割に合わん。"
+      "text": "喧嘩なら外でやってくれよ。授業料の元を取る前に怪我しちゃ、割に合わんぜ。"
     },
     {
       "speaker": "mireille",
@@ -70,7 +70,7 @@
       "expression": "stern",
       "bg": "academy_courtyard",
       "bgm": "academy_daily",
-      "text": "騒がしいな。ハルシアの高地なら、そんな言い争いは強風が一瞬で吹き飛ばしてくれるものを。"
+      "text": "騒がしいな。ハルシアの高地なら、こんな言い争いは強風がかき消してしまうぞ。"
     },
     {
       "speaker": "emile",
@@ -105,7 +105,7 @@
       "expression": "surprised",
       "bg": "academy_training_ground",
       "bgm": "drill_theme",
-      "text": "教官、いきなり模擬戦ですか。まだ班の指揮系統すら決まっておりません。"
+      "text": "教官、いきなり模擬戦ですか。まだ班の指揮系統も決まっていません。"
     },
     {
       "speaker": "lydia",
@@ -126,7 +126,7 @@
       "expression": "smirk",
       "bg": "academy_training_ground",
       "bgm": "drill_theme",
-      "text": "チッ、平民に指図されるのも癪だが……教官の鼻を明かせるなら乗ってやるよ。"
+      "text": "チッ、他人に指図されるのは嫌いだが……教官の鼻を明かせるなら乗ってやるよ。"
     },
     {
       "speaker": "severina",
