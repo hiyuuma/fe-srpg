@@ -1,0 +1,13 @@
+{
+  "id": "ch15_boss_severina",
+  "title": "ch15_boss_severina（ダミー）",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "field_camp",
+      "bgm": "war_theme",
+      "text": "（ch15_boss_severina：会話データ未着・シナリオレーン納品待ちのダミー）"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "id": "ch9_intro",
+  "title": "第9章『灰の工房、折れた羽』導入",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "halsia_valley_camp",
+      "bgm": "camp_night_quiet",
+      "text": "グレイ橋頭堡を越え、白橋隊はハルシア高地連邦との国境にある渓谷の隠し宿営地へ辿り着いた。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "bitter",
+      "bg": "halsia_valley_camp",
+      "bgm": "camp_night_quiet",
+      "text": "……あの霧の橋に残した折れた槍と、妹宛ての手紙の重みが、まだこの手から消えねぇよ。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "troubled",
+      "bg": "halsia_valley_camp",
+      "bgm": "camp_night_quiet",
+      "text": "ディルク……。ニクラスさんがホルン村の妹さんを想っていた気持ちは、僕たちも忘れていません。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "halsia_valley_camp",
+      "bgm": "camp_night_quiet",
+      "text": "橋の袂で交わした約束は必ず果たす。ホルン村の妹さんにも、俺たちが責任を持って報せと救いを届ける。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "calm",
+      "bg": "halsia_valley_camp",
+      "bgm": "camp_night_quiet",
+      "text": "ああ。立ち止まってちゃ何も守れねぇ。……おい、谷の向こうを見ろ。異様な色の煙が上がってるぜ。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "crystal_refinery_exterior",
+      "bgm": "ash_workshop_tension",
+      "text": "岩山の先、ハルシアとメルカの国境に築かれた導晶石精製廠が、帝国軍の黒い旗に覆われていた。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "crystal_refinery_exterior",
+      "bgm": "ash_workshop_tension",
+      "text": "その上空を、煤けた白銀の鎧を纏う一騎の天馬が旋回し、帝国の飛兵と孤軍奮闘していた。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "angry",
+      "bg": "crystal_refinery_exterior",
+      "bgm": "ash_workshop_tension",
+      "text": "くっ……囲まれたか！ 故郷の空は白翼だけのものではないが、帝国に山を踏みにじらせはしない！"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "troubled",
+      "bg": "crystal_refinery_exterior",
+      "bgm": "ash_workshop_tension",
+      "text": "シグリッドさん、無茶は駄目です！ 研究棟の魔導炉が過負荷を起こします、早く東へ抜けて！"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "resolve",
+      "bg": "crystal_refinery_exterior",
+      "bgm": "ash_workshop_tension",
+      "text": "黙って逃げられるか、ミレイユ！ 共和国を捨ててまで真実を運んできたお前を、ここで死なせはせん！"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "surprised",
+      "bg": "crystal_refinery_exterior",
+      "bgm": "ash_workshop_tension",
+      "text": "あれはシグリッドの白翼と、ミレイユじゃねぇか！ 二人とも帝国軍に追い詰められてるぞ！"
+    },
+    {
+      "speaker": "emile",
+      "expression": "surprised",
+      "bg": "crystal_refinery_exterior",
+      "bgm": "ash_workshop_tension",
+      "text": "シグリッドさんの肩、怪我をしています！ それに精製廠の炉から魔導の暴走反応が出ています！"
+    },
+    {
+      "speaker": "goran",
+      "expression": "resolve",
+      "bg": "crystal_refinery_exterior",
+      "bgm": "ash_workshop_tension",
+      "text": "五年ぶりの再会が揃いも揃って修羅場たぁ、第七班らしいじゃねぇか。レン、合図をくれ！"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "crystal_refinery_exterior",
+      "bgm": "ash_workshop_tension",
+      "text": "これ以上、同級生を失うわけにはいかない。精製廠の包囲を破り、二人を救出するぞ！"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "surprised",
+      "bg": "crystal_refinery_exterior",
+      "bgm": "ash_workshop_tension",
+      "text": "えっ……あの剣さばき、まさかレン！？ ディルクさんにエミール、ゴランまで！"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "smile",
+      "bg": "crystal_refinery_exterior",
+      "bgm": "ash_workshop_tension",
+      "text": "レン……生きていたのだな！ 高地の風が、ようやく味方を運んできてくれたか！"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "crystal_refinery_exterior",
+      "bgm": "ash_workshop_tension",
+      "text": "久しぶりだ、二人とも。研究棟と炉の暴走に気をつけろ。――白橋隊、突入する！"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "crystal_refinery_exterior",
+      "bgm": "ash_workshop_tension",
+      "text": "灰の舞う導晶石精製廠で、孤立していた二人の翼と白橋隊が再び一つに重なった。"
+    }
+  ]
+}

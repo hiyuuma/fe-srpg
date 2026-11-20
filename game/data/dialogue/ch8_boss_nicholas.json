@@ -80,11 +80,32 @@
       "text": "いいだろう。あの夜の言葉を覆す気があるなら、まず目付を黙らせてみせろ。話はそれからだ。"
     },
     {
+      "speaker": "nicholas",
+      "expression": "cold",
+      "bg": "grey_bridge_fog",
+      "bgm": "boss_nicholas",
+      "text": "だがそれができずにここへ踏み込むなら、手加減はしない。お前たちの血で村の命を繋ぐだけだ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "bitter",
+      "bg": "grey_bridge_fog",
+      "bgm": "boss_nicholas",
+      "text": "……もし条件が揃わず、お前が剣を振るうというなら、俺も仲間を守るために斬るしかない。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "bitter",
+      "bg": "grey_bridge_fog",
+      "bgm": "boss_nicholas",
+      "text": "それでいい。裏切り者を討つなら、どうせお前かディルクの手がいいと思っていたところだ。"
+    },
+    {
       "speaker": "ren",
       "expression": "resolve",
       "bg": "grey_bridge_fog",
       "bgm": "boss_nicholas",
-      "text": "約束する。――お前をここで死なせはしない、ニクラス。"
+      "text": "そんな結末は選ばない。必ず条件を整えてみせる。――お前をここで死なせはしない、ニクラス。"
     }
   ]
 }

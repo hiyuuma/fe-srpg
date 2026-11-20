@@ -1,0 +1,111 @@
+{
+  "id": "ch7_outro",
+  "title": "第7章『焼け落ちた中立』戦闘後",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "border_camp_forest",
+      "bgm": "camp_night_quiet",
+      "text": "黒鉄竜騎団の追撃を辛くも振り切り、レンたちは市民を逃がしたのち国境の森へ落ち延びた。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "border_camp_forest",
+      "bgm": "camp_night_quiet",
+      "text": "夜霧の立ち込める林間の野営地。小さく熾した焚き火を囲み、四人は静かに息を吐いた。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "calm",
+      "bg": "border_camp_forest",
+      "bgm": "camp_night_quiet",
+      "text": "市民の皆さんは南の村へ無事に着いたようです。負傷者の手当ても、ひと通り終わりました。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "bitter",
+      "bg": "border_camp_forest",
+      "bgm": "camp_night_quiet",
+      "text": "そりゃよかった。……だが、ルヴェンは完全に落ちたな。あの白橋にも帝国の旗が立っちまった。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "serious",
+      "bg": "border_camp_forest",
+      "bgm": "camp_night_quiet",
+      "text": "ロタールの野郎、学園の頃とは別格の強さだったぜ。正面からやり合ってたら全滅してたな。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "border_camp_forest",
+      "bgm": "camp_night_quiet",
+      "text": "帝国は先帝暗殺の報復を掲げている。だが、あの事件の裏には五年前から続く偽旗の影がある。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "troubled",
+      "bg": "border_camp_forest",
+      "bgm": "camp_night_quiet",
+      "text": "リディア教官が命懸けで追っていた証拠か……。今さら俺たち四人で、何ができるんだ？"
+    },
+    {
+      "speaker": "goran",
+      "expression": "serious",
+      "bg": "border_camp_forest",
+      "bgm": "camp_night_quiet",
+      "text": "決まってんだろ。生き残った第七班を集めて、セヴェリーナの前に直接答えを聞きに行くんだよ。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "resolve",
+      "bg": "border_camp_forest",
+      "bgm": "camp_night_quiet",
+      "text": "僕も賛成です。どの国にも属さず、約束の橋を取り戻すための部隊として動きましょう。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "border_camp_forest",
+      "bgm": "camp_night_quiet",
+      "text": "なら、俺たちは『白橋隊』だ。中立の旗は焼かれても、あの橋で交わした約束は消えない。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "smile",
+      "bg": "border_camp_forest",
+      "bgm": "camp_night_quiet",
+      "text": "白橋隊か、悪くねぇな！ それで仮指揮官、まず最初にどこへ向かうつもりだ？"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "border_camp_forest",
+      "bgm": "camp_night_quiet",
+      "text": "北のグレイ橋頭堡を抜けてソレンティア本隊と合流する。ニクラスの領地もその先にあるはずだ。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "troubled",
+      "bg": "border_camp_forest",
+      "bgm": "camp_night_quiet",
+      "text": "……ニクラスか。開戦直後から音信不通なんだ。あいつ、ホルン村で無事にしてりゃいいが。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "calm",
+      "bg": "border_camp_forest",
+      "bgm": "camp_night_quiet",
+      "text": "案ずるより食って寝ろ。ほら、有り合わせの塩スープだ。明日の朝には霧の橋へ発つぜ。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "border_camp_forest",
+      "bgm": "camp_night_quiet",
+      "text": "焼け落ちた中立の灰から、独立遊撃隊『白橋隊』の長い行軍が静かに幕を開けた。"
+    }
+  ]
+}

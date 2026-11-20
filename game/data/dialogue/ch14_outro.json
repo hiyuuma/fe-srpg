@@ -1,0 +1,13 @@
+{
+  "id": "ch14_outro",
+  "title": "ch14_outro（ダミー）",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "field_camp",
+      "bgm": "war_theme",
+      "text": "（ch14_outro：会話データ未着・シナリオレーン納品待ちのダミー）"
+    }
+  ]
+}

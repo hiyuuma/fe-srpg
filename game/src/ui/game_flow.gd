@@ -1,14 +1,15 @@
 extends Node
-## S03/A02: Chapter flow coordinator — drives the slice script:
-## title → prologue → base → ch1..ch6 (each: dlg→map→dlg, academy base
-## after ch1-ch5) → interlude → timeskip → ch8 model → slice-complete.
+## S03/A02/B02: Chapter flow coordinator — full 16-map campaign:
+## title → prologue → ch1..ch6 (academy base between chapters) →
+## interlude → timeskip (F08) → ch7 → ch8..ch15 (field camp before each
+## sortie; no forced academy returns during the war arc) → ending → END.
 ## Holds shared session state for UI layers; does not mutate Phase-2 logic classes.
 
 enum Phase { TITLE, DIALOGUE, PREP, MAP, BASE, END }
 
 signal phase_changed(phase: Phase)
 
-## Slice script. Each step advances the shared state machine.
+## Campaign script. Each step advances the shared state machine.
 ## kinds: dialogue / map / base / timeskip / end
 const SLICE_SCRIPT := [
 	{"kind": "dialogue", "id": "prologue_intro"},
@@ -40,10 +41,42 @@ const SLICE_SCRIPT := [
 	{"kind": "dialogue", "id": "ch6_outro"},
 	{"kind": "dialogue", "id": "interlude_intro"},
 	{"kind": "timeskip"},
+	{"kind": "dialogue", "id": "ch7_intro"},
+	{"kind": "map", "id": "ch7"},
+	{"kind": "dialogue", "id": "ch7_outro"},
 	{"kind": "dialogue", "id": "ch8_intro"},
 	{"kind": "base", "ap": "field_camp"},
-	{"kind": "map", "id": "ch8_model"},
+	{"kind": "map", "id": "ch8"},
 	{"kind": "dialogue", "id": "ch8_outro"},
+	{"kind": "dialogue", "id": "ch9_intro"},
+	{"kind": "base", "ap": "field_camp"},
+	{"kind": "map", "id": "ch9"},
+	{"kind": "dialogue", "id": "ch9_outro"},
+	{"kind": "dialogue", "id": "ch10_intro"},
+	{"kind": "base", "ap": "field_camp"},
+	{"kind": "map", "id": "ch10"},
+	{"kind": "dialogue", "id": "ch10_outro"},
+	{"kind": "dialogue", "id": "ch11_intro"},
+	{"kind": "base", "ap": "field_camp"},
+	{"kind": "map", "id": "ch11"},
+	{"kind": "dialogue", "id": "ch11_outro"},
+	{"kind": "dialogue", "id": "ch12_intro"},
+	{"kind": "base", "ap": "field_camp"},
+	{"kind": "map", "id": "ch12"},
+	{"kind": "dialogue", "id": "ch12_outro"},
+	{"kind": "dialogue", "id": "ch13_intro"},
+	{"kind": "base", "ap": "field_camp"},
+	{"kind": "map", "id": "ch13"},
+	{"kind": "dialogue", "id": "ch13_outro"},
+	{"kind": "dialogue", "id": "ch14_intro"},
+	{"kind": "base", "ap": "field_camp"},
+	{"kind": "map", "id": "ch14"},
+	{"kind": "dialogue", "id": "ch14_outro"},
+	{"kind": "dialogue", "id": "ch15_intro"},
+	{"kind": "base", "ap": "field_camp"},
+	{"kind": "map", "id": "ch15"},
+	{"kind": "dialogue", "id": "ch15_outro"},
+	{"kind": "dialogue", "id": "ending"},
 	{"kind": "end"},
 ]
 

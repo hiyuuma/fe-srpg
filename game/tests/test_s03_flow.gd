@@ -14,9 +14,9 @@ func mkflow() -> Node:
 	phases.clear()  # drop the initial TITLE emit
 	return f
 
-func drive_to_end(units_per_map: Array = []) -> void:
+func drive_to_end(limit: int = 64, units_per_map: Array = []) -> void:
 	var guard := 0
-	while guard < 64:
+	while guard < limit:
 		guard += 1
 		var p: int = phases.back() if not phases.is_empty() else -1
 		match p:
@@ -30,11 +30,11 @@ func drive_to_end(units_per_map: Array = []) -> void:
 func run() -> void:
 	var Ph := GameFlowScript.Phase
 
-	# --- full slice walk ---
+	# --- full campaign walk (B02: prologue..ch15 -> ending -> complete) ---
 	gf = mkflow()
 	phases = []
 	gf.begin_new_game()
-	drive_to_end()
+	drive_to_end(256)
 	var want := [
 		Ph.DIALOGUE, Ph.PREP, Ph.MAP, Ph.DIALOGUE, Ph.BASE,      # prologue + first base
 		Ph.DIALOGUE, Ph.PREP, Ph.MAP, Ph.DIALOGUE, Ph.BASE,      # ch1 + academy base
@@ -44,9 +44,12 @@ func run() -> void:
 		Ph.DIALOGUE, Ph.PREP, Ph.MAP, Ph.DIALOGUE, Ph.BASE,      # ch5 + academy base
 		Ph.DIALOGUE, Ph.PREP, Ph.MAP, Ph.DIALOGUE,               # ch6 (no base: school dissolves)
 		Ph.DIALOGUE,                                           # interlude_intro
-		Ph.DIALOGUE, Ph.BASE, Ph.PREP, Ph.MAP, Ph.DIALOGUE,      # ch8 intro + field camp + map + outro
-		Ph.END,
+		Ph.DIALOGUE, Ph.PREP, Ph.MAP, Ph.DIALOGUE,               # ch7 (no camp: escape first)
 	]
+	for i in range(8):  # ch8..ch15: intro + field camp + map + outro
+		want.append_array([Ph.DIALOGUE, Ph.BASE, Ph.PREP, Ph.MAP, Ph.DIALOGUE])
+	want.append(Ph.DIALOGUE)   # ending
+	want.append(Ph.END)
 	eq(phases.size(), want.size(), "phase count through slice")
 	for i in mini(phases.size(), want.size()):
 		eq(phases[i], want[i], "phase[%d]" % i)
@@ -77,7 +80,7 @@ func run() -> void:
 	gf.on_dialogue_finished()
 	gf.on_prep_finished()
 	gf.on_map_victory([ren])
-	drive_to_end([])
+	drive_to_end(256, [])
 	var wr: Unit = gf.roster.get("ren")
 	ok(wr != null, "ren survives in roster")
 	eq(wr.class_id, "officer_sword", "timeskip swaps class")

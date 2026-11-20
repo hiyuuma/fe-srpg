@@ -1,0 +1,13 @@
+{
+  "id": "ending",
+  "title": "ending（ダミー）",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "field_camp",
+      "bgm": "war_theme",
+      "text": "（ending：会話データ未着・シナリオレーン納品待ちのダミー）"
+    }
+  ]
+}

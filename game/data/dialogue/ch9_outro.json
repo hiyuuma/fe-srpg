@@ -1,0 +1,132 @@
+{
+  "id": "ch9_outro",
+  "title": "第9章『灰の工房、折れた羽』戦闘後",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "crystal_refinery_interior",
+      "bgm": "camp_night_quiet",
+      "text": "帝国の守備隊を退け、魔導炉の暴走を止めた白橋隊は、煤だらけの研究棟で一息ついた。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "calm",
+      "bg": "crystal_refinery_interior",
+      "bgm": "camp_night_quiet",
+      "text": "シグリッドさん、肩の止血は終わりました。天馬のヴェントも軽い擦り傷だけで済んでいます。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "bitter",
+      "bg": "crystal_refinery_interior",
+      "bgm": "camp_night_quiet",
+      "text": "すまない、エミール。連邦は妥協派と抗戦派に割れ、私の部隊も孤立して姉の羽飾りだけが残った。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "resolve",
+      "bg": "crystal_refinery_interior",
+      "bgm": "camp_night_quiet",
+      "text": "一人で背負う限界を知ったよ。――レン、これからは白橋隊の翼としてお前たちの隣を飛ばせてくれ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "crystal_refinery_interior",
+      "bgm": "camp_night_quiet",
+      "text": "歓迎する、シグリッド。お前の槍と空の眼があれば、俺たちの戦い方も広がる。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "bitter",
+      "bg": "crystal_refinery_interior",
+      "bgm": "camp_night_quiet",
+      "text": "……わたしが書いた導晶石の数式で、ルヴェンの橋が焼かれたんです。兵器開発局から逃げ出しました。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "resolve",
+      "bg": "crystal_refinery_interior",
+      "bgm": "camp_night_quiet",
+      "text": "今度こそ、この頭脳は人を殺すためじゃなく、嘘を暴くために使います。見てください、この帳簿を！"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "crystal_refinery_interior",
+      "bgm": "conspiracy_revealed",
+      "text": "ミレイユが広げた暗号解読手帳には、五年前、ルヴェン東街道で拾った商務暗号符の写しが挟まれていた。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "serious",
+      "bg": "crystal_refinery_interior",
+      "bgm": "conspiracy_revealed",
+      "text": "五年前の街道襲撃の暗号符と、この精製廠の出荷台帳の符丁が完全に一致したんです！"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "angry",
+      "bg": "crystal_refinery_interior",
+      "bgm": "conspiracy_revealed",
+      "text": "裏で結託していたのは、カレヴ帝国元老院の強硬派と、メルカ商業共和国の一部の軍需商会です。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "angry",
+      "bg": "crystal_refinery_interior",
+      "bgm": "conspiracy_revealed",
+      "text": "なんだと……！ じゃあ五年前の特使襲撃も、白嶺の火種も、最初から奴らが仕掛けた自作自演か！"
+    },
+    {
+      "speaker": "goran",
+      "expression": "angry",
+      "bg": "crystal_refinery_interior",
+      "bgm": "conspiracy_revealed",
+      "text": "帝国と共和国の連中が裏で手を組んで、俺たちの故郷を食い物にしてやがったってわけかよ！"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "crystal_refinery_interior",
+      "bgm": "conspiracy_revealed",
+      "text": "点と点が繋がったな。まずは軍需商会から帝国へ流れる兵器補給を断つ。中継地はどこだ、ミレイユ。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "troubled",
+      "bg": "crystal_refinery_interior",
+      "bgm": "conspiracy_revealed",
+      "text": "メルカ商業共和国の東運河、関税要塞です。……ですが、そこの守備隊長の名前に見覚えがあって。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "crystal_refinery_interior",
+      "bgm": "conspiracy_revealed",
+      "text": "……まさか、キリアンか。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "bitter",
+      "bg": "crystal_refinery_interior",
+      "bgm": "conspiracy_revealed",
+      "text": "はい。共和国の戦時契約で、狙撃隊長として配属されています。……また、同級生と戦うんですね。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "crystal_refinery_interior",
+      "bgm": "conspiracy_revealed",
+      "text": "逃げはしない。この暗号の真実を突きつけて、キリアンとも正面から話をつけよう。東運河へ向かうぞ。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "crystal_refinery_interior",
+      "bgm": "conspiracy_revealed",
+      "text": "五年前から続いていた陰謀の輪郭を手に、白橋隊は六人となってメルカ東運河へ進軍した。"
+    }
+  ]
+}

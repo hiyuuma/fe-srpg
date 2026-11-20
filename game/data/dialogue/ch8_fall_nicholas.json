@@ -1,0 +1,97 @@
+{
+  "id": "ch8_fall_nicholas",
+  "title": "第8章『霧の関門、蒼き誓い』ニクラス決別討伐",
+  "scenes": [
+    {
+      "speaker": "nicholas",
+      "expression": "bitter",
+      "bg": "grey_bridge_fog",
+      "bgm": "wind_river_quiet",
+      "text": "……はは、相変わらず、容赦ねぇな……。俺の計算は、最後まで外れっぱなしだったか……。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "troubled",
+      "bg": "grey_bridge_fog",
+      "bgm": "wind_river_quiet",
+      "text": "ディルク、レン……頼む、ホルン村の……妹に、兄貴は逃げずに……やり切ったと……。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "grey_bridge_fog",
+      "bgm": "wind_river_quiet",
+      "text": "ニクラスが崩れ落ちた鉄橋の中央に、折れた槍と泥に塗れた騎士紋布だけが残された。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "grey_bridge_fog",
+      "bgm": "wind_river_quiet",
+      "text": "隊長を失った降伏騎士隊の兵たちは動揺の叫びを上げ、武器を捨てて東岸の霧へと散っていった。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "grey_bridge_fog",
+      "bgm": "wind_river_quiet",
+      "text": "戦闘の喧騒が途絶え、川音だけが響く橋の上。ディルクが動かなくなった親友の傍らへ膝をつく。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "troubled",
+      "bg": "grey_bridge_fog",
+      "bgm": "wind_river_quiet",
+      "text": "……嘘だろ、ニクラス。おい、目を開けろよ。まだお前と飲み直す約束も果たしてないんだぞ……！"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "grey_bridge_fog",
+      "bgm": "wind_river_quiet",
+      "text": "鈍色の外套の内側から、妹への書きかけの手紙と、学園の食堂で笑いながら書いたツケの借用書が落ちた。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "bitter",
+      "bg": "grey_bridge_fog",
+      "bgm": "wind_river_quiet",
+      "text": "……馬鹿野郎。こんな古いツケまで大事に持ってやがって……。借金も返さずに勝手に逝きやがって！"
+    },
+    {
+      "speaker": "emile",
+      "expression": "troubled",
+      "bg": "grey_bridge_fog",
+      "bgm": "wind_river_quiet",
+      "text": "ディルク……もう、脈が……。僕の手では、どうしても間に合いませんでした……。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "bitter",
+      "bg": "grey_bridge_fog",
+      "bgm": "wind_river_quiet",
+      "text": "……馬鹿な奴だ。自分一人だけ泥を被って、妹と村の連中を生かそうとしやがったのかよ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "bitter",
+      "bg": "grey_bridge_fog",
+      "bgm": "wind_river_quiet",
+      "text": "……行こう、ディルク。ここに置いてはいけない。せめて、故郷の見える岸に埋葬しよう。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "resolve",
+      "bg": "grey_bridge_fog",
+      "bgm": "wind_river_quiet",
+      "text": "……ああ。この折れた槍と手紙は俺が預かる。ホルン村の妹さんには、必ず俺たちが責任を持つ。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "grey_bridge_fog",
+      "bgm": "wind_river_quiet",
+      "text": "霧の晴れかけた橋の袂に一振りの剣が立てられた。白橋隊は重い沈黙を背負い、東へと歩み出した。"
+    }
+  ]
+}

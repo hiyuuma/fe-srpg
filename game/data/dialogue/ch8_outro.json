@@ -73,11 +73,18 @@
       "text": "……ちくしょう。あいつ、昔と変わらず一人で全部背負い込みやがって。"
     },
     {
+      "speaker": "goran",
+      "expression": "calm",
+      "bg": "grey_bridge_fog",
+      "bgm": "wind_river_quiet",
+      "text": "だが生き延びて退いたんだ、上等だろ。あの目つきなら、妹を逃がしたらすぐ戻ってくるさ。"
+    },
+    {
       "speaker": "emile",
       "expression": "calm",
       "bg": "grey_bridge_fog",
       "bgm": "wind_river_quiet",
-      "text": "でも、誰も命を落とさずに済みました。ニクラスさんも、きっと僕たちを信じて退いたんです。"
+      "text": "ええ。誰も命を落とさずに済みました。ニクラスさんも、きっと僕たちを信じて退いたんです。"
     },
     {
       "speaker": "ren",
@@ -98,21 +105,14 @@
       "expression": "resolve",
       "bg": "grey_bridge_fog",
       "bgm": "wind_river_quiet",
-      "text": "約束したはずだ。五年後の春、また白橋で会うと。……こんな形で終わらせはしない。"
-    },
-    {
-      "speaker": "emile",
-      "expression": "resolve",
-      "bg": "grey_bridge_fog",
-      "bgm": "wind_river_quiet",
-      "text": "行きましょう、レン。ソレンティア本隊と合流して、散り散りになった仲間を探し出すために。"
+      "text": "約束したはずだ。五年後の春、また白橋で会うと。……次はハルシア国境の煙を追うぞ。"
     },
     {
       "speaker": "narrator",
       "expression": "",
       "bg": "grey_bridge_fog",
       "bgm": "wind_river_quiet",
-      "text": "霧の橋に残った約束を胸に、白橋隊は再び戦乱の大地へ足を踏み出した。"
+      "text": "霧の橋を越えた白橋隊は、東の山脈から上がる黒煙を目印にハルシア渓谷へと進路を取った。"
     }
   ]
 }

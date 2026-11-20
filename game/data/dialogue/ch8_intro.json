@@ -1,27 +1,13 @@
 {
   "id": "ch8_intro",
-  "title": "第8章『霧の関門、蒼き誓い』導入（五年後プロトタイプ）",
+  "title": "第8章『霧の関門、蒼き誓い』導入",
   "scenes": [
-    {
-      "speaker": "narrator",
-      "expression": "",
-      "bg": "black",
-      "bgm": "war_interlude",
-      "text": "大陸暦843年3月、カレヴ先帝暗殺により条約改定は決裂し、ルヴェン士官学校は解散した。"
-    },
-    {
-      "speaker": "narrator",
-      "expression": "",
-      "bg": "black",
-      "bgm": "war_interlude",
-      "text": "あの学園解散から、五年の歳月が流れた。大陸暦848年、春。"
-    },
     {
       "speaker": "narrator",
       "expression": "",
       "bg": "imperial_command_tent",
       "bgm": "war_interlude",
-      "text": "カレヴ帝国の電撃侵攻で中立都市ルヴェンは陥落。第二次大陸戦争の火蓋が切られた。"
+      "text": "ルヴェン制圧の直後、帝国前線司令部の天幕では、摂政皇女セヴェリーナが地図を見下ろしていた。"
     },
     {
       "speaker": "severina",
@@ -42,7 +28,7 @@
       "expression": "",
       "bg": "border_camp_forest",
       "bgm": "fog_border",
-      "text": "一方、陥落したルヴェンを脱出したレンたちは、独立遊撃隊『白橋隊』として国境の森にいた。"
+      "text": "翌朝、国境の林間幕舎を発った白橋隊は、深い霧が垂れ込める渓谷へと近づいていた。"
     },
     {
       "speaker": "dirk",
@@ -56,14 +42,21 @@
       "expression": "calm",
       "bg": "border_camp_forest",
       "bgm": "fog_border",
-      "text": "温かい湯くらいなら沸かせますよ、ディルク。みんな疲労が溜まっていますから、無理は禁物です。"
+      "text": "温かい湯くらいなら沸かせますよ、ディルク。昨日の撤退戦の疲れもありますから、無理は禁物です。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "serious",
+      "bg": "border_camp_forest",
+      "bgm": "fog_border",
+      "text": "霧が濃すぎるな。正面の主鉄橋だけじゃなく、南の古い保守橋からも迂回できそうだぜ。"
     },
     {
       "speaker": "ren",
       "expression": "serious",
       "bg": "border_camp_forest",
       "bgm": "fog_border",
-      "text": "ソレンティア本隊と合流するには、目の前のグレイ橋頭堡を抜けるしかない。準備はいいか。"
+      "text": "ソレンティア本隊と合流するには、このグレイ橋頭堡を抜けるしかない。気を引き締めろ。"
     },
     {
       "speaker": "dirk",
@@ -77,7 +70,7 @@
       "expression": "",
       "bg": "grey_bridge_fog",
       "bgm": "fog_border",
-      "text": "深い霧に包まれた峡谷の鉄橋。その向こう岸に陣取る帝国軍『降伏騎士隊』の隊長が姿を見せた。"
+      "text": "鉄橋の向こう岸、鈍色の外套を羽織った帝国軍『降伏騎士隊』の隊長が霧の中から姿を現した。"
     },
     {
       "speaker": "nicholas",
@@ -129,6 +122,13 @@
       "text": "待て、ディルク。北西の監視塔を見ろ。帝国の目付将校が、ニクラスの背後を見張っている。"
     },
     {
+      "speaker": "goran",
+      "expression": "angry",
+      "bg": "grey_bridge_fog",
+      "bgm": "fog_border",
+      "text": "なるほど、首輪をつけて戦わせてやがるってわけか。胸糞の悪いやり口だな。"
+    },
+    {
       "speaker": "emile",
       "expression": "troubled",
       "bg": "grey_bridge_fog",
@@ -147,14 +147,7 @@
       "expression": "resolve",
       "bg": "grey_bridge_fog",
       "bgm": "fog_border",
-      "text": "俺も同じだ。まずは監視塔の目付を叩き、直接ニクラスと話す道を作る。――白橋隊、前進！"
-    },
-    {
-      "speaker": "narrator",
-      "expression": "",
-      "bg": "grey_bridge_fog",
-      "bgm": "fog_border",
-      "text": "五年の歳月を隔て、かつての同級生たちが霧の鉄橋でついに刃を交える。"
+      "text": "まずは北西の目付将校を叩き、直接ニクラスと話す道を作る。――白橋隊、前進！"
     }
   ]
 }

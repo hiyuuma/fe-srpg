@@ -1,0 +1,146 @@
+{
+  "id": "ch7_intro",
+  "title": "第7章『焼け落ちた中立』導入",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "luven_south_bridge_fire",
+      "bgm": "war_opening_flames",
+      "text": "大陸暦848年4月。カレヴ帝国の電撃侵攻により、中立都市ルヴェンは一夜で戦火に包まれた。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "luven_south_bridge_fire",
+      "bgm": "war_opening_flames",
+      "text": "黒煙が上がる南橋の外郭で、中立防衛隊の生き残りとなったレンとエミールが市民を導いていた。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "troubled",
+      "bg": "luven_south_bridge_fire",
+      "bgm": "war_opening_flames",
+      "text": "レン、南区の住民はほぼ橋を越えました。ですが、西の門が破られて火の手が回っています。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "luven_south_bridge_fire",
+      "bgm": "war_opening_flames",
+      "text": "防衛隊の指揮系統はもう壊滅した。残った市民を南街道へ逃がすまで、ここで食い止めるぞ。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "resolve",
+      "bg": "luven_south_bridge_fire",
+      "bgm": "war_opening_flames",
+      "text": "わかりました。手が震えていても針は通せます。君が立つ限り、僕も一歩も引きません。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "luven_south_bridge_fire",
+      "bgm": "war_opening_flames",
+      "text": "崩れた瓦礫の向こうから帝国歩兵が迫った瞬間、紅銀の槍と巨大な戦斧が敵の横腹を薙ぎ払った。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "resolve",
+      "bg": "luven_south_bridge_fire",
+      "bgm": "war_opening_flames",
+      "text": "遅れて悪かったな、レン、エミール！ 煙を見て駆けつけたが、間に合ってよかったぜ！"
+    },
+    {
+      "speaker": "goran",
+      "expression": "serious",
+      "bg": "luven_south_bridge_fire",
+      "bgm": "war_opening_flames",
+      "text": "へっ、五年ぶりだってのにひでぇ再会だな。おいレン、中立の看板はもう燃えちまったぜ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "surprised",
+      "bg": "luven_south_bridge_fire",
+      "bgm": "war_opening_flames",
+      "text": "ディルク、ゴラン……！ 二人とも無事だったのか。どうしてルヴェンの南に？"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "serious",
+      "bg": "luven_south_bridge_fire",
+      "bgm": "war_opening_flames",
+      "text": "俺は王国先遣隊として国境へ出ていたんだ。ルヴェン急襲の報せを聞いて、隊を割いて来た。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "bitter",
+      "bg": "luven_south_bridge_fire",
+      "bgm": "war_opening_flames",
+      "text": "俺もダリオン国境で帝国の動きを嗅ぎつけてな。約束の春だってのに、放っておけるかよ。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "smile",
+      "bg": "luven_south_bridge_fire",
+      "bgm": "war_opening_flames",
+      "text": "二人とも来てくれたんですね……！ これで市民の皆さんを南へ逃がす道が開けます。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "luven_south_bridge_fire",
+      "bgm": "black_iron_wings",
+      "text": "だが安堵も束の間、頭上の黒煙を切り裂いて無数の黒い翼が舞い降りた。帝国最強の黒鉄竜騎団だ。"
+    },
+    {
+      "speaker": "lothar",
+      "expression": "cold",
+      "bg": "luven_south_bridge_fire",
+      "bgm": "black_iron_wings",
+      "text": "久しぶりだな、第七班の生き残りども。五年前、私が言った通りになったではないか。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "angry",
+      "bg": "luven_south_bridge_fire",
+      "bgm": "black_iron_wings",
+      "text": "ロタール……！ 五年前の暗殺を口実に、中立の街と無辜の市民まで焼き払うつもりか。"
+    },
+    {
+      "speaker": "lothar",
+      "expression": "stern",
+      "bg": "luven_south_bridge_fire",
+      "bgm": "black_iron_wings",
+      "text": "多国籍の絆など、砲火が上がれば霧散する幻想に過ぎん。ここは既にカレヴ帝国の支配圏だ。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "angry",
+      "bg": "luven_south_bridge_fire",
+      "bgm": "black_iron_wings",
+      "text": "ふざけるな、ロタール！ セヴェリーナ殿下は、本当にこんなやり方を望んでいるのか！？"
+    },
+    {
+      "speaker": "lothar",
+      "expression": "cold",
+      "bg": "luven_south_bridge_fire",
+      "bgm": "black_iron_wings",
+      "text": "摂政殿下のご意志は帝国の存続のみ。――黒鉄竜騎団、全隊降下。南橋の残党を掃討せよ。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "angry",
+      "bg": "luven_south_bridge_fire",
+      "bgm": "black_iron_wings",
+      "text": "チッ、あの数じゃ正面から潰し合うのは無理だぜ。レン、どう動く？"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "luven_south_bridge_fire",
+      "bgm": "black_iron_wings",
+      "text": "深追いはするな。市民を南の脱出点まで護衛し、俺たちも包囲が閉じる前に抜ける。行くぞ！"
+    }
+  ]
+}
