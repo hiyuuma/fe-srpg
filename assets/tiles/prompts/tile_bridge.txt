@@ -1,0 +1,5 @@
+Use your built-in image generation ($imagegen) to create one image.
+
+Image to generate: a single square terrain tile for a 2D tactical strategy RPG map, viewed strictly top-down (directly overhead, no perspective, no horizon). Style: clean modern anime game art, soft cel shading, premium commercial game quality — matching the established art style of this project. The artwork must fill the entire square frame edge to edge with no border, no margin and no vignette, and the pattern must continue naturally to all four edges so the tile can be repeated on a grid without visible seams. No characters, no creatures, no text, no logo, no watermark, no UI elements.
+
+Tile subject: a wooden bridge crossing water, seen from directly above. A straight horizontal wooden plank bridge with visible brown planks and side rails spans the tile from the left edge to the right edge across blue water that fills the top and bottom of the tile. The bridge deck must touch both side edges exactly so it connects with neighboring tiles. Must read instantly as a bridge.

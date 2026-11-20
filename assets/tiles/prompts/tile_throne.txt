@@ -1,0 +1,5 @@
+Use your built-in image generation ($imagegen) to create one image.
+
+Image to generate: a single square terrain tile for a 2D tactical strategy RPG map, viewed strictly top-down (directly overhead, no perspective, no horizon). Style: clean modern anime game art, soft cel shading, premium commercial game quality — matching the established art style of this project. The artwork must fill the entire square frame edge to edge with no border, no margin and no vignette, and the pattern must continue naturally to all four edges so the tile can be repeated on a grid without visible seams. No characters, no creatures, no text, no logo, no watermark, no UI elements.
+
+Tile subject: castle interior throne-room floor, seen from directly above. Polished dark stone tile flooring in a regular checker pattern of charcoal and slate gray, a rich crimson carpet runner with a thin gold border running vertically through the center of the tile, and at the top center the base of an ornate golden throne on a small raised dais step. Elegant, formal, indoor. Must read instantly as a throne / castle interior terrain.

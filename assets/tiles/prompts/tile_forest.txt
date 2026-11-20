@@ -1,0 +1,5 @@
+Use your built-in image generation ($imagegen) to create one image.
+
+Image to generate: a single square terrain tile for a 2D tactical strategy RPG map, viewed strictly top-down (directly overhead, no perspective, no horizon). Style: clean modern anime game art, soft cel shading, premium commercial game quality — matching the established art style of this project. The artwork must fill the entire square frame edge to edge with no border, no margin and no vignette, and the pattern must continue naturally to all four edges so the tile can be repeated on a grid without visible seams. No characters, no creatures, no text, no logo, no watermark, no UI elements.
+
+Tile subject: dense forest. A thick cluster of round green tree canopies seen from directly above, overlapping crowns in layered deep and bright greens filling the whole tile, with soft shadows between the trees and only tiny hints of dark forest floor in the gaps. Must read instantly as forest terrain.
