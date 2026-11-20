@@ -14,7 +14,7 @@
       "expression": "calm",
       "bg": "academy_training_ground",
       "bgm": "academy_daily",
-      "text": "……そこまでだ。連携は荒削りだが、バラバラのまま潰れるよりはよほどマシだった。"
+      "text": "……そこまでだ。連携は荒削りだが、バラバラのまま潰れるよりはよほどましだった。"
     },
     {
       "speaker": "lydia",
@@ -49,7 +49,7 @@
       "expression": "grin",
       "bg": "academy_training_ground",
       "bgm": "academy_warm",
-      "text": "へっ、姫さんが素直に折れるとはな。俺の斧の振りどころも悪くなかっただろが。"
+      "text": "へっ、姫さんが素直に折れるとはな。俺の斧が道をこじ開けたおかげだろが。"
     },
     {
       "speaker": "emile",
@@ -84,7 +84,7 @@
       "expression": "smirk",
       "bg": "academy_dining",
       "bgm": "academy_warm",
-      "text": "おっと、王国さんの奢りなら遠慮なく乗るぜ。安いシチューでもタダなら上等ってワケだ。"
+      "text": "おっと、王国さんのおごりなら遠慮なく乗るぜ。安いシチューでもタダなら上等ってワケだ。"
     },
     {
       "speaker": "mireille",
