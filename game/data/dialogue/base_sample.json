@@ -49,7 +49,7 @@
       "expression": "calm",
       "bg": "academy_training_ground",
       "bgm": "academy_daily",
-      "text": "橋下区で育ったからね。動きの癖を見抜けないと、喧嘩でも仕事でも食い負けるんだ。"
+      "text": "橋下区で育ったからな。動きの癖を見抜けないと、喧嘩でも仕事でも食い負けるんだ。"
     },
     {
       "speaker": "dirk",
@@ -77,7 +77,7 @@
       "expression": "smile",
       "bg": "academy_training_ground",
       "bgm": "academy_daily",
-      "text": "ああ。焼き立てのパンがなくなる前に急ごう。今日はお前の奢りじゃなくていいからな。"
+      "text": "ああ。焼き立てのパンがなくなる前に急ごう。今日はお前のおごりじゃなくていいからな。"
     },
     {
       "speaker": "dirk",
@@ -105,7 +105,7 @@
       "expression": "smile",
       "bg": "academy_dining",
       "bgm": "academy_warm",
-      "text": "別に笑ってないよ。安スープに香辛料を少し足すと美味いんだ、試してみるか？"
+      "text": "笑ってない。安スープに香辛料を少し足すと美味いんだ、試してみるか？"
     },
     {
       "speaker": "severina",
@@ -140,14 +140,14 @@
       "expression": "stern",
       "bg": "academy_dining",
       "bgm": "rival_tension",
-      "text": "戦場で情に流されれば、背後で待つ百万の民が飢え死にする。指揮官に必要なのは冷徹な計算だ。"
+      "text": "戦場で情に流されれば、背後の百万の民が飢え死にする。指揮官には私情を断つ覚悟が要る。"
     },
     {
       "speaker": "ren",
       "expression": "resolve",
       "bg": "academy_dining",
       "bgm": "rival_tension",
-      "text": "計算だけで人は動かない。背中を預ける相手の顔も知らずに、本当に国を守れるのか？"
+      "text": "理屈だけで人は動かない。背中を預ける相手の顔も知らずに、本当に国を守れるのか？"
     },
     {
       "speaker": "severina",
