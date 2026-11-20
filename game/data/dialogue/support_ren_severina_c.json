@@ -1,0 +1,111 @@
+{
+  "id": "support_ren_severina_c",
+  "title": "支援C：レン × セヴェリーナ『屋台の串焼きと安スープ』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "昼下がりの士官学校・食堂。隅の席でセヴェリーナが小さな紙包みを真剣に見つめていた。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "……セヴェリーナ。手に持っているそれ、南門の屋台で売っている羊肉の串焼きじゃないか？"
+    },
+    {
+      "speaker": "severina",
+      "expression": "surprised",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "っ、特待生か！ 急に背後から声をかけるな。……これは市民の栄養価と物価の調査だ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "ずいぶん熱心な調査だな。口の端に香辛料がついているぞ。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "shy",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "むっ……！ べ、別に感動して頬張ったわけではない。帝都の宮廷料理と比べただけだ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "で、評価はどうだ。橋下区の屋台料理は、カレヴ皇女の口に合ったか？"
+    },
+    {
+      "speaker": "severina",
+      "expression": "calm",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "……脂が多くて大雑把な味付けだ。だが、演習の後に食う分には悪くないと認めよう。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "ならこれも試してみろ。食堂の安い野菜スープだが、黒胡椒を少し振ると一気に化ける。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "レンが差し出した木匙を受け取り、セヴェリーナは眉をひそめながらも一口すする。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "surprised",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "……ほう。単なる塩汁だと思っていたが、香りひとつでここまで温まるとはな。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "平民街じゃ当たり前の工夫だ。あんた、たまには皇女の肩書を下ろして飯を食え。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "stern",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "肩書を下ろすなど軽々しく言うな。私が一息抜けば、帝国の威信が揺らぐのだぞ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "academy_dining",
+      "bgm": "academy_daily",
+      "text": "スープ一杯で揺らぐほど、カレヴ帝国は脆くないだろう。ほら、冷める前に飲め。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "smile",
+      "bg": "academy_dining",
+      "bgm": "academy_daily",
+      "text": "……ふっ、妙な男だな、レン。減らず口だけは帝国軍の老将にも引けを取らん。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "calm",
+      "bg": "academy_dining",
+      "bgm": "academy_daily",
+      "text": "いいだろう。次の休日にでも、平民街の市場を案内しろ。……あくまで視察としてな。"
+    }
+  ]
+}

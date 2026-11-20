@@ -1,0 +1,139 @@
+{
+  "id": "support_ren_severina_b",
+  "title": "支援B：レン × セヴェリーナ『国を背負う重さ、隣に立つ手』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "実戦演習を終えた夜。人影の絶えた中庭で、セヴェリーナは一人、槍の穂先を拭っていた。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "まだ起きていたのか、セヴェリーナ。こんな時間に手入れとは、ずいぶん根を詰めているな。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "stern",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "……レンか。昼の戦闘で、お前は負傷した兵を庇うために陣形を崩したな。あれは失策だ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "見捨てれば確実に一人死んでいた。陣形は組み直せるが、人の命は戻ってこない。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "angry",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "甘い！ その一瞬の乱れで部隊ごと崩れれば、背後の民まで失うのだ。感情で国は守れない。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "俺に背負う国はない。だが、目の前の仲間を駒みたいに切り捨てる指揮官にはなりたくない。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "bitter",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "国を持たぬお前には気楽な理想だろうな。……カレヴには飢えた領地と、牙を研ぐ元老院がある。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "stern",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "私情に流されれば、百万の民が冬を越せぬのだ。皇女とは、迷わず切り捨てる覚悟の別名だ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "本当にそうか？ 隣に立つ人間の顔すら見ずに、どうやって百万の顔を守れるって言うんだ。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "…………っ。帝国の皇女に向かって、そこまで真っ直ぐ言い返す奴はお前くらいだぞ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "同じ第七班だからな。それに――お前だって、本当は誰も切り捨てたくない顔をしている。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "troubled",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "……馬鹿なことを言うな。だが……お前のその無謀な戦術は、嫌いではないぞ、レン。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "条約改定がこじれれば、卒業のあと五国はまた戦うかもしれない。俺たちも、別々の旗の下だ。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "serious",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "……ああ。その日が来れば、私は迷わずカレヴの槍を振るう。同級生だからと手加減はせん。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "分かっている。それでも俺は、お前と背中を合わせたこの一年をなかったことにはしない。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "resolve",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "なら約束しろ、レン。五年後に敵として相まみえても、私情で鈍るな。真っ直ぐ私へ来い。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "約束する。もしお前が全部を一人で背負い込んだら、俺が正面から殴り込んで止めてやる。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "……ふん、皇女を殴り込むとは大した度胸だ。覚えておけよ、第七班の仮指揮官。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "夜風が中庭を吹き抜ける。二人はまだ知らなかった。この約束が五年後、命懸けで試されることを。"
+    }
+  ]
+}

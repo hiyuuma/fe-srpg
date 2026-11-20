@@ -1,0 +1,160 @@
+{
+  "id": "support_ren_severina_a",
+  "title": "支援A：レン × セヴェリーナ『鉄冠の下の素顔』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "imperial_suburb_camp",
+      "bgm": "camp_night_quiet",
+      "text": "戦火の匂いが残る夜の野営地外れ。細い月明かりの下、セヴェリーナは鉄冠を外して風に当たっていた。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "imperial_suburb_camp",
+      "bgm": "camp_night_quiet",
+      "text": "冷えるぞ、セヴェリーナ。……ほら、鍋の底に残っていた野菜スープだ。温かいうちに飲め。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "surprised",
+      "bg": "imperial_suburb_camp",
+      "bgm": "camp_night_quiet",
+      "text": "……レンか。この期に及んで、敵国の摂政に安スープを差し出す男がいるとは思わなかったな。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "imperial_suburb_camp",
+      "bgm": "camp_night_quiet",
+      "text": "黒胡椒も振っておいた。五年前、食堂で「悪くない」と認めた味だぞ。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "imperial_suburb_camp",
+      "bgm": "camp_night_quiet",
+      "text": "セヴェリーナは静かにカップを受け取り、一口含むと、張り詰めていた肩をわずかに落とした。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "bitter",
+      "bg": "imperial_suburb_camp",
+      "bgm": "camp_night_quiet",
+      "text": "……変わらない味だな。だが、この五年で私の手は数えきれない血に汚れた。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "troubled",
+      "bg": "imperial_suburb_camp",
+      "bgm": "camp_night_quiet",
+      "text": "元老院の偽旗を暴いても、失われた命は戻らない。私が悪役として討たれれば終わると思っていた。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "imperial_suburb_camp",
+      "bgm": "camp_night_quiet",
+      "text": "それで終わるなら苦労はしない。お前が死ねば、カレヴの民は誰を信じて明日のパンを焼くんだ。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "bitter",
+      "bg": "imperial_suburb_camp",
+      "bgm": "camp_night_quiet",
+      "text": "……私を憎んでいる五国の民は、私が生きることを許さないだろう。お前にも迷惑をかける。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "imperial_suburb_camp",
+      "bgm": "dawn_of_peace",
+      "text": "構わない。憎まれ役まで一人で抱え込むのがお前の悪い癖だ。これからは俺も隣で泥を被る。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "surprised",
+      "bg": "imperial_suburb_camp",
+      "bgm": "dawn_of_peace",
+      "text": "レン……？ お前は中立の民だろう。なぜそこまでして、私と帝国に手を差し伸べる。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "imperial_suburb_camp",
+      "bgm": "dawn_of_peace",
+      "text": "五年前の約束だ。一人で背負い込んだら正面から止めるって言っただろう。それに――"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "imperial_suburb_camp",
+      "bgm": "dawn_of_peace",
+      "text": "皇女の看板を下ろしたお前の顔を、もう一度見ておきたかったんだ。戦場じゃない場所でな。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "shy",
+      "bg": "imperial_suburb_camp",
+      "bgm": "dawn_of_peace",
+      "text": "…………っ。五年経っても、お前は真顔でとんでもないことを言うな。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "calm",
+      "bg": "imperial_suburb_camp",
+      "bgm": "dawn_of_peace",
+      "text": "だが……そうだな。お前の前でだけは、鉄冠の重さを少しだけ忘れられる気がする。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "imperial_suburb_camp",
+      "bgm": "dawn_of_peace",
+      "text": "なら、重すぎるときはいつでも言え。国境も爵位も関係ない、対等な相棒として付き合う。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "smile",
+      "bg": "imperial_suburb_camp",
+      "bgm": "dawn_of_peace",
+      "text": "……ああ。対等な相棒、か。帝都の誰からもかけられたことのない言葉だな。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "resolve",
+      "bg": "imperial_suburb_camp",
+      "bgm": "dawn_of_peace",
+      "text": "この戦いが終わったら、今度こそルヴェンの市場を案内してもらうぞ。……視察ではなく、約束だ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "imperial_suburb_camp",
+      "bgm": "dawn_of_peace",
+      "text": "了解した。南門の屋台が焼け残っていなければ、俺が同じ味の串焼きを焼いてやる。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "laugh",
+      "bg": "imperial_suburb_camp",
+      "bgm": "dawn_of_peace",
+      "text": "ふっ……それは期待しよう。その日が来るまで、決して死ぬなよ、レン。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "imperial_suburb_camp",
+      "bgm": "dawn_of_peace",
+      "text": "お前もな、セヴェリーナ。五年遅れの約束を、必ず白橋の向こうで果たそう。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "imperial_suburb_camp",
+      "bgm": "dawn_of_peace",
+      "text": "冷たい夜気の中で、二人の手元のカップから立ち上る湯気だけが、穏やかに揺れていた。"
+    }
+  ]
+}
