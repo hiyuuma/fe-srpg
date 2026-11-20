@@ -56,7 +56,7 @@
       "expression": "cold",
       "bg": "old_treaty_fort",
       "bgm": "rival_tension",
-      "text": "皇女殿下。このような雑多な混成班に置かれるのは、カレヴ帝国にとって大きな損失です。"
+      "text": "皇女殿下。このような雑多な混成班に置かれるのは、カレヴ帝国の損失ですぞ。"
     },
     {
       "speaker": "severina",
@@ -77,14 +77,14 @@
       "expression": "angry",
       "bg": "old_treaty_fort",
       "bgm": "rival_tension",
-      "text": "おい、随分な言い草だな！ 第七班を吹き溜まり扱いするなら、槍で黙らせてやるぜ！"
+      "text": "おい、ずいぶんな言い草だな！ 第七班を吹き溜まり扱いするなら、槍で黙らせてやるぜ！"
     },
     {
       "speaker": "goran",
       "expression": "angry",
       "bg": "old_treaty_fort",
       "bgm": "rival_tension",
-      "text": "チッ、すかした竜騎士様だな。てめぇのその高慢なツラ、俺の斧で叩き割ってやるよ！"
+      "text": "チッ、すかした竜騎士様だな。てめぇのそのすました鼻、俺の斧でへし折ってやるよ！"
     },
     {
       "speaker": "lothar",
