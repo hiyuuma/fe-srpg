@@ -1,13 +1,160 @@
 {
- "id": "ch3_intro",
- "title": "第3章『白嶺の火種』導入（ダミー）",
- "scenes": [
-  {
-   "speaker": "narrator",
-   "expression": "",
-   "bg": "academy_courtyard",
-   "bgm": "academy_daily",
-   "text": "大陸暦842年9月。第七班はハルシア高地連邦国境の白嶺鉱床へ、現地視察演習に向かう。（会話本文は別レーン納品予定のダミー）"
-  }
- ]
+  "id": "ch3_intro",
+  "title": "第3章『白嶺の火種』導入",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "halsia_mountain_pass",
+      "bgm": "academy_daily",
+      "text": "大陸暦842年9月。第七班は現地視察演習のため、ハルシア高地連邦との国境山道に入った。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "smile",
+      "bg": "halsia_mountain_pass",
+      "bgm": "academy_daily",
+      "text": "どうだ、高地の風は気持ちいいだろう。ほら、歩きながら食べる用に干し肉を分けてやろう。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "surprised",
+      "bg": "halsia_mountain_pass",
+      "bgm": "academy_daily",
+      "text": "おう、ありがたく……っ、硬っ！ シグリッド、これ石みたいに噛み切れねぇぞ！"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "calm",
+      "bg": "halsia_mountain_pass",
+      "bgm": "academy_daily",
+      "text": "む、噛めば噛むほど味が出るのだぞ。都の柔らかいパンばかり食うから顎が鈍るのだ。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "smirk",
+      "bg": "halsia_mountain_pass",
+      "bgm": "academy_daily",
+      "text": "はいはい、顎の鍛錬は後回し。俺は新鉱脈『白嶺鉱床』の利権図面の方が気になるね。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "smile",
+      "bg": "halsia_mountain_pass",
+      "bgm": "academy_daily",
+      "text": "記録によれば、白嶺の導晶石はこれまでの二倍近い純度なんです！ 暖房炉の効きがまるで変わりますよ！"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "whitepeak_mine_edge",
+      "bgm": "ambush_crisis",
+      "text": "軽口が弾んだ直後、採掘坑道の方角から乾いた弓弦の音と怒号が山間に響き渡った。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "angry",
+      "bg": "whitepeak_mine_edge",
+      "bgm": "ambush_crisis",
+      "text": "あれは白翼氏族の警戒笛だ！ 坑道外縁で誰かが争っている――ヴェント、先行するぞ！"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "whitepeak_mine_edge",
+      "bgm": "ambush_crisis",
+      "text": "待てシグリッド、単独で突っ込むな！ 全員で高台を確かめながら進むぞ。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "whitepeak_mine_edge",
+      "bgm": "ambush_crisis",
+      "text": "狭い山道を抜けると、鉱石を積む密輸団と、それを阻むハルシアの過激氏族が睨み合っていた。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "angry",
+      "bg": "whitepeak_mine_edge",
+      "bgm": "ambush_crisis",
+      "text": "やはり密輸団だ！ 許可なく白嶺の導晶石を運び出すなど、ハルシアからの略奪そのものだぞ！"
+    },
+    {
+      "speaker": "killian",
+      "expression": "serious",
+      "bg": "whitepeak_mine_edge",
+      "bgm": "ambush_crisis",
+      "text": "おっと待てよ、シグリッド。あの荷車、うちの共和国の商会が使う規格枠に似てるぜ。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "angry",
+      "bg": "whitepeak_mine_edge",
+      "bgm": "ambush_crisis",
+      "text": "何だと！？ ではメルカ商業共和国が裏で手を引いているのか！ だから山が荒れるのだ！"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "surprised",
+      "bg": "whitepeak_mine_edge",
+      "bgm": "ambush_crisis",
+      "text": "ち、違います！ 正規の採掘交渉は条約会議で進めているはずです、決めつけないでください！"
+    },
+    {
+      "speaker": "killian",
+      "expression": "stern",
+      "bg": "whitepeak_mine_edge",
+      "bgm": "ambush_crisis",
+      "text": "まあ高地さんが資源を抱え込んで値をつり上げるから、闇市場が湧くってワケでもあるがな。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "angry",
+      "bg": "whitepeak_mine_edge",
+      "bgm": "ambush_crisis",
+      "text": "貴様、今何と言った！ 枯渇した鉱脈の代わりを奪われれば、高地の民は冬を越せないのだ！"
+    },
+    {
+      "speaker": "severina",
+      "expression": "stern",
+      "bg": "whitepeak_mine_edge",
+      "bgm": "ambush_crisis",
+      "text": "二人とも、言い争っている場合か。高台の弓兵がこちらに照準を合わせ始めたぞ。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "serious",
+      "bg": "whitepeak_mine_edge",
+      "bgm": "ambush_crisis",
+      "text": "密輸団の連中、目撃者をまとめて消す気だね。包囲の手際がやけに軍隊くさいよ。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "stern",
+      "bg": "whitepeak_mine_edge",
+      "bgm": "ambush_crisis",
+      "text": "トロッコを盾に狭い山道を塞ぐつもりか。チッ、面倒くせぇ真似をしやがる。"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "stern",
+      "bg": "whitepeak_mine_edge",
+      "bgm": "ambush_crisis",
+      "text": "過激氏族も密輸団も、このままでは血が流れるだけだ。第七班、割って入って双方を止めろ。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "serious",
+      "bg": "whitepeak_mine_edge",
+      "bgm": "ambush_crisis",
+      "text": "狭い山道はディルクとゴランがこじ開け、高台の弓兵はシグリッドが叩くって計算だな。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "whitepeak_mine_edge",
+      "bgm": "ambush_crisis",
+      "text": "国の言い分は後で聞く。まずは目の前の流血を止める――第七班、坑道外縁へ展開しろ！"
+    }
+  ]
 }
