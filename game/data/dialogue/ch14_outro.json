@@ -1,13 +1,125 @@
 {
   "id": "ch14_outro",
-  "title": "ch14_outro（ダミー）",
+  "title": "第14章『偽りの玉座を砕く』戦闘後",
   "scenes": [
     {
       "speaker": "narrator",
       "expression": "",
-      "bg": "field_camp",
-      "bgm": "war_theme",
-      "text": "（ch14_outro：会話データ未着・シナリオレーン納品待ちのダミー）"
+      "bg": "senate_square_capital",
+      "bgm": "conspiracy_revealed",
+      "text": "魔導砲台が沈黙し、元老院議事堂は制圧された。強硬派の議員と軍需商会の幹部は次々と拘束された。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "resolve",
+      "bg": "senate_square_capital",
+      "bgm": "conspiracy_revealed",
+      "text": "帝都の皆さん、聞いてください！ 先帝暗殺は他国の仕業ではない、元老院と商会の自作自演です！"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "senate_square_capital",
+      "bgm": "conspiracy_revealed",
+      "text": "高台から読み上げられた密約原本に、集まった帝都の民衆と帝国兵の間に激しいどよめきが広がった。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "calm",
+      "bg": "senate_square_capital",
+      "bgm": "conspiracy_revealed",
+      "text": "やったぜ……！ これで五年前の嘘は全部暴かれた。帝国兵たちも武器を降ろし始めてるぞ！"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "serious",
+      "bg": "senate_square_capital",
+      "bgm": "imperial_requiem",
+      "text": "いや、気を抜くな。民衆の顔を見ろ。……怒りと同時に、報復への恐怖が広場に渦巻いている。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "troubled",
+      "bg": "senate_square_capital",
+      "bgm": "imperial_requiem",
+      "text": "『今さら降伏しても、王国や連邦に帝国を分割されて飢え死にするだけだ』……そんな声が聞こえます。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "white_castle_gate",
+      "bgm": "imperial_requiem",
+      "text": "そのとき、議事堂の奥にそびえる白城の巨大な門が重々しく開いた。深紅と黒の軍礼装が石段に現れる。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "white_castle_gate",
+      "bgm": "imperial_requiem",
+      "text": "細身の黒い鉄冠を戴き、銀灰の髪をまとめた摂政皇女セヴェリーナが、一振りの覇槍を携えて立っていた。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "cold",
+      "bg": "white_castle_gate",
+      "bgm": "imperial_requiem",
+      "text": "……見事な手際だ、レン、第七班。元老院の腐敗を帝都の民の前で暴いてみせたか。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "white_castle_gate",
+      "bgm": "imperial_requiem",
+      "text": "セヴェリーナ！ 黒幕はすべて押さえた。もう戦う理由はない。今すぐ停戦を命じてくれ！"
+    },
+    {
+      "speaker": "severina",
+      "expression": "stern",
+      "bg": "white_castle_gate",
+      "bgm": "imperial_requiem",
+      "text": "理由がないだと？ 五年の戦火で流れた血と、帝国百万の民への報復を、紙切れ一枚で消せるのか。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "cold",
+      "bg": "white_castle_gate",
+      "bgm": "imperial_requiem",
+      "text": "ロタールも元老院も倒れた今、誰かが『敗者』としてすべての罪を被らねば、憎しみの連鎖は止まらない。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "surprised",
+      "bg": "white_castle_gate",
+      "bgm": "imperial_requiem",
+      "text": "殿下、まさかあんた……自分が討たれることで、帝国の民への報復を終わらせる気なのか！？"
+    },
+    {
+      "speaker": "severina",
+      "expression": "resolve",
+      "bg": "white_castle_gate",
+      "bgm": "imperial_requiem",
+      "text": "それが先帝の血を引く摂政の義務だ。帝国の民を飢えさせぬための最後の防壁として、私は槍を取る。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "stern",
+      "bg": "white_castle_gate",
+      "bgm": "imperial_requiem",
+      "text": "来い、レン。五年前の約束を果たす場所なら、白城の玉座の間に用意してある。――全力で私を討て。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "white_castle_gate",
+      "bgm": "imperial_requiem",
+      "text": "待て、セヴェリーナ！ お前一人に全部背負わせて終わらせる気はない。――必ず止めてみせる！"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "white_castle_gate",
+      "bgm": "imperial_requiem",
+      "text": "背を向けて白城の奥へ消えたかつての級友を追い、白橋隊は最後の戦場、白城大回廊へと足を踏み入れた。"
     }
   ]
 }
