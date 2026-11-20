@@ -1,0 +1,153 @@
+{
+  "id": "support_killian_ren_a",
+  "title": "支援A：キリアン × レン『契約書のない背中』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "canal_warehouse_camp",
+      "bgm": "camp_night_quiet",
+      "text": "運河畔の占領倉庫・見張り台。夜風に吹かれながら弓弦を張るキリアンの隣へ、レンが歩み寄った。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "smirk",
+      "bg": "canal_warehouse_camp",
+      "bgm": "camp_night_quiet",
+      "text": "おや、指揮官のお出ましか。……見張りの交代ならまだ早いぜ、レン。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "canal_warehouse_camp",
+      "bgm": "camp_night_quiet",
+      "text": "差し入れだ。倉庫の奥で見つけた安い果実酒と干しぶどう。……割り勘じゃなくていいぞ。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "laugh",
+      "bg": "canal_warehouse_camp",
+      "bgm": "camp_night_quiet",
+      "text": "ははっ、五年前と同じ酒じゃないか。気が利くね、あんたも。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "canal_warehouse_camp",
+      "bgm": "camp_night_quiet",
+      "text": "キリアンは杯を受け取ると、運河の水面を見下ろしながら一口含んだ。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "calm",
+      "bg": "canal_warehouse_camp",
+      "bgm": "camp_night_quiet",
+      "text": "……さっき、元部下たちから便りが来たよ。全員、無事に共和国へ引き揚げて職も見つけたそうだ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "canal_warehouse_camp",
+      "bgm": "camp_night_quiet",
+      "text": "よかったな。輸送船の不正が表沙汰になったおかげで、違約金も不問になったと聞いた。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "bitter",
+      "bg": "canal_warehouse_camp",
+      "bgm": "camp_night_quiet",
+      "text": "……まったく、あんたって男は本当に厄介だぜ。五年前の口約束まで律儀に果たしやがって。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "canal_warehouse_camp",
+      "bgm": "camp_night_quiet",
+      "text": "お前の『無駄な死をさせない』って筋は、俺のやり方とも合っていたからな。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "serious",
+      "bg": "canal_warehouse_camp",
+      "bgm": "reunion_warmth",
+      "text": "レン。俺は今まで、命のやり取りに値段をつけて心を守ってきた。その方が楽だったからだ。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "calm",
+      "bg": "canal_warehouse_camp",
+      "bgm": "reunion_warmth",
+      "text": "でも東運河であんたが俺の算盤をひっくり返したとき、初めて肩の荷が下りた気がしたんだよ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "canal_warehouse_camp",
+      "bgm": "reunion_warmth",
+      "text": "なら、これからはいくらで雇われてくれるんだ？ 白橋隊の財布は空っぽに近いぞ。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "grin",
+      "bg": "canal_warehouse_camp",
+      "bgm": "reunion_warmth",
+      "text": "へっ、無償でいいぜ。あんたに借りた『契約以上の貸し』を返すまで、俺の弓は白橋隊の専属だ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "canal_warehouse_camp",
+      "bgm": "reunion_warmth",
+      "text": "商人が無償とは大盤振る舞いだな。……じゃあ、一番視界が広くて安全な高台をいつでも空けておく。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "smirk",
+      "bg": "canal_warehouse_camp",
+      "bgm": "reunion_warmth",
+      "text": "おっと、そいつは気が変わっちまった。安全圏だけじゃなく、あんたの背中が見える場所にしてくれ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "surprised",
+      "bg": "canal_warehouse_camp",
+      "bgm": "reunion_warmth",
+      "text": "……いいのか？ 英雄ごっこは割に合わないんじゃなかったか。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "resolve",
+      "bg": "canal_warehouse_camp",
+      "bgm": "reunion_warmth",
+      "text": "英雄ごっこじゃねぇさ。あんたみたいな頑固者が犬死にしたら、俺の目利きが廃るってワケだ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "canal_warehouse_camp",
+      "bgm": "reunion_warmth",
+      "text": "分かった。なら後ろは全部お前に預ける。俺も誰一人、無駄には死なせない。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "laugh",
+      "bg": "canal_warehouse_camp",
+      "bgm": "reunion_warmth",
+      "text": "おう、それで商談成立だ！ ――さあ、残りの酒を空けちまおうぜ、相棒。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "canal_warehouse_camp",
+      "bgm": "reunion_warmth",
+      "text": "ああ。戦争が終わったら、今度こそルヴェンの酒場で高くつく酒を割り勘にしよう。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "canal_warehouse_camp",
+      "bgm": "reunion_warmth",
+      "text": "運河の霧が晴れていく中、二つの杯が乾いた音を立てて重なった。契約書のない、確かな信頼だった。"
+    }
+  ]
+}

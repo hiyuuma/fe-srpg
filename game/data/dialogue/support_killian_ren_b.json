@@ -1,0 +1,139 @@
+{
+  "id": "support_killian_ren_b",
+  "title": "支援B：キリアン × レン『十五の夜の商隊』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_dining",
+      "bgm": "camp_night_quiet",
+      "text": "閉館間際の士官学校・食堂。果実酒の杯を傾けていたキリアンが、珍しく無口に窓の外を見ていた。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_dining",
+      "bgm": "camp_night_quiet",
+      "text": "どうしたキリアン、杯が進んでないぞ。今日の割り勘は俺の方が損をしそうだな。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "bitter",
+      "bg": "academy_dining",
+      "bgm": "camp_night_quiet",
+      "text": "……悪ぃな、ちょっと酔いが回ったらしい。昼間の実戦、怪我人は出たが誰も死ななかったな。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_dining",
+      "bgm": "camp_night_quiet",
+      "text": "ああ。お前が崖上の伏兵を二人も潰してくれたおかげだ。礼を言う。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "bitter",
+      "bg": "academy_dining",
+      "bgm": "camp_night_quiet",
+      "text": "……レン。俺がどうして『安全圏』とか『採算』とか、しつこく口にするか分かるか？"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "academy_dining",
+      "bgm": "camp_night_quiet",
+      "text": "商人気質だから、だけじゃないんだろうな。聞かせてくれるなら聞くぞ。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "troubled",
+      "bg": "academy_dining",
+      "bgm": "camp_night_quiet",
+      "text": "俺が十五のときだ。父さんの護衛商隊で、大河沿いの街道を歩いてたときに盗賊に囲まれた。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "bitter",
+      "bg": "academy_dining",
+      "bgm": "camp_night_quiet",
+      "text": "雇い主の商人が荷を惜しんで撤退を渋ったせいでな……兄貴分も仲間も、みんな俺を庇って死んだ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "academy_dining",
+      "bgm": "camp_night_quiet",
+      "text": "…………そうか。そんなことがあったのか。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "cold",
+      "bg": "academy_dining",
+      "bgm": "camp_night_quiet",
+      "text": "あれ以来、俺は『無駄な死』が反吐が出るほど嫌いなんだ。大義や荷の損得で人が死ぬのがな。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "bitter",
+      "bg": "academy_dining",
+      "bgm": "camp_night_quiet",
+      "text": "だから俺は全部、契約と日当で割り切ることにした。情を移さなきゃ、誰が死んでも壊れずに済むだろ？"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_dining",
+      "bgm": "camp_night_quiet",
+      "text": "嘘だな。割り切れている奴は、今日みたいに仲間のために高台から身を乗り出して射ったりしない。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "surprised",
+      "bg": "academy_dining",
+      "bgm": "camp_night_quiet",
+      "text": "っ……見てたのかよ。ちっ、やっぱ酔っ払って喋るもんじゃねぇな。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "academy_dining",
+      "bgm": "camp_night_quiet",
+      "text": "約束してやる、キリアン。俺の指揮で、お前や仲間を荷物の代わりに犬死にさせることは絶対にしない。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "bitter",
+      "bg": "academy_dining",
+      "bgm": "camp_night_quiet",
+      "text": "……随分とデカい口約束だな。だがなレン、卒業して国へ帰れば、俺は共和国の契約書に従うしかねぇ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_dining",
+      "bgm": "camp_night_quiet",
+      "text": "そのときは俺が、契約書をひっくり返すだけの条件を持っていく。お前に借りたツケは、必ず返す。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "smile",
+      "bg": "academy_dining",
+      "bgm": "camp_night_quiet",
+      "text": "ははっ、言ってくれるぜ仮指揮官。……ま、今夜の酒代くらいは俺が持ってやるよ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "academy_dining",
+      "bgm": "camp_night_quiet",
+      "text": "珍しいな。じゃあ遠慮なくご馳走になろう。ただし、明日になったら忘れたなんて言うなよ。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_dining",
+      "bgm": "camp_night_quiet",
+      "text": "空になった二つの杯を軽く鳴らし、キリアンは少しだけいつもの軽薄な笑みを取り戻した。"
+    }
+  ]
+}

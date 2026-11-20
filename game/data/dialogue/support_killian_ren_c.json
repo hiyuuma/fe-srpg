@@ -1,0 +1,111 @@
+{
+  "id": "support_killian_ren_c",
+  "title": "支援C：キリアン × レン『援護射撃の日当勘定』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "演習後の北演習場。的から矢を抜き集めていたキリアンの傍らへ、レンが水筒を二つ提げてやってきた。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "助かったぞ、キリアン。さっきの演習、西の茂みから抜けてきた敵を射抜いてくれなかったら危なかった。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "smirk",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "おっと、仮指揮官の命を救ったとなると安くねぇぜ？ そいつは別料金、銀貨五枚ってワケだ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "高いな。じゃあ代わりに、次の演習で一番視界が広くて安全な高台をお前に割り振ろう。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "surprised",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "へぇ……即座に現物支給で値切ってくるか。あんた、メルカ商業共和国でも十分商売できるぜ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "橋下区で日雇いの交渉をしていたからな。ほら、冷たい水だ。まずは前金代わりに受け取れ。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "grin",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "気が利くじゃん。――ぷはっ、旨い。それにしてもレン、あんたは妙に冷静な指揮をするよな。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "そうか？ 無駄な怪我を出さないように動いているだけだ。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "calm",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "そこだよ。ソレンティアの騎士様みたいに『誇りのために突撃』とか言い出さねぇのが助かる。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "smirk",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "命懸けの英雄ごっこは割に合わんからな。俺は安全圏から確実に稼がせてもらう主義なのさ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "構わない。お前が後ろから確実に当ててくれるなら、前の連中も安心して踏ん張れる。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "surprised",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "おや、説教の一つも垂れないのか？ 普通は『卑怯だ』とか『もっと気合を入れろ』とか言うもんだぜ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "気合で矢は当たらないからな。……ただし、いざというときのツケはきっちり覚えておくぞ。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "laugh",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "ははっ、いい度胸だ！ じゃあ今夜、食堂で安い果実酒でもおごり合うか。もちろん割り勘でな！"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "ああ、乗った。俺の分はきっちり払うから、お前の弓のコツでも聞かせてくれ。"
+    }
+  ]
+}
