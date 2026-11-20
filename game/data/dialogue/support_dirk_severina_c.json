@@ -1,0 +1,111 @@
+{
+  "id": "support_dirk_severina_c",
+  "title": "支援C：ディルク × セヴェリーナ『槍の礼法、一歩も引かず』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "放課後の北演習場。模擬槍を構えて敬礼の型を繰り返すディルクの前に、セヴェリーナが立ち止まった。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "stern",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "……おい、ソレンティアの騎士。さっきから見ていたが、その槍の敬礼は穂先が高すぎないか？"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "surprised",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "おっと、セヴェリーナ殿下か。いや、穂先を三寸高く保つのがソレンティア騎士道の正式な礼法ですよ！"
+    },
+    {
+      "speaker": "severina",
+      "expression": "stern",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "無作法だな。カレヴ近衛隊では、相手への敬意を示すため穂先を低く伏せて構えるのが鉄則だ。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "angry",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "無作法だと！？ 穂先を空へ向けるのは『刃を隠さず正々堂々と向き合う』って誓いの証なんだぜ！"
+    },
+    {
+      "speaker": "severina",
+      "expression": "angry",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "ならば見せてみろ、ヴァルハイム家の次男。その構えから、どれほどの速さで突きへ移れるのだ！"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "grin",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "望むところだ、殿下！ 俺のソレンティア流とカレヴの近衛流、どっちが美しいか勝負といこうぜ！"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "二人は大真面目な顔で模擬槍を構え直し、敬礼から突きへの型を何度も何度も披露し合った。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "surprised",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "……はぁっ、はぁっ。すげぇな殿下。低く構えた位置から一気に踏み込むから、穂先の軌道が読めねぇ！"
+    },
+    {
+      "speaker": "severina",
+      "expression": "calm",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "……ふっ、お前の構えも見掛け倒しではないな。高い位置から振り下ろす勢いには確かな重みがある。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "grin",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "へへっ、そりゃどうも！ ……って、おい殿下、気づいたらもう日が傾いてるじゃねぇか！"
+    },
+    {
+      "speaker": "severina",
+      "expression": "surprised",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "なっ……！ まさか礼法の比べ合いで二時間も過ぎたのか。……お前のせいだぞ、ディルク。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "laugh",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "お互い様だろ！ でも悪くなかったぜ。カレヴの皇女様がここまで槍に真剣だとは思わなかった。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "calm",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "当然だ、私はカレヴの槍を背負う身だ。……次は模擬戦の場で、その三寸高い穂先を試させてもらう。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "grin",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "おう、いつでも受けて立つぜ、殿下！ ただし次は夕飯の鐘が鳴る前に切り上げようぜ！"
+    }
+  ]
+}

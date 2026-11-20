@@ -1,0 +1,139 @@
+{
+  "id": "support_dirk_severina_b",
+  "title": "支援B：ディルク × セヴェリーナ『宿敵の旗と、真っ直ぐな槍』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard_winter",
+      "bgm": "winter_tension",
+      "text": "冬の気配が濃い夕暮れの中庭。五国改定会議の紛糾を報じる掲示板の前で、二人は鉢合わせた。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "serious",
+      "bg": "academy_courtyard_winter",
+      "bgm": "winter_tension",
+      "text": "……殿下も掲示を見に来たのか。帝国と王国の国境で、また小競り合いがあったらしいな。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "stern",
+      "bg": "academy_courtyard_winter",
+      "bgm": "winter_tension",
+      "text": "ああ。ソレンティアが国境の関税を引き上げたのが発端と聞いている。王国こそ挑発をやめるべきだ。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "angry",
+      "bg": "academy_courtyard_winter",
+      "bgm": "rival_tension",
+      "text": "挑発だと！？ そっちの軍部強硬派が兵を寄せたから防波堤を固めたんだろうが！"
+    },
+    {
+      "speaker": "severina",
+      "expression": "stern",
+      "bg": "academy_courtyard_winter",
+      "bgm": "rival_tension",
+      "text": "大戦で帝国は鉱区を奪われ、民が凍えているのだ。それを知らぬ顔で関税を取る王国に言われたくない。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "bitter",
+      "bg": "academy_courtyard_winter",
+      "bgm": "rival_tension",
+      "text": "……王国だって楽じゃねぇよ。大戦の借金と凶作で、北の村はみんなギリギリで踏ん張ってるんだ。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "bitter",
+      "bg": "academy_courtyard_winter",
+      "bgm": "rival_tension",
+      "text": "……そうか。どの国も、譲れば自国民が飢える瀬戸際に立っているということだな。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "serious",
+      "bg": "academy_courtyard_winter",
+      "bgm": "rival_tension",
+      "text": "なあ、殿下。もし本当に条約が壊れて戦争になったら――俺たちは、真っ先に敵同士になるよな。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "resolve",
+      "bg": "academy_courtyard_winter",
+      "bgm": "rival_tension",
+      "text": "当然だ。カレヴ帝国とソレンティア王国は歴史的宿敵。私はカレヴの民のため、迷わず槍を振るう。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "resolve",
+      "bg": "academy_courtyard_winter",
+      "bgm": "rival_tension",
+      "text": "俺もだ。もし帝国が国境を越えてきたら、ヴァルハイムの名と騎士の誓いに懸けて全力で押し返す。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "calm",
+      "bg": "academy_courtyard_winter",
+      "bgm": "rival_tension",
+      "text": "それでいい。お前のその愚直なまでの誇りなら、私も敬意を持って正面から打ち砕ける。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "bitter",
+      "bg": "academy_courtyard_winter",
+      "bgm": "camp_night_quiet",
+      "text": "……でもよ、殿下。俺はあんたを『憎い帝国の悪党』だなんて少しも思えねぇんだ。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "surprised",
+      "bg": "academy_courtyard_winter",
+      "bgm": "camp_night_quiet",
+      "text": "……何だと？ 敵国の皇女に向かって、随分と奇妙なことを言うな、ディルク。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "calm",
+      "bg": "academy_courtyard_winter",
+      "bgm": "camp_night_quiet",
+      "text": "だってよ、あんたの槍は卑怯なところが一つもねぇ。俺と同じで、自分の国の民を守りたいだけだろ。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "troubled",
+      "bg": "academy_courtyard_winter",
+      "bgm": "camp_night_quiet",
+      "text": "…………お前は本当に、敵にするには惜しいほど真っ直ぐな騎士だな。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "grin",
+      "bg": "academy_courtyard_winter",
+      "bgm": "camp_night_quiet",
+      "text": "へっ、褒め言葉として受け取っとくぜ！ だから戦場で会っても、お互い恥じない槍を振るおうな、殿下。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "resolve",
+      "bg": "academy_courtyard_winter",
+      "bgm": "camp_night_quiet",
+      "text": "ああ、誓おう。お前の三寸高い槍の礼に、私もカレヴの誇りをもって応える。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "calm",
+      "bg": "academy_courtyard_winter",
+      "bgm": "camp_night_quiet",
+      "text": "……できればそんな日、来ないでほしいけどな。じゃあまた明日の演習でな、殿下。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard_winter",
+      "bgm": "camp_night_quiet",
+      "text": "雪の降り始めた中庭で、帝国と王国の二人は互いの背筋を見送りながら、別々の寮へ帰っていった。"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "id": "support_dirk_severina_a",
+  "title": "支援A：ディルク × セヴェリーナ『槍を収める敬礼』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "imperial_suburb_camp",
+      "bgm": "camp_night_quiet",
+      "text": "帝都郊外の野営地・夜。古いマントを羽織ったディルクの前で、セヴェリーナが静かに歩みを止めた。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "serious",
+      "bg": "imperial_suburb_camp",
+      "bgm": "camp_night_quiet",
+      "text": "ディルク・ヴァルハイム。……その肩のマント、兄上のものだな。北の国境戦で討たれたと聞いた。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "bitter",
+      "bg": "imperial_suburb_camp",
+      "bgm": "camp_night_quiet",
+      "text": "……ああ、そうだ。三年前の冬、カレヴ軍の先鋒を食い止めて散ったよ。自慢の兄貴だった。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "bitter",
+      "bg": "imperial_suburb_camp",
+      "bgm": "camp_night_quiet",
+      "text": "……ならば、なぜお前は今、私へ槍を向けない。私は兄上の命を奪った帝国軍の最高指揮官だぞ。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "serious",
+      "bg": "imperial_suburb_camp",
+      "bgm": "camp_night_quiet",
+      "text": "嘘はつかねぇよ、殿下。兄貴の訃報を聞いた夜、俺はあんたも帝国も心の底から恨んだ。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "calm",
+      "bg": "imperial_suburb_camp",
+      "bgm": "camp_night_quiet",
+      "text": "だが……偽旗の真相を知って、あんたが帝都で何を背負ってきたかも分かった。恨みだけで槍は振れねぇ。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "troubled",
+      "bg": "imperial_suburb_camp",
+      "bgm": "camp_night_quiet",
+      "text": "私を許すと言うのか。……そんな甘い言葉で、ソレンティアの騎士たちが納得するはずがない。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "stern",
+      "bg": "imperial_suburb_camp",
+      "bgm": "camp_night_quiet",
+      "text": "許すなんて軽いことは言わねぇ。兄貴も、倒れた王国の兵も、二度と帰ってこないんだからな。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "resolve",
+      "bg": "imperial_suburb_camp",
+      "bgm": "dawn_of_peace",
+      "text": "だがここで俺があんたを刺せば、次はカレヴの弟たちが俺を恨む。その連鎖を止めるのが騎士だろ！"
+    },
+    {
+      "speaker": "severina",
+      "expression": "surprised",
+      "bg": "imperial_suburb_camp",
+      "bgm": "dawn_of_peace",
+      "text": "…………っ。五年前、お前を『敵にするには惜しい』と言ったが、訂正しよう。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "calm",
+      "bg": "imperial_suburb_camp",
+      "bgm": "dawn_of_peace",
+      "text": "私怨を呑み込んで未来を選ぶその高潔さは、カレヴのどの将軍にも劣らぬ本物の騎士の器だ。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "imperial_suburb_camp",
+      "bgm": "dawn_of_peace",
+      "text": "セヴェリーナは槍の穂先を低く地面へ伏せ、カレヴ近衛隊の最も深い敬礼をディルクへ捧げた。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "serious",
+      "bg": "imperial_suburb_camp",
+      "bgm": "dawn_of_peace",
+      "text": "ヴァルハイム家当主ディルク殿。兄上の武勇と遺志に、カレヴ摂政として深い敬意を表する。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "surprised",
+      "bg": "imperial_suburb_camp",
+      "bgm": "dawn_of_peace",
+      "text": "……っ、よせよ殿下、急にそんな改まった礼をされたら返事に困るだろ。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "imperial_suburb_camp",
+      "bgm": "dawn_of_peace",
+      "text": "ディルクは照れ臭そうに鼻を擦ると、背筋を伸ばし、ソレンティア流に穂先を三寸高く掲げて応えた。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "resolve",
+      "bg": "imperial_suburb_camp",
+      "bgm": "dawn_of_peace",
+      "text": "……ありがとう、セヴェリーナ殿下。これで兄貴の墓前にも、胸を張って報告できる。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "smile",
+      "bg": "imperial_suburb_camp",
+      "bgm": "dawn_of_peace",
+      "text": "ふっ……相変わらず穂先が三寸高いな。だが今夜ばかりは、その礼法も悪くないと思える。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "grin",
+      "bg": "imperial_suburb_camp",
+      "bgm": "dawn_of_peace",
+      "text": "へへっ、ようやく認めてくれたか！ 戦争が終わったら、今度こそ国境で堂々と模擬戦をやろうぜ！"
+    },
+    {
+      "speaker": "severina",
+      "expression": "calm",
+      "bg": "imperial_suburb_camp",
+      "bgm": "dawn_of_peace",
+      "text": "いいだろう。そのときは血を流さぬ模擬槍で、帝国と王国の新しい礼を交わそう、ディルク。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "smile",
+      "bg": "imperial_suburb_camp",
+      "bgm": "dawn_of_peace",
+      "text": "おう、約束だぜ殿下！ 二度と俺たちの槍が、互いの民を泣かせることのないようにしよう。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "imperial_suburb_camp",
+      "bgm": "dawn_of_peace",
+      "text": "宿敵だった二つの槍が、静かに収められた。夜明け前の空が、わずかに白み始めていた。"
+    }
+  ]
+}
