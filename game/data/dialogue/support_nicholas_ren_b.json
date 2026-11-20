@@ -1,0 +1,139 @@
+{
+  "id": "support_nicholas_ren_b",
+  "title": "支援B：ニクラス × レン『落とした手紙と損得勘定』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "夜の見回り帰り。廊下を抜けた中庭で、先を歩いていたニクラスの懐から白い封筒が滑り落ちた。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "待て、ニクラス。手紙を落としたぞ。……ホルン村宛てか？"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "っ、しまった！ わりぃレン、返してくれ。妹へ送る薬代の内訳まで挟んであるんだ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "中身は見ていない。……妹さん、具合が悪いのか？ ならエミールに薬草の相談をしてみたらどうだ。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "bitter",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "……ありがとな。だが、生まれつき肺が弱くてな。冬を越すたびに高い煎じ薬が要るんだよ。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "俺が士官学校へ来たのも、騎士道に憧れたからじゃない。将校の俸給で妹と村を食わせるためだ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "立派な理由だと思う。家族を守るために剣を握るなら、誰に恥じることもない。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "bitter",
+      "bg": "academy_courtyard",
+      "bgm": "winter_tension",
+      "text": "……お前は本当に真っ直ぐだな。だからこそ、今のうちにハッキリ言っておくぜ、レン。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "serious",
+      "bg": "academy_courtyard",
+      "bgm": "winter_tension",
+      "text": "条約改定がまとまらず、もし国同士が戦ったら――俺は迷わず家族を選ぶ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "academy_courtyard",
+      "bgm": "winter_tension",
+      "text": "……それは、たとえ王国や第七班と敵対することになっても、という意味か？"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "cold",
+      "bg": "academy_courtyard",
+      "bgm": "winter_tension",
+      "text": "ああ。ホルン村はカレヴ国境の目と鼻の先だ。妹の首に刃が並べば、俺は誰にでも頭を下げる。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "bitter",
+      "bg": "academy_courtyard",
+      "bgm": "winter_tension",
+      "text": "あんたやディルクに剣を向ける羽目になってもな。……俺はそういう、みみっちい男だよ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "winter_tension",
+      "text": "みみっちくなんかない。お前の計算はいつも正直だ。だからこそ、一つだけ覚えておいてくれ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "academy_courtyard",
+      "bgm": "winter_tension",
+      "text": "もしそんな日が来ても、俺はお前を見捨てない。家族ごと救う手立てを、必ず作ってみせる。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "……はっ、相変わらず無茶な算盤を弾くな、あんたは。そんな都合のいい話、あるわけないだろ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "なければ作るだけだ。お前の損得勘定をひっくり返すくらいの手札は、俺が用意してやる。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "bitter",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "……勘弁してくれよ。そんなこと真顔で言われたら、裏切るに裏切れなくなるだろうが。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "ま、今夜の話はここだけの内緒な。特にあの赤馬鹿には黙っといてくれ。また騒ぐからな。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "ニクラスは封筒を丁寧に懐へしまい、少しだけ肩の力を抜いて夜道へ歩き出した。"
+    }
+  ]
+}

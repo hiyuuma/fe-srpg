@@ -1,0 +1,111 @@
+{
+  "id": "support_nicholas_ren_c",
+  "title": "支援C：ニクラス × レン『備品台帳と赤馬鹿の扱い』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "放課後の士官学校・中庭。ベンチに戦術図と備品表を広げたニクラスの隣へ、レンが腰を下ろした。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "おう、レンか。ちょうどいい、第七班の備品在庫を合わせておきたいんだが、今いいか？"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "構わない。予備の模擬槍は残り四本、傷薬は十二本だ。昨日ディルクが槍を二本折った分を引いてある。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "……ほう。帳面も見ずにそこまで空で言えるのか。あんた、本当に指揮官向きだな。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "smirk",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "少なくとも、突撃しか知らないうちの赤馬鹿よりは百倍頼りになるって計算だ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "橋下区で育つと、物の数と相場を覚えないと食い負けるからな。それにディルクの突破力も必要だ。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "bitter",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "買い被りすぎだ。あいつは放っておくと敵陣のど真ん中に突っ込んで、あとで俺が尻拭いする羽目になる。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "だから次の演習は、ディルクが飛び出す一歩手前にお前を置く。そうすれば退路が崩れない。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "へぇ……俺の役割までちゃんと織り込み済みか。あんた、見た目よりよほど現実主義なんだな。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "理想だけで勝てるなら苦労しない。使える手札は全部数えておくのが一番確実だ。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "いい考え方だ。貴族のお坊ちゃん連中と話すより、あんたとの方がよっぽど話が早い。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "なら備品の勘定、これからも頼んでいいか？ 俺が前を見ているあいだ、後ろの数字は任せたい。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "smirk",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "勘弁してくれ、ただ働きは御免だぞ。……まあ、食堂の安い日替わり一杯で手を打ってやってもいい。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "安い条件だな。じゃあ今日のシチューをおごろう。ディルクに食い尽くされる前に行くぞ。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "laugh",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "そいつは名案だ。ほら、急ぐぞ仮指揮官。"
+    }
+  ]
+}

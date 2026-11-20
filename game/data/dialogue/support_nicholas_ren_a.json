@@ -1,0 +1,153 @@
+{
+  "id": "support_nicholas_ren_a",
+  "title": "支援A：ニクラス × レン『貸し借りなしの背中』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "border_camp_forest",
+      "bgm": "camp_night_quiet",
+      "text": "深夜の野営地・幕舎。ランプの明かりの下、レンとニクラスが補給帳簿と地図を突き合わせていた。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "calm",
+      "bg": "border_camp_forest",
+      "bgm": "camp_night_quiet",
+      "text": "……矢の予備が三日分、干し肉が五日分。なるほどな、白橋隊の台所事情もずいぶん苦しいわけだ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "border_camp_forest",
+      "bgm": "camp_night_quiet",
+      "text": "お前が戻ってきてくれて助かった。正直、帳簿を回せる人間が足りずに参っていたところだ。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "bitter",
+      "bg": "border_camp_forest",
+      "bgm": "camp_night_quiet",
+      "text": "おいおい、昨日まで敵将だった裏切り者に兵站を丸投げか？ 警戒心がなさすぎるぞ、仮指揮官。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "border_camp_forest",
+      "bgm": "camp_night_quiet",
+      "text": "お前が数字をごまかす性分じゃないことは、五年前の中庭でとっくに知っている。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "surprised",
+      "bg": "border_camp_forest",
+      "bgm": "camp_night_quiet",
+      "text": "……ふん。相変わらず人の急所を涼しい顔で突くな。さっき、ホルン村から連絡の鳩が届いたよ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "border_camp_forest",
+      "bgm": "camp_night_quiet",
+      "text": "妹さんと村の人たちはどうだった？"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "smile",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "無事だ。ソレンティア遊撃隊が匿ってくれて、薬も足りてるそうだ。……あんたの約束通りにな。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "よかった。それなら、これで五年前の約束はちゃんと果たせたことになるな。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "bitter",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "……レン。俺はあの鉄橋で、あんたに討たれて終わる計算だったんだ。裏切り者の末路としてな。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "troubled",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "なのにあんたは目付を潰し、村を救い、俺の剣まで拾い上げた。……一生かかっても返せない貸しだ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "勘定をつけるな。俺はお前に借りを売ったわけじゃない。仲間を一人取り戻しただけだ。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "smirk",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "相変わらず商売の下手な指揮官だな。だが……そう言われると、肩の荷が少し軽くなる。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "resolve",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "いいぜ、レン。損得勘定はもうやめた。今度はお前の隣で、最後まで付き合ってやる。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "心強いな。じゃあ、俺が前を見ているあいだ、後ろの数字と退路はお前に任せる。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "smile",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "ああ。五年前とまったく同じ分担だな。……ただし、今度は貸し借りなしだ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "貸し借りなし、か。それなら日替わりシチューもおごらなくていいってことだな？"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "laugh",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "おい、飯の話は別だ！ 戦争が終わったら、ルヴェンで一番高いシチューをおごってもらうぞ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "分かった。そのためにも、一人も欠けずにこの戦争を終わらせよう。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "resolve",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "了解だ、指揮官。……あんたの算盤に、俺の命も乗せておいてやるよ。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "ランプの灯りの下、二人は再び地図へ目を落とした。かつてと同じ、静かで揺るがない呼吸だった。"
+    }
+  ]
+}
