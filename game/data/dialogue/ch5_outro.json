@@ -1,13 +1,132 @@
 {
- "id": "ch5_outro",
- "title": "第5章『凍える議場、消えた暗号』終幕（ダミー）",
- "scenes": [
-  {
-   "speaker": "narrator",
-   "expression": "",
-   "bg": "academy_courtyard",
-   "bgm": "academy_daily",
-   "text": "刻印なき武具の出所に迫るが、中立警備隊長は口封じに斃れた。五国の不信は頂点へ。（ダミー）"
-  }
- ]
+  "id": "ch5_outro",
+  "title": "第5章『凍える議場、消えた暗号』戦闘後",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "luven_canal_warehouse",
+      "bgm": "aftermath_heavy",
+      "text": "跳ね橋を制圧し倉庫へ踏み込んだ第七班の前に、積み上げられた大量の木箱が現れた。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "angry",
+      "bg": "luven_canal_warehouse",
+      "bgm": "aftermath_heavy",
+      "text": "くそっ、中身は全部『刻印を削った軍用武具』だ！ 一個大隊を動かせる量じゃねぇか！"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "troubled",
+      "bg": "luven_canal_warehouse",
+      "bgm": "aftermath_heavy",
+      "text": "……駄目だ、帳簿は火を放たれて灰になってる。連中、証拠を消すことだけは徹底してるね。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "luven_canal_warehouse",
+      "bgm": "aftermath_heavy",
+      "text": "倉庫の奥では、リディア教官が息絶えた中立警備隊長の傍らに静かに膝をついていた。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "surprised",
+      "bg": "luven_canal_warehouse",
+      "bgm": "aftermath_heavy",
+      "text": "教官……僕がすぐ手当てを……っ。いけません、もう脈が……！"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "bitter",
+      "bg": "luven_canal_warehouse",
+      "bgm": "aftermath_heavy",
+      "text": "……手遅れだ、エミール。口封じの暗殺者に胸を貫かれている。私がもっと早く着いていれば……"
+    },
+    {
+      "speaker": "ren",
+      "expression": "troubled",
+      "bg": "luven_canal_warehouse",
+      "bgm": "aftermath_heavy",
+      "text": "リディア教官……！ （いつも冷静な教官の拳が、あんなに震えている……）"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "surprised",
+      "bg": "luven_canal_warehouse",
+      "bgm": "aftermath_heavy",
+      "text": "待ってください！ 灰の中から燃え残りの金属札が……東街道で拾った暗号符と同じ方式です！"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "serious",
+      "bg": "luven_canal_warehouse",
+      "bgm": "aftermath_heavy",
+      "text": "この燃え残り、カレヴ軍工廠の出荷符と、メルカ軍需商会の決済符号が並んでいます！"
+    },
+    {
+      "speaker": "severina",
+      "expression": "surprised",
+      "bg": "luven_canal_warehouse",
+      "bgm": "aftermath_heavy",
+      "text": "……何だと！？ 帝国の軍工廠と、共和国の軍需商会が裏で繋がっているというのか……！"
+    },
+    {
+      "speaker": "killian",
+      "expression": "bitter",
+      "bg": "luven_canal_warehouse",
+      "bgm": "aftermath_heavy",
+      "text": "おいおい冗談だろ……戦火で肥える軍需商会と、帝国の強硬派が手を組んだってワケか？"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "luven_canal_warehouse",
+      "bgm": "aftermath_heavy",
+      "text": "そのとき、倉庫街の外から無数の松明と怒号が迫る。中立評議会と各国の憲兵が包囲を固めていた。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "surprised",
+      "bg": "luven_canal_warehouse",
+      "bgm": "aftermath_heavy",
+      "text": "おい、外で王国と帝国の憲兵が言い争ってるぞ！ 互いに『お前の国の密輸だろう』って……！"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "serious",
+      "bg": "luven_canal_warehouse",
+      "bgm": "aftermath_heavy",
+      "text": "まずいな。証拠の帳簿が燃えた以上、この武具の山は逆に五国が疑い合う燃料になる。"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "stern",
+      "bg": "luven_canal_warehouse",
+      "bgm": "aftermath_heavy",
+      "text": "……燃え残りの暗号符は私が預かる。だが評議会へ出すには、まだ決定打が足りない。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "troubled",
+      "bg": "luven_canal_warehouse",
+      "bgm": "aftermath_heavy",
+      "text": "改定会議まであと二か月しかないのだぞ。このまま議場を開けば、五国は本当に割れてしまう！"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "luven_canal_warehouse",
+      "bgm": "aftermath_heavy",
+      "text": "それでも俺たちは調べるのをやめない。次の会議で何が起きるか、最後まで目を離すな。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "luven_canal_warehouse",
+      "bgm": "aftermath_heavy",
+      "text": "雪に消えゆく旧友の血と燃え残りの暗号。戦争の足音は、すでにルヴェンの城壁の内側まで迫っていた。"
+    }
+  ]
 }
