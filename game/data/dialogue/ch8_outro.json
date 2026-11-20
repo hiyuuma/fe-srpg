@@ -14,7 +14,7 @@
       "expression": "bitter",
       "bg": "grey_bridge_fog",
       "bgm": "wind_river_quiet",
-      "text": "……帝国目付も落ちたか。これ以上ここで部下をすり潰すのは、さすがに割に合わないな。"
+      "text": "……帝国目付の抑えも崩れたか。これ以上ここで部下をすり潰すのは、割に合わないな。"
     },
     {
       "speaker": "dirk",
@@ -42,7 +42,7 @@
       "expression": "calm",
       "bg": "grey_bridge_fog",
       "bgm": "wind_river_quiet",
-      "text": "話が早くて助かるよ、仮指揮官。目付が死んだ以上、報告書は俺の好きに書けるからな。"
+      "text": "話が早くて助かるよ、仮指揮官。目付の目が途切れた以上、報告書は俺の好きに書けるからな。"
     },
     {
       "speaker": "dirk",
@@ -84,7 +84,7 @@
       "expression": "calm",
       "bg": "grey_bridge_fog",
       "bgm": "wind_river_quiet",
-      "text": "ああ。撤退するとき、あいつは確かに笑っていた。……昔、食堂でツケを数えてた時みたいに。"
+      "text": "ああ。退くとき、あいつは確かに笑っていた。……昔、食堂でツケを数えていたときみたいに。"
     },
     {
       "speaker": "dirk",
@@ -112,7 +112,7 @@
       "expression": "",
       "bg": "grey_bridge_fog",
       "bgm": "wind_river_quiet",
-      "text": "霧の向こうに小さく残った約束を胸に、白橋隊は再び戦乱の大地へ足を踏み出した。"
+      "text": "霧の橋に残った約束を胸に、白橋隊は再び戦乱の大地へ足を踏み出した。"
     }
   ]
 }
