@@ -1,13 +1,146 @@
 {
- "id": "ch6_outro",
- "title": "第6章『卒業なき鐘』終幕（ダミー）",
- "scenes": [
-  {
-   "speaker": "narrator",
-   "expression": "",
-   "bg": "academy_courtyard",
-   "bgm": "academy_daily",
-   "text": "先帝暗殺と偽旗の真相。学園は解散し、第七班は「五年後の春、また白橋で」と約束して散った。（ダミー）"
-  }
- ]
+  "id": "ch6_outro",
+  "title": "第6章『卒業なき鐘』戦闘後",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "luven_white_bridge",
+      "bgm": "farewell_bridge",
+      "text": "激戦の末、白橋の北詰に突破口が開かれた。だが煙の向こうから、さらなる追手の軍靴が迫る。"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "stern",
+      "bg": "luven_white_bridge",
+      "bgm": "farewell_bridge",
+      "text": "ここまでだ、第七班。お前たちは今すぐ橋を渡って散れ。ここは私が食い止める。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "surprised",
+      "bg": "luven_white_bridge",
+      "bgm": "farewell_bridge",
+      "text": "リディア教官、何を言ってるんです！ 一緒に脱出しましょう、一人だけ残せるわけがない！"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "resolve",
+      "bg": "luven_white_bridge",
+      "bgm": "farewell_bridge",
+      "text": "教え子を死なせて生き延びる教官がいるか。偽旗の決定的証拠は、私が必ず生き延びて掴み直す。"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "smile",
+      "bg": "luven_white_bridge",
+      "bgm": "farewell_bridge",
+      "text": "行け、仮指揮官！ お前たち十人が同じ卓を囲んで笑った日々を、無駄にするな！"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "luven_white_bridge",
+      "bgm": "farewell_bridge",
+      "text": "リディア教官が消息を絶ったあの日、条約改定は決裂し、夕暮れの白橋で学園は解散となった。"
+    },
+    {
+      "speaker": "lothar",
+      "expression": "stern",
+      "bg": "luven_white_bridge",
+      "bgm": "farewell_bridge",
+      "text": "殿下、お迎えに参りました。真相がどれほど汚れていようと、今帝都は開戦論に燃えております。"
+    },
+    {
+      "speaker": "lothar",
+      "expression": "cold",
+      "bg": "luven_white_bridge",
+      "bgm": "farewell_bridge",
+      "text": "元老院を抑え、帝国の民を守れるのは先帝の血を引く殿下のみ。――お戻りください。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "bitter",
+      "bg": "luven_white_bridge",
+      "bgm": "farewell_bridge",
+      "text": "……分かっている、ロタール。父の遺骸と帝国百万の民を、元老院の好きにはさせぬ。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "troubled",
+      "bg": "luven_white_bridge",
+      "bgm": "farewell_bridge",
+      "text": "すまない、レン。私は帰らねばならない。……お前たちと過ごした一年は、生涯忘れない。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "troubled",
+      "bg": "luven_white_bridge",
+      "bgm": "farewell_bridge",
+      "text": "王国からの召還状が来た。ニクラス、俺たちもそれぞれの持ち場へ戻らなきゃならねぇのか。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "bitter",
+      "bg": "luven_white_bridge",
+      "bgm": "farewell_bridge",
+      "text": "国境が閉まる前に妹の元へ戻らないとな。……お前、無茶して先に死ぬなよ、ディルク。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "resolve",
+      "bg": "luven_white_bridge",
+      "bgm": "farewell_bridge",
+      "text": "わたしは共和国で真相を追います。キリアン、あなたも危ない仕事は引き受けないでくださいね！"
+    },
+    {
+      "speaker": "killian",
+      "expression": "bitter",
+      "bg": "luven_white_bridge",
+      "bgm": "farewell_bridge",
+      "text": "へいへい、気をつけるよお嬢。……ったく、割に合わねぇ卒業式になっちまったな。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "resolve",
+      "bg": "luven_white_bridge",
+      "bgm": "farewell_bridge",
+      "text": "私もハルシアへ戻り、白嶺を守る。どの空の下にいても、みんな命だけは落とすなよ。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "serious",
+      "bg": "luven_white_bridge",
+      "bgm": "farewell_bridge",
+      "text": "決まってらぁ。おいチビ、一人で泥を被るなよ。また俺の鍋を食いに戻ってこい。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "troubled",
+      "bg": "luven_white_bridge",
+      "bgm": "farewell_bridge",
+      "text": "あんたこそね、デカブツ。……大盛りで予約しとくからさ、それまで達者でね、みんな。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "resolve",
+      "bg": "luven_white_bridge",
+      "bgm": "farewell_bridge",
+      "text": "僕はレンと一緒にルヴェンへ残ります。いつでも戻ってこられる場所を、二人で守っておきますから。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "luven_white_bridge",
+      "bgm": "farewell_bridge",
+      "text": "卒業の鐘は鳴らなかった。だが、ここで終わりにするな。――五年後の春、またこの白橋で会おう。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "resolve",
+      "bg": "luven_white_bridge",
+      "bgm": "farewell_bridge",
+      "text": "……約束だ、レン。たとえ刃を向ける未来が来ようとも、その日まで必ず生き延びてみせろ。"
+    }
+  ]
 }
