@@ -1,13 +1,90 @@
 {
   "id": "ch13_boss_lothar",
-  "title": "ch13_boss_lothar（ダミー）",
+  "title": "第13章『黒鉄の空、落日の翼』敵将ロタール会話",
   "scenes": [
     {
-      "speaker": "narrator",
-      "expression": "",
-      "bg": "field_camp",
-      "bgm": "war_theme",
-      "text": "（ch13_boss_lothar：会話データ未着・シナリオレーン納品待ちのダミー）"
+      "speaker": "lothar",
+      "expression": "stern",
+      "bg": "cliff_fortress_wind",
+      "bgm": "boss_lothar",
+      "text": "ほう、この暴風と黒鉄の雨を潜り抜けて、私へ直接言葉を掛けに来るとはな。レン。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "cliff_fortress_wind",
+      "bgm": "boss_lothar",
+      "text": "ロタール、もう一度だけ言う。剣を引け。お前がここで死ねば、セヴェリーナが完全に孤立する。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "cliff_fortress_wind",
+      "bgm": "boss_lothar",
+      "text": "元老院の強硬派を倒し、帝国の民を守る道はまだある。お前の力があれば、講和へ繋げられるはずだ！"
+    },
+    {
+      "speaker": "lothar",
+      "expression": "cold",
+      "bg": "cliff_fortress_wind",
+      "bgm": "boss_lothar",
+      "text": "断る。――お前は昔から変わらないな、特待生。誰一人見捨てずに済む道があると信じている。"
+    },
+    {
+      "speaker": "lothar",
+      "expression": "stern",
+      "bg": "cliff_fortress_wind",
+      "bgm": "boss_lothar",
+      "text": "だが私はクロイツ家の当主だ。先帝暗殺の片棒を担いだ一族の人間が、どの面を下げて講和の席へ着く。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "bitter",
+      "bg": "cliff_fortress_wind",
+      "bgm": "boss_lothar",
+      "text": "一族の罪を理由に、命を捨てるつもりか。それではセヴェリーナにまで全部背負わせるだけだぞ！"
+    },
+    {
+      "speaker": "lothar",
+      "expression": "bitter",
+      "bg": "cliff_fortress_wind",
+      "bgm": "boss_lothar",
+      "text": "……勘違いするな。私に生き残る資格など無い。だが、私が倒れるなら貴様らの手であると決めた。"
+    },
+    {
+      "speaker": "lothar",
+      "expression": "resolve",
+      "bg": "cliff_fortress_wind",
+      "bgm": "boss_lothar",
+      "text": "国を持たぬ理想家が、国家を背負う者を超えられるか――学園第1章の続きを、ここで測らせてもらう。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "cliff_fortress_wind",
+      "bgm": "boss_lothar",
+      "text": "……どれほど言葉を尽くしても、お前は絶対に翼を畳まないのだな。"
+    },
+    {
+      "speaker": "lothar",
+      "expression": "cold",
+      "bg": "cliff_fortress_wind",
+      "bgm": "boss_lothar",
+      "text": "当然だ。説得などという甘言で揺らぐほど、私の背負った帝国は軽くはない。"
+    },
+    {
+      "speaker": "lothar",
+      "expression": "stern",
+      "bg": "cliff_fortress_wind",
+      "bgm": "boss_lothar",
+      "text": "殿下のもとへ進むなら、私を斬って越えてゆけ。できぬなら、この断崖でお前の理想は終わりだ！"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "cliff_fortress_wind",
+      "bgm": "boss_lothar",
+      "text": "わかった、ロタール。……もう言葉は引かない。お前の誇りごと、俺が全力で越えてみせる！"
     }
   ]
 }
