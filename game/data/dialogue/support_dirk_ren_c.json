@@ -1,0 +1,111 @@
+{
+  "id": "support_dirk_ren_c",
+  "title": "支援C：ディルク × レン『朝露の稽古と大盛りスープ』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "朝露の残る北演習場。模擬槍を肩に担いだディルクが、レンの姿を見つけて大きく手を振った。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "grin",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "おう、レン！ 早起きだな。ちょうど槍の相手が欲しかったんだ、一本付き合ってくれよ！"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "構わないけど、また朝食前に汗だくになってニクラスに呆れられるぞ。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "laugh",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "いいんだよ、あいつはほっといても小言を言うんだから！ ほら、木剣を構えろ、行くぜ！"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "乾いた打撃音が朝の空気を裂く。三合打ち合った末、レンは槍の穂先を払って一歩踏み込んだ。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "surprised",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "うわっ、また懐に入られた！ ……はぁ、すげぇなレン、その踏み込みの速さはどこで覚えたんだ？"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "橋下区で育ったからな。相手の重心の癖を見抜けないと、喧嘩でも仕事でも食い負けるんだ。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "grin",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "へぇ、実戦仕込みってやつか！ 俺なんてソレンティアの騎士道教本ばっかり叩き込まれてたからな。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "だが、お前の二段突きは昨日よりずっと速かったぞ。まともに受けたら手首を痛めるところだった。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "grin",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "おっ、本当か！？ じゃあもう一本だ！ 今度はその踏み込みごと正面から押し返してやるぜ！"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "……その前に、腹の虫をどうにかした方がいいんじゃないか？ 今の音、演習場の端まで響いたぞ。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "shy",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "っ、聞き逃せよそういうのは！ ……よし、腹減ったな！ 焼き立てパンがなくなる前に食堂行くぜ！"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "ああ。今日はお前のおごりじゃなくていいからな。ニクラスの借用書がこれ以上増えると気の毒だ。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "laugh",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "ははっ、手厳しいな！ 競争だレン、先に食堂へ着いた方が今日のスープ大盛りな！"
+    },
+    {
+      "speaker": "ren",
+      "expression": "grin",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "いいだろう。――ただし、足の速さなら負けないぞ、ディルク！"
+    }
+  ]
+}

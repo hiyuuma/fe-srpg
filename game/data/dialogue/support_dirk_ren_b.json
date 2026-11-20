@@ -1,0 +1,139 @@
+{
+  "id": "support_dirk_ren_b",
+  "title": "支援B：ディルク × レン『家名の影と、自分の槍』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_training_ground",
+      "bgm": "camp_night_quiet",
+      "text": "夕暮れの北演習場。静かな芝生に座り込み、ディルクがソレンティアからの手紙を握り締めていた。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_training_ground",
+      "bgm": "camp_night_quiet",
+      "text": "珍しいな、ディルク。まだ夕飯前なのに、槍も握らず考え込んでいるなんて。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "bitter",
+      "bg": "academy_training_ground",
+      "bgm": "camp_night_quiet",
+      "text": "……おう、レンか。実家のヴァルハイム家から手紙が来てさ。兄貴がまた北の国境で手柄を立てたってよ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_training_ground",
+      "bgm": "camp_night_quiet",
+      "text": "すごいじゃないか。お前の兄さんはソレンティアでも有名な騎士なんだろう？"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "bitter",
+      "bg": "academy_training_ground",
+      "bgm": "camp_night_quiet",
+      "text": "ああ、文句なしの立派な兄貴だ。剣も槍も指揮も、俺なんか足元にも及ばねぇ。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "troubled",
+      "bg": "academy_training_ground",
+      "bgm": "camp_night_quiet",
+      "text": "……子供の頃からずっと言われてきたんだ。『次男は兄の影に隠れていればいい』ってな。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "bitter",
+      "bg": "academy_training_ground",
+      "bgm": "camp_night_quiet",
+      "text": "士官学校へ来たのも、家名じゃなく俺自身の槍で認められたかったからだ。でも……。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "troubled",
+      "bg": "academy_training_ground",
+      "bgm": "camp_night_quiet",
+      "text": "こないだの実戦でも、俺は前に突っ込んだだけで、全体を見ていたのはお前とニクラスだった。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "academy_training_ground",
+      "bgm": "camp_night_quiet",
+      "text": "……おい、ディルク。本当にそう思っているのか？ あの街道戦で最初に敵の馬を止めたのは誰だ。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "surprised",
+      "bg": "academy_training_ground",
+      "bgm": "camp_night_quiet",
+      "text": "えっ……そりゃ、俺が一番槍で飛び出したけど、あれは勢い任せで……。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_training_ground",
+      "bgm": "reunion_warmth",
+      "text": "勢いだけじゃ槍は止まらない。お前が正面で壁になってくれたから、ミレイユもエミールも動けたんだ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "academy_training_ground",
+      "bgm": "reunion_warmth",
+      "text": "朝の稽古で受けた突きだって、俺の腕が痺れたぞ。お前の槍は、もう十分お前自身の武器だ。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "shy",
+      "bg": "academy_training_ground",
+      "bgm": "reunion_warmth",
+      "text": "っ、真顔でそういうこと言うなよ、照れるだろ！ ……でも、レンにそう言われると悪くねぇな。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_training_ground",
+      "bgm": "reunion_warmth",
+      "text": "兄さんの代わりになる必要はない。第七班に必要なのは、ヴァルハイム家の名じゃなくディルクの槍だ。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "grin",
+      "bg": "academy_training_ground",
+      "bgm": "reunion_warmth",
+      "text": "……ははっ、そうだな！ 兄貴は兄貴、俺は俺だ。ウジウジしてたら兄貴にも笑われちまうな！"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "resolve",
+      "bg": "academy_training_ground",
+      "bgm": "reunion_warmth",
+      "text": "ありがとな、レン。俺、絶対に一番槍を極めるぜ。お前が指揮を執るなら、道は全部俺がこじ開けてやる！"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "academy_training_ground",
+      "bgm": "reunion_warmth",
+      "text": "頼りにしている。……よし、じゃあ手紙の返事を書いたら食堂へ行こう。今日のシチューは肉が多いぞ。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "laugh",
+      "bg": "academy_training_ground",
+      "bgm": "reunion_warmth",
+      "text": "おうっ！ 兄貴にも『最高の戦友ができた』って書いて送ってやるぜ！"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_training_ground",
+      "bgm": "reunion_warmth",
+      "text": "立ち上がったディルクの顔に、いつもの真っ直ぐな光が戻っていた。夕焼けが二人の影を長く伸ばす。"
+    }
+  ]
+}
