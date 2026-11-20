@@ -1,13 +1,90 @@
 {
- "id": "interlude_intro",
- "title": "幕間（ダミー）",
- "scenes": [
-  {
-   "speaker": "narrator",
-   "expression": "",
-   "bg": "academy_courtyard",
-   "bgm": "academy_daily",
-   "text": "士官学校の解散から、五年の歳月が流れた。（ダミー）"
-  }
- ]
+  "id": "interlude_intro",
+  "title": "幕間『灰の五年』導入",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "luven_white_bridge",
+      "bgm": "war_interlude",
+      "text": "卒業の鐘が鳴らぬまま散り散りになったあの日から、オルテア大陸の平和は急速に崩れていった。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "black",
+      "bgm": "war_interlude",
+      "text": "大陸暦843年3月から848年春までの五年間。外交断絶と経済封鎖が続き、各国は軍拡へ走った。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "black",
+      "bgm": "war_interlude",
+      "text": "かつて同じ卓を囲んだ第七班の十名も、それぞれの祖国で重い鎧と階級を背負うことになる。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "cold",
+      "bg": "imperial_command_tent",
+      "bgm": "war_interlude",
+      "text": "摂政として帝国の全権を預かる。元老院を抑え、民を飢えさせぬため――私がすべての罪を被ろう。"
+    },
+    {
+      "speaker": "lothar",
+      "expression": "stern",
+      "bg": "imperial_command_tent",
+      "bgm": "war_interlude",
+      "text": "開戦の始まりがどれほど汚れていようと、翼を畳めば帝国は滅ぶ。ゆえに私は、罪ごと空を飛ぶ。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "serious",
+      "bg": "border_camp_forest",
+      "bgm": "war_interlude",
+      "text": "兄貴の戦死からもう二年か。……ニクラス、お前の領地は大丈夫なんだろうな。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "bitter",
+      "bg": "black",
+      "bgm": "war_interlude",
+      "text": "導晶石が兵器に作り替えられていく……これ以上は黙っていられません。ここから逃げ出します。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "luven_white_bridge",
+      "bgm": "war_interlude",
+      "text": "一方、中立防衛隊へ身を置いたレンとエミールは、約束の白橋を守り続けて五年目の春を迎えた。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "troubled",
+      "bg": "luven_white_bridge",
+      "bgm": "war_interlude",
+      "text": "レン、もうすぐ約束の春ですね。……みんな、今ごろどこで何をしているんでしょう。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "luven_white_bridge",
+      "bgm": "war_interlude",
+      "text": "どこにいても生きているはずだ。……だが、西の空を見ろ、エミール。黒鉄の翼が迫っている。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "luven_white_bridge",
+      "bgm": "war_interlude",
+      "text": "大陸暦848年4月。カレヴ帝国軍が先帝暗殺の報復を掲げ、自由条約都市ルヴェンへ電撃侵攻する。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "black",
+      "bgm": "war_interlude",
+      "text": "約束の春に鳴り響いたのは、再会の鐘ではなく第二次大陸戦争の始まりを告げる砲声だった。"
+    }
+  ]
 }
