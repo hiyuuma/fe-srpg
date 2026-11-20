@@ -1,13 +1,132 @@
 {
   "id": "ch15_outro",
-  "title": "ch15_outro（ダミー）",
+  "title": "第15章『約束の橋の向こう』戦闘後",
   "scenes": [
     {
       "speaker": "narrator",
       "expression": "",
-      "bg": "field_camp",
-      "bgm": "war_theme",
-      "text": "（ch15_outro：会話データ未着・シナリオレーン納品待ちのダミー）"
+      "bg": "white_castle_hall",
+      "bgm": "dawn_of_peace",
+      "text": "激しい打ち合いの末、セヴェリーナの覇槍が石床に突き立てられた。彼女は静かに膝を折り、息を吐いた。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "bitter",
+      "bg": "white_castle_hall",
+      "bgm": "dawn_of_peace",
+      "text": "……私の負けだ、レン。さあ、とどめを刺せ。それで帝国への憎しみも、この戦争も終わる。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "white_castle_hall",
+      "bgm": "dawn_of_peace",
+      "text": "レンは剣を鞘に収め、腰から外したロタールの黒鉄の遺剣を彼女の前に置くと、まっすぐ手を差し出した。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "white_castle_hall",
+      "bgm": "dawn_of_peace",
+      "text": "剣はもう振るわない。立て、セヴェリーナ。死んで逃げるな、生きて帝国の民と講和の席へ着け。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "white_castle_hall",
+      "bgm": "dawn_of_peace",
+      "text": "五年前の約束だ。まだ、みんなで白橋を渡っていない。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "surprised",
+      "bg": "white_castle_hall",
+      "bgm": "dawn_of_peace",
+      "text": "……レン……。本当に、お前という奴は五年経っても無謀で、頑固で、どうしようもないな。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "white_castle_hall",
+      "bgm": "dawn_of_peace",
+      "text": "震える指先がレンの手を握り返した。五年間こわばり続けていた瞳から、静かに一筋の涙がこぼれ落ちた。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "resolve",
+      "bg": "white_castle_hall",
+      "bgm": "dawn_of_peace",
+      "text": "――近衛親衛隊、並びにカレヴ帝国全軍に告ぐ！ ただいまをもって武装を解き、即時停戦せよ！"
+    },
+    {
+      "speaker": "severina",
+      "expression": "calm",
+      "bg": "white_castle_hall",
+      "bgm": "dawn_of_peace",
+      "text": "五年前の先帝暗殺の真相を公表し、五国対等の新休戦条約へ向けた講和会議を要請する。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "white_castle_hall",
+      "bgm": "dawn_of_peace",
+      "text": "摂政皇女の澄んだ号令が大回廊に響き渡り、親衛隊の兵士たちが次々と槍を降ろして頭を垂れた。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "smile",
+      "bg": "white_castle_hall",
+      "bgm": "dawn_of_peace",
+      "text": "……終わったのか！ 本当に、俺たちは誰の首も落とさずに戦争を止めたんだな！"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "smile",
+      "bg": "white_castle_hall",
+      "bgm": "dawn_of_peace",
+      "text": "ああ。高地の風も、ようやく硝煙のない空へ戻れる。……よくやったな、レン、セヴェリーナ。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "smile",
+      "bg": "white_castle_hall",
+      "bgm": "dawn_of_peace",
+      "text": "セヴェリーナさん、今度こそ導晶石をみんなの冬を温めるために使いましょう。約束ですからね！"
+    },
+    {
+      "speaker": "goran",
+      "expression": "smile",
+      "bg": "white_castle_hall",
+      "bgm": "dawn_of_peace",
+      "text": "へっ、これでようやく俺の鍋を落ち着いて食えるな。お姫様、今回は逃がさねぇぜ。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "smile",
+      "bg": "white_castle_hall",
+      "bgm": "dawn_of_peace",
+      "text": "……良かったです。本当に、生きてこの日を迎えられて良かったです、レン。"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "smile",
+      "bg": "white_castle_hall",
+      "bgm": "dawn_of_peace",
+      "text": "見事だったぞ、第七班。……卒業の鐘は五年遅れたが、お前たちは最高の答えを出してみせたな。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "white_castle_hall",
+      "bgm": "dawn_of_peace",
+      "text": "ここからが本当の始まりだ。さあ、みんな――約束の場所、ルヴェンの白橋へ帰ろう。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "white_castle_hall",
+      "bgm": "dawn_of_peace",
+      "text": "白城の窓から柔らかな春の光が差し込んだ。オルテア大陸を覆った長い戦火が、ついに幕を閉じた。"
     }
   ]
 }
