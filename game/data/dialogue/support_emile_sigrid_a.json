@@ -1,0 +1,153 @@
+{
+  "id": "support_emile_sigrid_a",
+  "title": "支援A：エミール × シグリッド『高地の風に癒やしの場を』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "halsia_valley_camp",
+      "bgm": "camp_night_quiet",
+      "text": "ハルシア渓谷の隠し宿営地・夜。包帯を巻き終えたエミールの前で、シグリッドが小さく息を吐いた。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "calm",
+      "bg": "halsia_valley_camp",
+      "bgm": "camp_night_quiet",
+      "text": "はい、処置は終わりです。……でもシグリッドさん、左肩の古傷がまだ完全に塞がっていませんよ。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "bitter",
+      "bg": "halsia_valley_camp",
+      "bgm": "camp_night_quiet",
+      "text": "すまない、エミール。連邦の氏族が割れて孤立していた頃、無理を重ねすぎたツケだな。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "troubled",
+      "bg": "halsia_valley_camp",
+      "bgm": "camp_night_quiet",
+      "text": "お姉様を亡くされてから、あなたは一人で白翼を背負ってきました。もっと早く助けに来られれば……。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "calm",
+      "bg": "halsia_valley_camp",
+      "bgm": "camp_night_quiet",
+      "text": "顔を上げろ、エミール。精製廠で皆と再会した日、真っ先に駆け寄って傷を縫ってくれたのはお前だ。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "bitter",
+      "bg": "halsia_valley_camp",
+      "bgm": "camp_night_quiet",
+      "text": "正直に言おう。あの五年間、何度も空から降りてしまいたい夜があった。槍を握る手が怖くなった。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "smile",
+      "bg": "halsia_valley_camp",
+      "bgm": "reunion_warmth",
+      "text": "それでも折れずにいられたのは、お前が『いつでも後ろを見てくれ』と言ってくれたからだ。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "surprised",
+      "bg": "halsia_valley_camp",
+      "bgm": "reunion_warmth",
+      "text": "シグリッドさん……五年前の言葉、ずっと覚えていてくれたんですか？"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "calm",
+      "bg": "halsia_valley_camp",
+      "bgm": "reunion_warmth",
+      "text": "忘れるものか。……エミール。この戦争が終わったら、ハルシア高地へ来てはくれないだろうか。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "surprised",
+      "bg": "halsia_valley_camp",
+      "bgm": "reunion_warmth",
+      "text": "えっ……ハルシアへ、ですか？"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "resolve",
+      "bg": "halsia_valley_camp",
+      "bgm": "reunion_warmth",
+      "text": "山の民も、帝国兵も、怪我をした者が分け隔てなく休める救護所を渓谷に作りたいのだ。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "shy",
+      "bg": "halsia_valley_camp",
+      "bgm": "reunion_warmth",
+      "text": "私には槍で守ることしかできぬ。だから……お前の穏やかな手と知恵を、私の隣で貸してほしい。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "smile",
+      "bg": "halsia_valley_camp",
+      "bgm": "reunion_warmth",
+      "text": "……なんて素敵な夢なんでしょう。母の故郷の風に吹かれながら、人を癒やす場所を作れるなんて。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "resolve",
+      "bg": "halsia_valley_camp",
+      "bgm": "reunion_warmth",
+      "text": "喜んで引き受けます、シグリッド。ルヴェンの救護院と高地を繋ぐ、温かい場所を一緒に作りましょう。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "surprised",
+      "bg": "halsia_valley_camp",
+      "bgm": "reunion_warmth",
+      "text": "……おや、今『シグリッド』と呼び捨てにしたな。少し新鮮だが、悪くない響きだ。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "shy",
+      "bg": "halsia_valley_camp",
+      "bgm": "reunion_warmth",
+      "text": "あっ、すみません！ つい嬉しくて……嫌でしたら戻しますね。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "laugh",
+      "bg": "halsia_valley_camp",
+      "bgm": "reunion_warmth",
+      "text": "いや、そのままでいい。これからは対等に肩を並べる仲だ。……約束だぞ、エミール。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "smile",
+      "bg": "halsia_valley_camp",
+      "bgm": "reunion_warmth",
+      "text": "はい、約束です。だから明日の戦も無茶はしないでください。――あ、干し肉も用意しておきますね。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "smile",
+      "bg": "halsia_valley_camp",
+      "bgm": "reunion_warmth",
+      "text": "ははっ、噛みごたえのあるやつを頼むぞ。お前の淹れる白葉草の茶と一緒に味わおう。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "smile",
+      "bg": "halsia_valley_camp",
+      "bgm": "reunion_warmth",
+      "text": "ええ、いくらでも淹れますよ。……高地の空に穏やかな風が戻る日まで、ずっとお隣にいますから。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "halsia_valley_camp",
+      "bgm": "reunion_warmth",
+      "text": "渓谷を渡る夜風が幕舎を揺らす。二人の約束は、戦火の先の穏やかな明日を静かに照らしていた。"
+    }
+  ]
+}

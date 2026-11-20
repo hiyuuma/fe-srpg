@@ -1,0 +1,139 @@
+{
+  "id": "support_emile_sigrid_b",
+  "title": "支援B：エミール × シグリッド『奪う槍と癒やす杖』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "実戦を終えた夕暮れ。静まり返った中庭の隅で、シグリッドが自分の両手をじっと見つめていた。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "troubled",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "シグリッドさん、まだ外にいたんですか？ ほら、温かい薬草茶を持ってきましたよ。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "bitter",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "……すまないな、エミール。少し、高地の風が恋しくなってしまってな。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "……今日の実戦のことですね。肩のかすり傷はもう痛みませんか？"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "troubled",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "傷ではない。……初めて模擬槍ではない本物の刃で、人を斬った感触が掌から消えないのだ。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "bitter",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "白翼の長女として誇り高く戦うつもりだった。だが空から見た血の色は、思っていたよりずっと重かった。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "serious",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "……シグリッドさん。僕の手も、さっきまでずっと震えていました。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "お前もか？ 戦場では誰よりも落ち着いて負傷者を診ていたように見えたが……。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "怖かったですよ。でも、僕が震えて杖を落としたら、みんなの命を繋げなくなりますから。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "bitter",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "……お前は人を救うためにここにいる。私のように、命を奪う槍を振るうのとは違う。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "stern",
+      "bg": "academy_courtyard",
+      "bgm": "reunion_warmth",
+      "text": "それは違いますよ、シグリッドさん。あなたの槍が敵を押し止めたから、特使団も僕も助かったんです。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "serious",
+      "bg": "academy_courtyard",
+      "bgm": "reunion_warmth",
+      "text": "戦うのが得意な人はたくさんいます。でも、命を奪う痛みに迷える騎士は、そう多くありません。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "reunion_warmth",
+      "text": "……エミール。その迷いは、武人としての弱さではないのか？"
+    },
+    {
+      "speaker": "emile",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "reunion_warmth",
+      "text": "弱さなんかじゃありません。その痛みを知っているから、あなたは誰かを守るために空を飛べるんです。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "resolve",
+      "bg": "academy_courtyard",
+      "bgm": "reunion_warmth",
+      "text": "槍を振るうのが辛いときは、いつでも後ろを見てください。僕が必ず、あなたとみんなの傷を癒やします。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "bitter",
+      "bg": "academy_courtyard",
+      "bgm": "reunion_warmth",
+      "text": "…………お前は、見かけよりずっと強いのだな。私はまだ、お前の足元にも及ばない。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "reunion_warmth",
+      "text": "いいえ、お互い様です。僕は空を飛べませんから。……さあ、お茶が冷める前に飲みましょう。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "reunion_warmth",
+      "text": "ああ、いただこう。……ありがとう、エミール。今夜は少し、眠れそうだ。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "reunion_warmth",
+      "text": "薬草の穏やかな湯気が二人のあいだに昇る。奪う手と癒やす手が、静かに互いを支え始めていた。"
+    }
+  ]
+}

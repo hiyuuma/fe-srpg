@@ -1,0 +1,111 @@
+{
+  "id": "support_emile_sigrid_c",
+  "title": "支援C：エミール × シグリッド『薬草と高地の干し肉』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "晴れた午後の士官学校・中庭。天馬ヴェントの手入れをするシグリッドへ、エミールが歩み寄った。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "こんにちは、シグリッドさん。ヴェントの餌に疲労回復の薬草を混ぜておきましたよ。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "おお、エミールか！ ありがたい。……おや、この甘い香りはハルシア高地の白葉草ではないか？"
+    },
+    {
+      "speaker": "emile",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "よく分かりましたね。母方がハルシアの薬師で。……あ、人間用じゃないので食べないでくださいね？"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "shy",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "っ、食べるつもりなどない！ ただ、故郷の山の匂いがしたゆえ少し懐かしくなっただけだ。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "ふふ、すみません。そういえばシグリッドさん、食堂の食事にはもう慣れましたか？"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "troubled",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "む……正直に言うと、ルヴェンのパンはずいぶん柔らかいな。噛みごたえがないと食べた気がしないのだ。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "あはは、柔らかいパンに不満がある人は初めて見ました。ハルシアではどんな食事が多いんですか？"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "山羊の干し肉と黒麦の堅パンだ。顎が疲れるほど噛んで、熱い薬草湯で流し込むのが白翼流なのだぞ。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "シグリッドは嬉しそうに腰袋から細長い干し肉を取り出し、エミールへ一本差し出した。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "礼代わりに受け取ってくれ。母方の故郷の味だろう？ ……おっと、歯を折らぬよう気をつけろ。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "ありがとうございます！ いただきますね。――うっ、本当だ、木の枝みたいに硬いですね……！"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "laugh",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "ははっ、噛み続けてみろ。じきに塩気と肉の旨味が染み出してくる。山の民の知恵なのだ。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "……本当ですね、おいしいです！ 次は僕も母直伝の薬草茶を淹れますから、一緒にいただきましょう。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "ああ、楽しみにしておこう。ヴェントも礼を言っているぞ、エミール。"
+    }
+  ]
+}
