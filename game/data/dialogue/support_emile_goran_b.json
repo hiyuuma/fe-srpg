@@ -1,0 +1,139 @@
+{
+  "id": "support_emile_goran_b",
+  "title": "支援B：エミール × ゴラン『安い命など一つもない』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "実戦後の夕暮れ。救護室の外で腕の傷を布で雑に巻いていたゴランの元へ、エミールが駆け寄った。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "troubled",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "ゴランさん！ さっきの戦いで腕を斬られていましたよね？ どうして救護室に来ないんですか！"
+    },
+    {
+      "speaker": "goran",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "おいおい、また縛る気か？ こっちは血も止まったし、中は他の連中で混み合ってんだろ。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "serious",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "止まっていません、布が赤く滲んでいます！ どうしていつもご自分の怪我だけ後回しにするんですか。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "bitter",
+      "bg": "academy_courtyard",
+      "bgm": "winter_tension",
+      "text": "……当たり前だろが。あの中にゃ帝国の皇女も王国の名門もいるんだ。それに比べて俺はどうだ。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "cold",
+      "bg": "academy_courtyard",
+      "bgm": "winter_tension",
+      "text": "ダリオンの戦災孤児で、傭兵あがりの使い捨てだ。俺の命なんざ安いもんだよ。他の奴らを先に診てやれ。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "winter_tension",
+      "text": "その瞬間、いつも穏やかなエミールの顔から笑顔が消えた。静かだが、氷のように張り詰めた目だった。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "angry",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "……ゴランさん。今のお言葉、もう一度言ったら僕は本気で怒りますよ。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "なっ……なんだよエミール、急にそんな怖いツラしやがって。事実を言っただけだろが。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "stern",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "事実なんかじゃありません！ 爵位があろうが傭兵だろうが、安い命なんてこの世界に一つもありません！"
+    },
+    {
+      "speaker": "emile",
+      "expression": "serious",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "あなたがさっき前線で斧を振って敵を止めてくれたから、特使も僕も生きて帰れたんですよ！"
+    },
+    {
+      "speaker": "emile",
+      "expression": "stern",
+      "bg": "academy_courtyard",
+      "bgm": "rival_tension",
+      "text": "僕の前で、自分を使い捨てだなんて言わないでください。たとえ皇女様が相手でも、同じことを言います。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "…………っ。おいおい、なんだよその迫力は。教官よりよっぽどおっかねぇじゃねぇか……。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "bitter",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "……悪ぃな、エミール。傭兵時代は『安物から先に死ぬ』って笑い飛ばすのが当たり前だったんだ。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "troubled",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "……すみません、僕も少し言いすぎました。でも、ここでは誰もあなたを安物だなんて思っていません。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "第七班のみんながあなたの斧とシチューを頼りにしています。だから、ご自分の体も大切にしてください。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "shy",
+      "bg": "academy_courtyard",
+      "bgm": "reunion_warmth",
+      "text": "……ちっ、シチューまで持ち出すなよ。分かったよ、参った。ほら、腕を出すからさっさと縫いやがれ。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "reunion_warmth",
+      "text": "はい、素直で助かります。じゃあ今日は縛らずに、丁寧に手当てしますね、ゴランさん。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "grin",
+      "bg": "academy_courtyard",
+      "bgm": "reunion_warmth",
+      "text": "へっ……お礼に今夜のメシは肉を倍にしてやるよ。だからあんまり滲みさせるなよな。"
+    }
+  ]
+}

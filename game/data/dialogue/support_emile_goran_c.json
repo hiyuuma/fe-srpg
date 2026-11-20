@@ -1,0 +1,118 @@
+{
+  "id": "support_emile_goran_c",
+  "title": "支援C：エミール × ゴラン『笑顔の強制治療』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "演習後の中庭。脇腹を押さえて寮へ逃げ帰ろうとするゴランの前に、エミールが立ち塞がった。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "あれれ、ゴランさん。どちらへいらっしゃるんですか？ 左の脇腹、服が裂けて血が滲んでいますよ？"
+    },
+    {
+      "speaker": "goran",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "っ、ちっ、見つかったか！ 大したことねぇよ、模擬斧の柄で擦っただけだ。唾つけときゃ治る！"
+    },
+    {
+      "speaker": "emile",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "駄目ですよ、無茶は。化膿したらどうするんですか。さあ、おとなしくベンチに座ってくださいね。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "angry",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "うるせぇ、放っておけって言ってんだろが！ こんな掠り傷で救護室なんざ行ったら傭兵の名が廃るぜ！"
+    },
+    {
+      "speaker": "emile",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "そうですか……では仕方ありませんね。少しだけ、じっとしていてくださいね、ゴランさん。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "エミールは笑顔のまま素早く回り込み、固定用の包帯でゴランの両腕をベンチごと縛り上げた。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "うおっ！？ おい待て、なんだこの結び方は！ てめぇ、俺の怪力でもびくともしねぇじゃねぇか！"
+    },
+    {
+      "speaker": "emile",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "暴れる負傷兵を押さえる『救護院秘伝の亀甲縛り』です。はい、消毒液を塗りますから少し滲みますよ。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "angry",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "いててててっ！ 滲みるじゃねぇかこのヤロウ！ てめぇ、本当にただの優しい僧侶かよ！？"
+    },
+    {
+      "speaker": "emile",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "はい、ただの救護僧侶です。……ほら、思った通り肋骨のあたりに大きな青あざもできていますよ。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "bitter",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "くそっ……ちっこいくせに手際が良すぎて反撃もできねぇ。さっさと解けよ、みっともねぇだろ！"
+    },
+    {
+      "speaker": "emile",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "はい、湿布と包帯まで終わりましたよ。お疲れ様でした！ ――さあ、紐を解きますね。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "troubled",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "……チッ、面倒くせぇ奴だな。だが……まあ、痛みは引いたみてぇだ。一応礼は言っとくぜ。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "どういたしまして！ 次から怪我を隠したら、今度は寮の柱に縛り上げますからね、ゴランさん？"
+    },
+    {
+      "speaker": "goran",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "なっ……！ 笑顔で恐ろしいこと言うんじゃねぇよ！ ……ったく、こいつだけには逆らえねぇな。"
+    }
+  ]
+}
