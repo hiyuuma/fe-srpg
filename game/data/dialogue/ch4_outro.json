@@ -1,13 +1,125 @@
 {
- "id": "ch4_outro",
- "title": "第4章『灰の記憶、境界の夜』終幕（ダミー）",
- "scenes": [
-  {
-   "speaker": "narrator",
-   "expression": "",
-   "bg": "academy_courtyard",
-   "bgm": "academy_daily",
-   "text": "視察団は救い出された。だが大戦の遺恨は、夜の砦に沈黙のまま残った。（ダミー）"
-  }
- ]
+  "id": "ch4_outro",
+  "title": "第4章『灰の記憶、境界の夜』戦闘後",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "darion_ruin_fort_night",
+      "bgm": "aftermath_heavy",
+      "text": "闇夜の崩壁を越えて突入した第七班は、過激派を制圧し、条約視察団を無事に救い出した。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "serious",
+      "bg": "darion_ruin_fort_night",
+      "bgm": "aftermath_heavy",
+      "text": "視察団は全員無事だ。……だが、こんな真夜中に連中はどこから軍用の武具を揃えたんだ？"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "serious",
+      "bg": "darion_ruin_fort_night",
+      "bgm": "aftermath_heavy",
+      "text": "ほら見なよ、武器庫の箱。また刻印をやすりで削った軍用剣だよ。東街道や白嶺と同じだね。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "stern",
+      "bg": "darion_ruin_fort_night",
+      "bgm": "aftermath_heavy",
+      "text": "視察団の行程表まで流れてたってことは、ダリオンの怒りを利用した黒幕がいるってことか。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "stern",
+      "bg": "darion_ruin_fort_night",
+      "bgm": "aftermath_heavy",
+      "text": "……ハルシアに続きダリオンでも火をつけたか。狙いは条約改定を潰すことに違いない。"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "stern",
+      "bg": "darion_ruin_fort_night",
+      "bgm": "aftermath_heavy",
+      "text": "辺境の過激派は捨て駒にされただけだ。この調子では、次は中立都市ルヴェンそのものが危うい。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "darion_camp",
+      "bgm": "aftermath_heavy",
+      "text": "夜明け前の野営地へ戻ると、冷えた空気の中でゴランがカヤの肩を軽く小突いた。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "serious",
+      "bg": "darion_camp",
+      "bgm": "aftermath_heavy",
+      "text": "おいチビ。てめぇが評議会から何を頼まれてるか知らねぇが、一人で泥を被る真似はするなよ。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "surprised",
+      "bg": "darion_camp",
+      "bgm": "aftermath_heavy",
+      "text": "……っ、デカブツのくせに勘だけはいいんだね。心配しなくても、あたしは上手く立ち回るさ。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "darion_camp",
+      "bgm": "aftermath_heavy",
+      "text": "少し離れた岩陰では、ディルクが気まずそうにニクラスへ水筒を差し出していた。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "troubled",
+      "bg": "darion_camp",
+      "bgm": "aftermath_heavy",
+      "text": "さっきは悪かったな、ニクラス。お前が辺境の事情を分かって言ったのは、気づいてたんだ。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "bitter",
+      "bg": "darion_camp",
+      "bgm": "aftermath_heavy",
+      "text": "気にするな。俺の領地も貧しいからな、どうしても計算が先に立つだけだ。……だがな、ディルク。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "serious",
+      "bg": "darion_camp",
+      "bgm": "aftermath_heavy",
+      "text": "お前のその真っ直ぐな義が、いつかお前自身を追い詰めなきゃいいがな。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "troubled",
+      "bg": "darion_camp",
+      "bgm": "aftermath_heavy",
+      "text": "なんだよ、縁起でもねぇ。俺の背中はお前が守る約束だろ！"
+    },
+    {
+      "speaker": "killian",
+      "expression": "bitter",
+      "bg": "darion_camp",
+      "bgm": "aftermath_heavy",
+      "text": "やれやれ、どの国も火薬臭くなってきたな。日当に見合う仕事だけ選んで生きてぇもんだが。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "darion_camp",
+      "bgm": "aftermath_heavy",
+      "text": "みんな、今夜は少し休もう。次の改定会議まで、もう時間は残されていない。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "darion_camp",
+      "bgm": "aftermath_heavy",
+      "text": "灰色の夜明けが廃墟を照らす。亀裂と不信を抱えたまま、改定会議の冬がすぐそこまで迫っていた。"
+    }
+  ]
 }
