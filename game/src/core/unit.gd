@@ -14,6 +14,7 @@ var exp: int = 0
 var alive: bool = true
 var flyer: bool = false
 var is_boss: bool = false             # F03: bosses hold position
+var growth_acc: Dictionary = {}        # fixed-growth accumulators (F04)
 var acted: bool = false
 
 static func from_char_def(char_id: String, def: Dictionary, cls: Dictionary) -> Unit:
@@ -40,7 +41,7 @@ func to_dict() -> Dictionary:
 		"id": id, "faction": faction, "class_id": class_id, "weapon_id": weapon_id,
 		"pos": [pos.x, pos.y], "stats": stats.duplicate(), "hp": hp,
 		"level": level, "exp": exp, "alive": alive, "flyer": flyer,
-		"is_boss": is_boss,
+		"is_boss": is_boss, "growth_acc": growth_acc.duplicate(),
 	}
 
 static func from_dict(d: Dictionary) -> Unit:
@@ -58,4 +59,5 @@ static func from_dict(d: Dictionary) -> Unit:
 	u.alive = d.get("alive", true)
 	u.flyer = d.get("flyer", false)
 	u.is_boss = d.get("is_boss", false)
+	u.growth_acc = d.get("growth_acc", {}).duplicate()
 	return u
