@@ -113,3 +113,17 @@ mkdir -p build/windows
 - 武器相性・支援・拠点 AP・セーブ形式は `data/balance.json` を参照。
 - `balance.json` の `meta.rewind_per_chapter` が章ごとの巻き戻し回数（U07）。
 - マップ上ユニットは兵種色チップ＋頭文字プレースホルダ。立ち絵は会話・ステータス・拠点会話で使用。
+## 5A メモ（A01〜A03・仮置き判断）
+
+- `data/dialogue/ch3_*`, `ch4_*`, `ch5_*`, `ch6_*`, `interlude_intro.json` はダミー。
+  別レーン（Neon）が同名ファイルで納品するので、差し替えだけで本文化する。
+- `data/characters.json` の `smg_*`/`clan_*`/`gotz`/`rad_*`/`volk`/`inspector`/
+  `shade_*`/`broker`/`captain`/`ff_*`/`seal_bearer`/`mask_officer`/`delegates` は
+  第3〜6章用の新規敵・NPC。数値は `wolf_*`（ch2）→ `imp_*`（ch8）の間を
+  章ごとに段階的に埋めた仮バランス。ボス固有名（ゴッツ／ボルク／闇ブローカー／
+  仮面の指揮官）も仮置き。
+- マップ JSON `events` ブロックと `MapRules.apply_events()` は A03 で追加した
+  汎用イベントトリガー（turn / flags / unit_dead、any でOR可）。第6章の
+  真相開示（truth_signal フラグ or 4ターン目）→ 増援＋勝利条件が
+  survive→defeat_all に変化する実装に使用。
+- ch6 の防衛ターン数（6）・増援数（5）は仮置き。

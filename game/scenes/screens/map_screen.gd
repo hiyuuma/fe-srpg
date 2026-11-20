@@ -152,6 +152,8 @@ func _begin_player_turn() -> void:
 		if u.faction == "player" and u.is_alive():
 			u.acted = false
 	_spawn_reinforcements()
+	map_data["_turn"] = turn_count
+	_apply_events()
 	GameFlow.store_turn_snapshot(units, {"turn_side": turn_side})
 	mode = ActionMode.SELECT
 	selected = null
@@ -169,6 +171,19 @@ func _spawn_reinforcements() -> void:
 			u.is_boss = sp.get("boss", false)
 			units.append(u)
 		hud.text = "敵増援出現！"
+
+## A03: scripted map events (truth reveal etc.) — spawns / flags / victory swap.
+func _apply_events() -> void:
+	var fx: Dictionary = MapRules.apply_events(
+		map_data, units, {"turn": turn_count, "flags": GameFlow.flags})
+	for sp in fx["spawns"]:
+		var u: Unit = MapLoader._spawn_one(GameFlow.db, sp, "enemy")
+		u.is_boss = sp.get("boss", false)
+		units.append(u)
+	for f in fx["flags"]:
+		GameFlow.flags[f] = true
+	if not fx["spawns"].is_empty() or fx["victory_changed"]:
+		hud.text = "状況変化 — 新たな敵影と勝利条件更新"
 
 func _update_hud() -> void:
 	hud.text = "%s | フェーズ: %s | 巻き戻し残: %d" % [

@@ -30,6 +30,10 @@ static func evaluate(meta: Dictionary, units: Array) -> String:
 			var boss: Unit = _find(units, str(v.get("boss", "")))
 			if boss == null or not boss.is_alive():
 				return "victory"
+		"survive":
+			# defend for N player turns; meta["_turn"] is maintained by the caller
+			if int(meta.get("_turn", 0)) >= int(v.get("turns", 1)):
+				return "victory"
 		_:
 			var enemies := false
 			for u in units:
@@ -49,6 +53,54 @@ static func apply_persuade(meta: Dictionary, units: Array, target_id: String) ->
 	u.alive = false
 	u.hp = 0
 	meta["victory"] = {"type": "defeat_all"}
+	return true
+
+## A03: scripted map events (e.g. ch6 truth reveal -> reinforcement wave
+## + victory condition change). meta["events"] is a list of:
+##   {"id": "...", "when": {"turn": N, "flags": [...], "unit_dead": id,
+##                          "any": [<same condition keys>]},
+##    "spawns": [<enemy spawn dicts>], "set_flags": [...],
+##    "victory": <new victory dict>}
+## ctx: {"turn": int, "flags": Dictionary}. Fired event ids are recorded
+## in meta["_fired_events"] so each event triggers exactly once.
+## Returns {"spawns": Array, "flags": Array, "victory_changed": bool};
+## the caller materializes spawns (needs a DataDB) and stores flags.
+static func apply_events(meta: Dictionary, units: Array, ctx: Dictionary) -> Dictionary:
+	var out := {"spawns": [], "flags": [], "victory_changed": false}
+	var fired: Array = meta.get("_fired_events", [])
+	for ev in meta.get("events", []):
+		var eid := str(ev.get("id", ""))
+		if eid in fired:
+			continue
+		if not _when_met(ev.get("when", {}), units, ctx):
+			continue
+		fired.append(eid)
+		for sp in ev.get("spawns", []):
+			out["spawns"].append(sp)
+		for f in ev.get("set_flags", []):
+			out["flags"].append(f)
+		if ev.has("victory"):
+			meta["victory"] = ev["victory"]
+			out["victory_changed"] = true
+	meta["_fired_events"] = fired
+	return out
+
+static func _when_met(when: Dictionary, units: Array, ctx: Dictionary) -> bool:
+	if when.has("any"):
+		for sub in when["any"]:
+			if _when_met(sub, units, ctx):
+				return true
+		return false
+	if when.has("turn") and int(ctx.get("turn", 0)) < int(when["turn"]):
+		return false
+	var flags: Dictionary = ctx.get("flags", {})
+	for f in when.get("flags", []):
+		if not flags.get(str(f), false):
+			return false
+	if when.has("unit_dead"):
+		var u := _find(units, str(when["unit_dead"]))
+		if u != null and u.is_alive():
+			return false
 	return true
 
 static func _find(units: Array, id: String) -> Unit:
