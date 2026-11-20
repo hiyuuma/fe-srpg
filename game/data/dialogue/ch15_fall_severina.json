@@ -1,13 +1,111 @@
 {
   "id": "ch15_fall_severina",
-  "title": "ch15_fall_severina（ダミー）",
+  "title": "第15章『約束の橋の向こう』セヴェリーナ決別討伐",
   "scenes": [
     {
       "speaker": "narrator",
       "expression": "",
-      "bg": "field_camp",
-      "bgm": "war_theme",
-      "text": "（ch15_fall_severina：会話データ未着・シナリオレーン納品待ちのダミー）"
+      "bg": "white_castle_hall",
+      "bgm": "tragic_farewell",
+      "text": "乾いた金属音が大回廊に響いた。セヴェリーナの手から覇槍が滑り落ち、細身の黒い鉄冠が石床を転がる。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "surprised",
+      "bg": "white_castle_hall",
+      "bgm": "tragic_farewell",
+      "text": "セヴェリーナ……！ しっかりしろ、今すぐエミールを呼ぶ、まだ間に合うはずだ！"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "white_castle_hall",
+      "bgm": "tragic_farewell",
+      "text": "崩れ落ちる体をレンが駆け寄って抱き留めた。紅の軍礼装から、張り詰めた威厳が静かにほどけていく。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "bitter",
+      "bg": "white_castle_hall",
+      "bgm": "tragic_farewell",
+      "text": "……見事だ、レン……。お前は本当に、真っ直ぐ私のところまで来てくれたのだな……。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "troubled",
+      "bg": "white_castle_hall",
+      "bgm": "tragic_farewell",
+      "text": "頼む……私が罪を被ったと伝えてくれ……。帝国の民だけは、もう……飢えさせないでやってくれ……。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "troubled",
+      "bg": "white_castle_hall",
+      "bgm": "tragic_farewell",
+      "text": "馬鹿なことを言うな！ そんな約束はしていない。一緒に白橋へ帰るはずだっただろう、セヴェリーナ！"
+    },
+    {
+      "speaker": "severina",
+      "expression": "smile",
+      "bg": "white_castle_hall",
+      "bgm": "tragic_farewell",
+      "text": "……ふふ、ごめんな、レン。約束の春に、間に合わなかったな……。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "smile",
+      "bg": "white_castle_hall",
+      "bgm": "tragic_farewell",
+      "text": "……学園の食堂の、あの安いスープ……もう一度、みんなで笑いながら飲みたかったな……。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "white_castle_hall",
+      "bgm": "tragic_farewell",
+      "text": "十八歳の頃と変わらぬ穏やかな笑みを浮かべ、セヴェリーナ・カレヴはレンの腕の中で静かに瞳を閉じた。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "white_castle_hall",
+      "bgm": "tragic_farewell",
+      "text": "皇女の最期を見届けた近衛親衛隊が次々と槍を床へ置き、白城の玉座の間に深い静寂が降りた。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "troubled",
+      "bg": "white_castle_hall",
+      "bgm": "tragic_farewell",
+      "text": "……もう、息が……。セヴェリーナさん、僕の手は、最後まであなたに届きませんでした……。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "bitter",
+      "bg": "white_castle_hall",
+      "bgm": "tragic_farewell",
+      "text": "セヴェリーナさん……嘘ですよね。まだ帝国を温める約束も、何一つ叶えていないのに……！"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "bitter",
+      "bg": "white_castle_hall",
+      "bgm": "tragic_farewell",
+      "text": "……あんたは最後まで、誇り高い皇女だったよ、セヴェリーナ殿下。俺は絶対に忘れねぇ。"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "troubled",
+      "bg": "white_castle_hall",
+      "bgm": "tragic_farewell",
+      "text": "……よく耐えたな、セヴェリーナ。もう重い鉄冠は降ろしていい。ゆっくり休め、私の誇らしい教え子よ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "bitter",
+      "bg": "white_castle_hall",
+      "bgm": "tragic_farewell",
+      "text": "……すまない、セヴェリーナ。お前が守ろうとした帝国の民は、俺たちが必ず守る。――また、白橋で。"
     }
   ]
 }
