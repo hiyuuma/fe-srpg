@@ -1,13 +1,118 @@
 {
   "id": "ch10_outro",
-  "title": "ch10_outro（ダミー）",
+  "title": "第10章『勘定書の向こう側』戦闘後",
   "scenes": [
     {
       "speaker": "narrator",
       "expression": "",
-      "bg": "field_camp",
-      "bgm": "war_theme",
-      "text": "（ch10_outro：会話データ未着・シナリオレーン納品待ちのダミー）"
+      "bg": "east_canal_fortress",
+      "bgm": "wind_river_quiet",
+      "text": "東運河の関税要塞は白橋隊の手に落ち、帝国へ向かうはずだった導晶兵器の輸送船は足止めされた。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "bitter",
+      "bg": "east_canal_fortress",
+      "bgm": "wind_river_quiet",
+      "text": "……はぁ、見事に輸送船だけ無力化しやがったな。積荷の不正まで暴かれたんじゃ、完全に割に合わん。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "smile",
+      "bg": "east_canal_fortress",
+      "bgm": "wind_river_quiet",
+      "text": "キリアン！ それでは、この契約書は破棄してくれますね？"
+    },
+    {
+      "speaker": "killian",
+      "expression": "smile",
+      "bg": "east_canal_fortress",
+      "bgm": "wind_river_quiet",
+      "text": "ああ、契約破棄だ。部下たちは共和国へ返したぜ。俺はもうしばらく、お嬢の修理費の回収に付き合うよ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "east_canal_fortress",
+      "bgm": "wind_river_quiet",
+      "text": "助かる、キリアン。お前の弓が味方に回れば、これから先の戦線も大きく変わる。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "east_canal_fortress",
+      "bgm": "conspiracy_revealed",
+      "text": "輸送船の船室から押収された機密帳簿を調べていたミレイユが、急に顔を上げて息を呑んだ。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "surprised",
+      "bg": "east_canal_fortress",
+      "bgm": "conspiracy_revealed",
+      "text": "レン、ゴランさん、大変です！ 帳簿の隅に、帝国からダリオン辺境領へ向けた密書の控えがあります！"
+    },
+    {
+      "speaker": "goran",
+      "expression": "surprised",
+      "bg": "east_canal_fortress",
+      "bgm": "conspiracy_revealed",
+      "text": "ダリオンだと！？ 見せろ、ミレイユ。何が書いてやがる！"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "serious",
+      "bg": "east_canal_fortress",
+      "bgm": "conspiracy_revealed",
+      "text": "『枯れ谷の夜営砦にてダリオン自治評議会の諜報頭領と接触、独立承認の密約を結ぶ』と……。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "troubled",
+      "bg": "east_canal_fortress",
+      "bgm": "conspiracy_revealed",
+      "text": "でも、その裏に帝国軍の別命が記されています。『利用価値が切れ次第、辺境部隊ごと処分せよ』と。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "angry",
+      "bg": "east_canal_fortress",
+      "bgm": "conspiracy_revealed",
+      "text": "……チッ、あの馬鹿チビめ！ 自治評議会の諜報頭領なんて、カヤしかいねぇだろが！"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "serious",
+      "bg": "east_canal_fortress",
+      "bgm": "conspiracy_revealed",
+      "text": "カヤが帝国と密約を結ぼうとしているのか……。しかも帝国は最初から裏切るつもりだったとは。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "troubled",
+      "bg": "east_canal_fortress",
+      "bgm": "conspiracy_revealed",
+      "text": "カヤさんもダリオンの民を守るために必死なんです。このままでは帝国の罠に落ちてしまいます。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "resolve",
+      "bg": "east_canal_fortress",
+      "bgm": "conspiracy_revealed",
+      "text": "レン、今すぐダリオンの枯れ谷へ飛ばせ！ あのチビの目が覚めるまで、俺が殴ってでも止めてやる！"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "east_canal_fortress",
+      "bgm": "conspiracy_revealed",
+      "text": "ああ、この裏切りの指令書を持って急ごう。――次はダリオン荒野、枯れ谷の夜営砦だ。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "east_canal_fortress",
+      "bgm": "conspiracy_revealed",
+      "text": "帝国の冷酷な切り捨て密書を懐に収め、白橋隊は砂塵渦巻く南方のダリオン荒野へと馬首を向けた。"
     }
   ]
 }
