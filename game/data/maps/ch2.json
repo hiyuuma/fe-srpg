@@ -277,7 +277,7 @@
   "npc_spawns": [
     {
       "id": "carriage",
-      "x": 8,
+      "x": 5,
       "y": 5
     }
   ],

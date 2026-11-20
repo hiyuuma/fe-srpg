@@ -261,11 +261,6 @@
     {
       "id": "imp_sword",
       "x": 11,
-      "y": 4
-    },
-    {
-      "id": "imp_sword",
-      "x": 11,
       "y": 6
     },
     {
@@ -282,16 +277,6 @@
       "id": "imp_bow",
       "x": 13,
       "y": 3
-    },
-    {
-      "id": "imp_bow",
-      "x": 14,
-      "y": 6
-    },
-    {
-      "id": "imp_sword",
-      "x": 14,
-      "y": 4
     },
     {
       "id": "imp_lance",
@@ -299,19 +284,19 @@
       "y": 7
     },
     {
-      "id": "imp_lance",
-      "x": 15,
-      "y": 5
+      "id": "emp_mage",
+      "x": 13,
+      "y": 6
+    },
+    {
+      "id": "imp_sword",
+      "x": 11,
+      "y": 4
     },
     {
       "id": "imp_bow",
       "x": 15,
       "y": 3
-    },
-    {
-      "id": "emp_mage",
-      "x": 13,
-      "y": 6
     }
   ],
   "init_supports": {

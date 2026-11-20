@@ -251,8 +251,8 @@
   "npc_spawns": [
     {
       "id": "lydia",
-      "x": 7,
-      "y": 2
+      "x": 5,
+      "y": 10
     }
   ],
   "enemy_spawns": [
@@ -305,16 +305,6 @@
     },
     {
       "id": "purge_sword",
-      "x": 1,
-      "y": 5
-    },
-    {
-      "id": "purge_mage",
-      "x": 14,
-      "y": 5
-    },
-    {
-      "id": "purge_sword",
       "x": 7,
       "y": 6
     },
@@ -322,6 +312,11 @@
       "id": "purge_sword",
       "x": 8,
       "y": 6
+    },
+    {
+      "id": "purge_sword",
+      "x": 1,
+      "y": 5
     }
   ],
   "reinforcements": [

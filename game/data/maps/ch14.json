@@ -340,11 +340,6 @@
       "y": 5
     },
     {
-      "id": "pvt_lance",
-      "x": 12,
-      "y": 5
-    },
-    {
       "id": "pvt_mage",
       "x": 8,
       "y": 6
@@ -358,21 +353,6 @@
       "id": "pvt_lance",
       "x": 7,
       "y": 8
-    },
-    {
-      "id": "pvt_sword",
-      "x": 9,
-      "y": 9
-    },
-    {
-      "id": "emp_guard",
-      "x": 4,
-      "y": 7
-    },
-    {
-      "id": "emp_guard",
-      "x": 13,
-      "y": 7
     }
   ],
   "reinforcements": [

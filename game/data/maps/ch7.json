@@ -224,8 +224,8 @@
   "npc_spawns": [
     {
       "id": "civilians",
-      "x": 8,
-      "y": 10
+      "x": 5,
+      "y": 11
     }
   ],
   "enemy_spawns": [
@@ -245,11 +245,6 @@
       "y": 5
     },
     {
-      "id": "emp_lance",
-      "x": 10,
-      "y": 4
-    },
-    {
       "id": "emp_bow",
       "x": 7,
       "y": 1
@@ -267,6 +262,11 @@
     {
       "id": "emp_axe",
       "x": 13,
+      "y": 4
+    },
+    {
+      "id": "emp_lance",
+      "x": 10,
       "y": 4
     },
     {
@@ -294,7 +294,7 @@
     {
       "id": "lothar_arrives",
       "when": {
-        "turn": 3
+        "turn": 4
       },
       "set_flags": [
         "lothar_arrived"
@@ -351,7 +351,7 @@
   ],
   "victory": {
     "type": "survive",
-    "turns": 6,
+    "turns": 5,
     "protect": [
       "civilians"
     ]

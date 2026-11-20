@@ -369,16 +369,6 @@
       "id": "emp_bow",
       "x": 9,
       "y": 8
-    },
-    {
-      "id": "emp_sword",
-      "x": 5,
-      "y": 9
-    },
-    {
-      "id": "emp_lance",
-      "x": 12,
-      "y": 9
     }
   ],
   "reinforcements": [

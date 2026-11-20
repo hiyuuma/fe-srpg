@@ -3,16 +3,16 @@
     "name": "レン",
     "academy_class": "cadet",
     "war_class": "officer_sword",
-    "weapon": "iron_sword",
+    "weapon": "steel_sword",
     "stats": {
-      "hp": 20,
-      "str": 6,
-      "mag": 1,
+      "hp": 23,
+      "str": 7,
+      "mag": 2,
       "skl": 6,
       "spd": 7,
       "lck": 5,
       "def": 4,
-      "res": 2
+      "res": 3
     },
     "growth": {
       "hp": 60,
@@ -31,16 +31,16 @@
     "name": "セヴェリーナ",
     "academy_class": "guard_cadet",
     "war_class": "royal_guard",
-    "weapon": "iron_lance",
+    "weapon": "steel_lance",
     "stats": {
-      "hp": 21,
-      "str": 7,
-      "mag": 0,
+      "hp": 24,
+      "str": 8,
+      "mag": 1,
       "skl": 6,
       "spd": 5,
       "lck": 3,
-      "def": 6,
-      "res": 3
+      "def": 7,
+      "res": 4
     },
     "growth": {
       "hp": 65,
@@ -59,16 +59,16 @@
     "name": "ディルク",
     "academy_class": "light_knight",
     "war_class": "heavy_lancer",
-    "weapon": "iron_lance",
+    "weapon": "steel_lance",
     "stats": {
-      "hp": 24,
-      "str": 7,
-      "mag": 0,
+      "hp": 27,
+      "str": 8,
+      "mag": 1,
       "skl": 4,
       "spd": 5,
       "lck": 4,
-      "def": 7,
-      "res": 1
+      "def": 8,
+      "res": 2
     },
     "growth": {
       "hp": 75,
@@ -87,16 +87,16 @@
     "name": "ニクラス",
     "academy_class": "light_knight",
     "war_class": "tactician_knight",
-    "weapon": "iron_sword",
+    "weapon": "steel_sword",
     "stats": {
-      "hp": 23,
-      "str": 6,
-      "mag": 0,
+      "hp": 26,
+      "str": 7,
+      "mag": 1,
       "skl": 6,
       "spd": 6,
       "lck": 4,
-      "def": 6,
-      "res": 2
+      "def": 7,
+      "res": 3
     },
     "growth": {
       "hp": 70,
@@ -115,16 +115,16 @@
     "name": "キリアン",
     "academy_class": "hunter",
     "war_class": "sniper",
-    "weapon": "iron_bow",
+    "weapon": "steel_bow",
     "stats": {
-      "hp": 20,
-      "str": 6,
-      "mag": 0,
+      "hp": 23,
+      "str": 7,
+      "mag": 1,
       "skl": 7,
       "spd": 6,
       "lck": 5,
-      "def": 3,
-      "res": 2
+      "def": 4,
+      "res": 3
     },
     "growth": {
       "hp": 60,
@@ -145,14 +145,14 @@
     "war_class": "tactician_mage",
     "weapon": "anima_tome",
     "stats": {
-      "hp": 17,
-      "str": 0,
-      "mag": 7,
+      "hp": 28,
+      "str": 1,
+      "mag": 8,
       "skl": 6,
       "spd": 6,
       "lck": 5,
-      "def": 2,
-      "res": 5
+      "def": 6,
+      "res": 12
     },
     "growth": {
       "hp": 45,
@@ -173,14 +173,14 @@
     "war_class": "field_medic",
     "weapon": "heal_staff",
     "stats": {
-      "hp": 18,
-      "str": 0,
-      "mag": 6,
+      "hp": 21,
+      "str": 1,
+      "mag": 7,
       "skl": 5,
       "spd": 5,
       "lck": 6,
-      "def": 2,
-      "res": 6
+      "def": 3,
+      "res": 7
     },
     "growth": {
       "hp": 50,
@@ -199,16 +199,16 @@
     "name": "シグリッド",
     "academy_class": "pegasus",
     "war_class": "white_wing",
-    "weapon": "iron_lance",
+    "weapon": "steel_lance",
     "stats": {
-      "hp": 19,
-      "str": 5,
-      "mag": 0,
+      "hp": 32,
+      "str": 6,
+      "mag": 1,
       "skl": 6,
       "spd": 8,
       "lck": 6,
-      "def": 4,
-      "res": 5
+      "def": 12,
+      "res": 8
     },
     "growth": {
       "hp": 55,
@@ -227,16 +227,16 @@
     "name": "ゴラン",
     "academy_class": "mercenary",
     "war_class": "war_axer",
-    "weapon": "iron_axe",
+    "weapon": "steel_axe",
     "stats": {
-      "hp": 25,
+      "hp": 28,
       "str": 8,
-      "mag": 0,
+      "mag": 1,
       "skl": 4,
       "spd": 5,
       "lck": 2,
-      "def": 5,
-      "res": 1
+      "def": 6,
+      "res": 2
     },
     "growth": {
       "hp": 80,
@@ -257,14 +257,14 @@
     "war_class": "spy_master",
     "weapon": "iron_dagger",
     "stats": {
-      "hp": 18,
-      "str": 4,
-      "mag": 1,
+      "hp": 21,
+      "str": 5,
+      "mag": 2,
       "skl": 7,
       "spd": 8,
       "lck": 7,
-      "def": 3,
-      "res": 3
+      "def": 4,
+      "res": 4
     },
     "growth": {
       "hp": 50,
@@ -285,13 +285,13 @@
     "war_class": "strategist",
     "weapon": "iron_sword",
     "stats": {
-      "hp": 30,
+      "hp": 36,
       "str": 9,
       "mag": 2,
       "skl": 10,
       "spd": 9,
       "lck": 6,
-      "def": 8,
+      "def": 10,
       "res": 5
     },
     "growth": {
@@ -342,12 +342,12 @@
     "weapon": "iron_sword",
     "stats": {
       "hp": 18,
-      "str": 4,
+      "str": 3,
       "mag": 0,
-      "skl": 4,
+      "skl": 3,
       "spd": 4,
       "lck": 2,
-      "def": 3,
+      "def": 2,
       "res": 1
     },
     "growth": {
@@ -369,12 +369,12 @@
     "weapon": "iron_lance",
     "stats": {
       "hp": 19,
-      "str": 5,
+      "str": 4,
       "mag": 0,
-      "skl": 3,
+      "skl": 2,
       "spd": 4,
       "lck": 2,
-      "def": 4,
+      "def": 3,
       "res": 1
     },
     "growth": {
@@ -396,12 +396,12 @@
     "weapon": "iron_axe",
     "stats": {
       "hp": 20,
-      "str": 6,
+      "str": 5,
       "mag": 0,
-      "skl": 3,
+      "skl": 2,
       "spd": 3,
       "lck": 1,
-      "def": 3,
+      "def": 2,
       "res": 1
     },
     "growth": {
@@ -423,12 +423,12 @@
     "weapon": "iron_bow",
     "stats": {
       "hp": 17,
-      "str": 4,
+      "str": 3,
       "mag": 0,
-      "skl": 5,
+      "skl": 4,
       "spd": 4,
       "lck": 3,
-      "def": 2,
+      "def": 1,
       "res": 1
     },
     "growth": {
@@ -450,12 +450,12 @@
     "weapon": "iron_sword",
     "stats": {
       "hp": 19,
-      "str": 5,
+      "str": 4,
       "mag": 0,
-      "skl": 5,
+      "skl": 4,
       "spd": 5,
       "lck": 3,
-      "def": 4,
+      "def": 3,
       "res": 2
     },
     "growth": {
@@ -477,12 +477,12 @@
     "weapon": "iron_lance",
     "stats": {
       "hp": 21,
-      "str": 6,
+      "str": 5,
       "mag": 0,
-      "skl": 4,
+      "skl": 3,
       "spd": 4,
       "lck": 2,
-      "def": 5,
+      "def": 4,
       "res": 1
     },
     "growth": {
@@ -504,12 +504,12 @@
     "weapon": "iron_axe",
     "stats": {
       "hp": 22,
-      "str": 7,
+      "str": 6,
       "mag": 0,
-      "skl": 4,
+      "skl": 3,
       "spd": 4,
       "lck": 2,
-      "def": 4,
+      "def": 3,
       "res": 1
     },
     "growth": {
@@ -531,12 +531,12 @@
     "weapon": "iron_bow",
     "stats": {
       "hp": 18,
-      "str": 5,
+      "str": 4,
       "mag": 0,
-      "skl": 6,
+      "skl": 5,
       "spd": 5,
       "lck": 4,
-      "def": 3,
+      "def": 2,
       "res": 2
     },
     "growth": {
@@ -560,10 +560,10 @@
       "hp": 16,
       "str": 0,
       "mag": 6,
-      "skl": 5,
+      "skl": 4,
       "spd": 5,
       "lck": 4,
-      "def": 2,
+      "def": 1,
       "res": 4
     },
     "growth": {
@@ -585,12 +585,12 @@
     "weapon": "steel_sword",
     "stats": {
       "hp": 20,
-      "str": 6,
+      "str": 5,
       "mag": 0,
-      "skl": 5,
+      "skl": 4,
       "spd": 5,
       "lck": 2,
-      "def": 4,
+      "def": 3,
       "res": 1
     },
     "growth": {
@@ -612,12 +612,12 @@
     "weapon": "steel_lance",
     "stats": {
       "hp": 22,
-      "str": 6,
+      "str": 5,
       "mag": 0,
-      "skl": 4,
+      "skl": 3,
       "spd": 4,
       "lck": 2,
-      "def": 5,
+      "def": 4,
       "res": 1
     },
     "growth": {
@@ -639,12 +639,12 @@
     "weapon": "steel_axe",
     "stats": {
       "hp": 23,
-      "str": 7,
+      "str": 6,
       "mag": 0,
-      "skl": 4,
+      "skl": 3,
       "spd": 4,
       "lck": 1,
-      "def": 4,
+      "def": 3,
       "res": 1
     },
     "growth": {
@@ -666,12 +666,12 @@
     "weapon": "steel_bow",
     "stats": {
       "hp": 19,
-      "str": 5,
+      "str": 4,
       "mag": 0,
-      "skl": 6,
+      "skl": 5,
       "spd": 5,
       "lck": 3,
-      "def": 3,
+      "def": 2,
       "res": 2
     },
     "growth": {
@@ -693,12 +693,12 @@
     "weapon": "iron_dagger",
     "stats": {
       "hp": 18,
-      "str": 4,
+      "str": 3,
       "mag": 0,
-      "skl": 6,
+      "skl": 5,
       "spd": 7,
       "lck": 4,
-      "def": 3,
+      "def": 2,
       "res": 2
     },
     "growth": {
@@ -720,12 +720,12 @@
     "weapon": "steel_axe",
     "stats": {
       "hp": 28,
-      "str": 9,
+      "str": 8,
       "mag": 0,
-      "skl": 7,
+      "skl": 6,
       "spd": 6,
       "lck": 3,
-      "def": 6,
+      "def": 5,
       "res": 2
     },
     "growth": {
@@ -747,14 +747,14 @@
     "war_class": "cadet",
     "weapon": "iron_sword",
     "stats": {
-      "hp": 30,
+      "hp": 45,
       "str": 0,
       "mag": 0,
       "skl": 0,
       "spd": 0,
       "lck": 0,
-      "def": 6,
-      "res": 4
+      "def": 12,
+      "res": 8
     },
     "growth": {
       "hp": 0,
@@ -775,12 +775,12 @@
     "weapon": "steel_sword",
     "stats": {
       "hp": 24,
-      "str": 7,
+      "str": 6,
       "mag": 0,
-      "skl": 7,
+      "skl": 6,
       "spd": 7,
       "lck": 3,
-      "def": 5,
+      "def": 4,
       "res": 2
     },
     "growth": {
@@ -802,12 +802,12 @@
     "weapon": "steel_lance",
     "stats": {
       "hp": 26,
-      "str": 8,
+      "str": 7,
       "mag": 0,
-      "skl": 6,
+      "skl": 5,
       "spd": 6,
       "lck": 3,
-      "def": 7,
+      "def": 6,
       "res": 2
     },
     "growth": {
@@ -829,12 +829,12 @@
     "weapon": "steel_bow",
     "stats": {
       "hp": 22,
-      "str": 6,
+      "str": 5,
       "mag": 0,
-      "skl": 8,
+      "skl": 7,
       "spd": 7,
       "lck": 4,
-      "def": 4,
+      "def": 3,
       "res": 3
     },
     "growth": {
@@ -856,12 +856,12 @@
     "weapon": "steel_lance",
     "stats": {
       "hp": 30,
-      "str": 9,
+      "str": 8,
       "mag": 0,
-      "skl": 8,
+      "skl": 7,
       "spd": 6,
       "lck": 3,
-      "def": 10,
+      "def": 9,
       "res": 4
     },
     "growth": {
@@ -884,12 +884,12 @@
     "weapon": "steel_lance",
     "stats": {
       "hp": 25,
-      "str": 7,
+      "str": 6,
       "mag": 0,
-      "skl": 6,
+      "skl": 5,
       "spd": 5,
       "lck": 2,
-      "def": 7,
+      "def": 6,
       "res": 3
     },
     "growth": {
@@ -911,12 +911,12 @@
     "weapon": "steel_sword",
     "stats": {
       "hp": 22,
-      "str": 7,
+      "str": 6,
       "mag": 0,
-      "skl": 6,
+      "skl": 5,
       "spd": 6,
       "lck": 2,
-      "def": 5,
+      "def": 4,
       "res": 2
     },
     "growth": {
@@ -938,12 +938,12 @@
     "weapon": "steel_axe",
     "stats": {
       "hp": 24,
-      "str": 8,
+      "str": 7,
       "mag": 0,
-      "skl": 5,
+      "skl": 4,
       "spd": 5,
       "lck": 1,
-      "def": 5,
+      "def": 4,
       "res": 1
     },
     "growth": {
@@ -965,12 +965,12 @@
     "weapon": "steel_lance",
     "stats": {
       "hp": 23,
-      "str": 7,
+      "str": 6,
       "mag": 0,
-      "skl": 5,
+      "skl": 4,
       "spd": 5,
       "lck": 2,
-      "def": 6,
+      "def": 5,
       "res": 1
     },
     "growth": {
@@ -992,12 +992,12 @@
     "weapon": "steel_bow",
     "stats": {
       "hp": 20,
-      "str": 6,
+      "str": 5,
       "mag": 0,
-      "skl": 7,
+      "skl": 6,
       "spd": 6,
       "lck": 3,
-      "def": 4,
+      "def": 3,
       "res": 2
     },
     "growth": {
@@ -1019,12 +1019,12 @@
     "weapon": "steel_axe",
     "stats": {
       "hp": 25,
-      "str": 9,
+      "str": 8,
       "mag": 0,
-      "skl": 4,
+      "skl": 3,
       "spd": 4,
       "lck": 1,
-      "def": 5,
+      "def": 4,
       "res": 1
     },
     "growth": {
@@ -1046,12 +1046,12 @@
     "weapon": "steel_lance",
     "stats": {
       "hp": 24,
-      "str": 8,
+      "str": 7,
       "mag": 0,
-      "skl": 5,
+      "skl": 4,
       "spd": 5,
       "lck": 2,
-      "def": 6,
+      "def": 5,
       "res": 2
     },
     "growth": {
@@ -1073,12 +1073,12 @@
     "weapon": "steel_axe",
     "stats": {
       "hp": 32,
-      "str": 11,
+      "str": 10,
       "mag": 0,
-      "skl": 8,
+      "skl": 7,
       "spd": 7,
       "lck": 4,
-      "def": 8,
+      "def": 7,
       "res": 3
     },
     "growth": {
@@ -1101,12 +1101,12 @@
     "weapon": "steel_sword",
     "stats": {
       "hp": 24,
-      "str": 8,
+      "str": 7,
       "mag": 0,
-      "skl": 7,
+      "skl": 6,
       "spd": 6,
       "lck": 2,
-      "def": 5,
+      "def": 4,
       "res": 2
     },
     "growth": {
@@ -1128,12 +1128,12 @@
     "weapon": "steel_lance",
     "stats": {
       "hp": 26,
-      "str": 8,
+      "str": 7,
       "mag": 0,
-      "skl": 6,
+      "skl": 5,
       "spd": 5,
       "lck": 2,
-      "def": 7,
+      "def": 6,
       "res": 2
     },
     "growth": {
@@ -1155,12 +1155,12 @@
     "weapon": "steel_axe",
     "stats": {
       "hp": 26,
-      "str": 9,
+      "str": 8,
       "mag": 0,
-      "skl": 5,
+      "skl": 4,
       "spd": 5,
       "lck": 1,
-      "def": 5,
+      "def": 4,
       "res": 1
     },
     "growth": {
@@ -1182,12 +1182,12 @@
     "weapon": "steel_bow",
     "stats": {
       "hp": 22,
-      "str": 7,
+      "str": 6,
       "mag": 0,
-      "skl": 8,
+      "skl": 7,
       "spd": 6,
       "lck": 3,
-      "def": 4,
+      "def": 3,
       "res": 2
     },
     "growth": {
@@ -1209,12 +1209,12 @@
     "weapon": "iron_dagger",
     "stats": {
       "hp": 20,
-      "str": 5,
+      "str": 4,
       "mag": 0,
-      "skl": 8,
+      "skl": 7,
       "spd": 8,
       "lck": 4,
-      "def": 4,
+      "def": 3,
       "res": 2
     },
     "growth": {
@@ -1236,12 +1236,12 @@
     "weapon": "steel_axe",
     "stats": {
       "hp": 34,
-      "str": 12,
+      "str": 11,
       "mag": 0,
-      "skl": 8,
+      "skl": 7,
       "spd": 7,
       "lck": 3,
-      "def": 9,
+      "def": 8,
       "res": 3
     },
     "growth": {
@@ -1263,14 +1263,14 @@
     "war_class": "cadet",
     "weapon": "iron_sword",
     "stats": {
-      "hp": 26,
+      "hp": 36,
       "str": 0,
       "mag": 0,
       "skl": 0,
       "spd": 0,
       "lck": 0,
-      "def": 4,
-      "res": 6
+      "def": 8,
+      "res": 10
     },
     "growth": {
       "hp": 0,
@@ -1291,12 +1291,12 @@
     "weapon": "steel_sword",
     "stats": {
       "hp": 26,
-      "str": 9,
+      "str": 8,
       "mag": 0,
-      "skl": 8,
+      "skl": 7,
       "spd": 7,
       "lck": 3,
-      "def": 6,
+      "def": 5,
       "res": 2
     },
     "growth": {
@@ -1318,12 +1318,12 @@
     "weapon": "steel_lance",
     "stats": {
       "hp": 28,
-      "str": 9,
+      "str": 8,
       "mag": 0,
-      "skl": 7,
+      "skl": 6,
       "spd": 6,
       "lck": 2,
-      "def": 8,
+      "def": 7,
       "res": 2
     },
     "growth": {
@@ -1345,12 +1345,12 @@
     "weapon": "steel_bow",
     "stats": {
       "hp": 24,
-      "str": 8,
+      "str": 7,
       "mag": 0,
-      "skl": 9,
+      "skl": 8,
       "spd": 7,
       "lck": 3,
-      "def": 5,
+      "def": 4,
       "res": 3
     },
     "growth": {
@@ -1374,10 +1374,10 @@
       "hp": 20,
       "str": 0,
       "mag": 9,
-      "skl": 9,
+      "skl": 8,
       "spd": 6,
       "lck": 4,
-      "def": 3,
+      "def": 2,
       "res": 6
     },
     "growth": {
@@ -1399,12 +1399,12 @@
     "weapon": "iron_dagger",
     "stats": {
       "hp": 22,
-      "str": 6,
+      "str": 5,
       "mag": 0,
-      "skl": 9,
+      "skl": 8,
       "spd": 9,
       "lck": 5,
-      "def": 4,
+      "def": 3,
       "res": 3
     },
     "growth": {
@@ -1426,12 +1426,12 @@
     "weapon": "steel_sword",
     "stats": {
       "hp": 34,
-      "str": 11,
+      "str": 10,
       "mag": 0,
-      "skl": 11,
+      "skl": 10,
       "spd": 10,
       "lck": 6,
-      "def": 8,
+      "def": 7,
       "res": 6
     },
     "growth": {
@@ -1482,12 +1482,12 @@
     "weapon": "steel_sword",
     "stats": {
       "hp": 28,
-      "str": 10,
+      "str": 9,
       "mag": 0,
-      "skl": 9,
+      "skl": 8,
       "spd": 8,
       "lck": 3,
-      "def": 7,
+      "def": 6,
       "res": 3
     },
     "growth": {
@@ -1509,12 +1509,12 @@
     "weapon": "steel_lance",
     "stats": {
       "hp": 30,
-      "str": 10,
+      "str": 9,
       "mag": 0,
-      "skl": 8,
+      "skl": 7,
       "spd": 7,
       "lck": 3,
-      "def": 9,
+      "def": 8,
       "res": 3
     },
     "growth": {
@@ -1536,12 +1536,12 @@
     "weapon": "steel_axe",
     "stats": {
       "hp": 30,
-      "str": 11,
+      "str": 10,
       "mag": 0,
-      "skl": 7,
+      "skl": 6,
       "spd": 6,
       "lck": 2,
-      "def": 7,
+      "def": 6,
       "res": 2
     },
     "growth": {
@@ -1563,12 +1563,12 @@
     "weapon": "steel_bow",
     "stats": {
       "hp": 26,
-      "str": 9,
+      "str": 8,
       "mag": 0,
-      "skl": 10,
+      "skl": 9,
       "spd": 8,
       "lck": 4,
-      "def": 5,
+      "def": 4,
       "res": 3
     },
     "growth": {
@@ -1592,10 +1592,10 @@
       "hp": 22,
       "str": 0,
       "mag": 10,
-      "skl": 10,
+      "skl": 9,
       "spd": 7,
       "lck": 4,
-      "def": 4,
+      "def": 3,
       "res": 7
     },
     "growth": {
@@ -1617,12 +1617,12 @@
     "weapon": "iron_dagger",
     "stats": {
       "hp": 24,
-      "str": 7,
+      "str": 6,
       "mag": 0,
-      "skl": 10,
+      "skl": 9,
       "spd": 10,
       "lck": 5,
-      "def": 5,
+      "def": 4,
       "res": 3
     },
     "growth": {
@@ -1644,12 +1644,12 @@
     "weapon": "steel_sword",
     "stats": {
       "hp": 38,
-      "str": 13,
+      "str": 12,
       "mag": 0,
-      "skl": 11,
+      "skl": 10,
       "spd": 10,
       "lck": 5,
-      "def": 11,
+      "def": 10,
       "res": 5
     },
     "growth": {
@@ -1671,14 +1671,14 @@
     "war_class": "cadet",
     "weapon": "iron_sword",
     "stats": {
-      "hp": 32,
+      "hp": 56,
       "str": 0,
       "mag": 0,
       "skl": 0,
       "spd": 0,
       "lck": 0,
-      "def": 5,
-      "res": 6
+      "def": 14,
+      "res": 12
     },
     "growth": {
       "hp": 0,
@@ -1700,12 +1700,12 @@
     "weapon": "steel_sword",
     "stats": {
       "hp": 26,
-      "str": 8,
+      "str": 7,
       "mag": 0,
-      "skl": 8,
+      "skl": 7,
       "spd": 8,
       "lck": 3,
-      "def": 6,
+      "def": 5,
       "res": 3
     },
     "growth": {
@@ -1727,12 +1727,12 @@
     "weapon": "steel_lance",
     "stats": {
       "hp": 27,
-      "str": 9,
+      "str": 8,
       "mag": 0,
-      "skl": 7,
+      "skl": 6,
       "spd": 7,
       "lck": 3,
-      "def": 7,
+      "def": 6,
       "res": 3
     },
     "growth": {
@@ -1754,12 +1754,12 @@
     "weapon": "steel_axe",
     "stats": {
       "hp": 29,
-      "str": 11,
+      "str": 10,
       "mag": 0,
-      "skl": 7,
+      "skl": 6,
       "spd": 6,
       "lck": 2,
-      "def": 6,
+      "def": 5,
       "res": 2
     },
     "growth": {
@@ -1781,12 +1781,12 @@
     "weapon": "steel_bow",
     "stats": {
       "hp": 24,
-      "str": 8,
+      "str": 7,
       "mag": 0,
-      "skl": 9,
+      "skl": 8,
       "spd": 8,
       "lck": 4,
-      "def": 5,
+      "def": 4,
       "res": 3
     },
     "growth": {
@@ -1808,12 +1808,12 @@
     "weapon": "anima_tome",
     "stats": {
       "hp": 23,
-      "str": 2,
+      "str": 1,
       "mag": 10,
-      "skl": 9,
+      "skl": 8,
       "spd": 7,
       "lck": 4,
-      "def": 4,
+      "def": 3,
       "res": 7
     },
     "growth": {
@@ -1835,12 +1835,12 @@
     "weapon": "steel_lance",
     "stats": {
       "hp": 32,
-      "str": 9,
+      "str": 8,
       "mag": 0,
-      "skl": 6,
+      "skl": 5,
       "spd": 4,
       "lck": 2,
-      "def": 13,
+      "def": 12,
       "res": 2
     },
     "growth": {
@@ -1862,12 +1862,12 @@
     "weapon": "silver_lance",
     "stats": {
       "hp": 36,
-      "str": 12,
+      "str": 11,
       "mag": 0,
-      "skl": 10,
+      "skl": 9,
       "spd": 7,
       "lck": 4,
-      "def": 14,
+      "def": 13,
       "res": 4
     },
     "growth": {
@@ -1889,12 +1889,12 @@
     "weapon": "steel_axe",
     "stats": {
       "hp": 30,
-      "str": 12,
+      "str": 11,
       "mag": 0,
-      "skl": 9,
+      "skl": 8,
       "spd": 9,
       "lck": 3,
-      "def": 10,
+      "def": 9,
       "res": 3
     },
     "growth": {
@@ -1916,12 +1916,12 @@
     "weapon": "long_bow",
     "stats": {
       "hp": 25,
-      "str": 9,
+      "str": 8,
       "mag": 0,
-      "skl": 11,
+      "skl": 10,
       "spd": 8,
       "lck": 5,
-      "def": 5,
+      "def": 4,
       "res": 3
     },
     "growth": {
@@ -1943,12 +1943,12 @@
     "weapon": "steel_sword",
     "stats": {
       "hp": 27,
-      "str": 10,
+      "str": 9,
       "mag": 0,
-      "skl": 9,
+      "skl": 8,
       "spd": 9,
       "lck": 3,
-      "def": 7,
+      "def": 6,
       "res": 3
     },
     "growth": {
@@ -1970,12 +1970,12 @@
     "weapon": "steel_lance",
     "stats": {
       "hp": 28,
-      "str": 10,
+      "str": 9,
       "mag": 0,
-      "skl": 8,
+      "skl": 7,
       "spd": 8,
       "lck": 3,
-      "def": 8,
+      "def": 7,
       "res": 3
     },
     "growth": {
@@ -1997,12 +1997,12 @@
     "weapon": "silver_bow",
     "stats": {
       "hp": 25,
-      "str": 10,
+      "str": 9,
       "mag": 0,
-      "skl": 11,
+      "skl": 10,
       "spd": 9,
       "lck": 4,
-      "def": 6,
+      "def": 5,
       "res": 3
     },
     "growth": {
@@ -2024,12 +2024,12 @@
     "weapon": "silver_axe",
     "stats": {
       "hp": 31,
-      "str": 13,
+      "str": 12,
       "mag": 0,
-      "skl": 8,
+      "skl": 7,
       "spd": 9,
       "lck": 2,
-      "def": 6,
+      "def": 5,
       "res": 2
     },
     "growth": {
@@ -2051,12 +2051,12 @@
     "weapon": "iron_dagger",
     "stats": {
       "hp": 26,
-      "str": 7,
+      "str": 6,
       "mag": 0,
-      "skl": 10,
+      "skl": 9,
       "spd": 12,
       "lck": 6,
-      "def": 6,
+      "def": 5,
       "res": 5
     },
     "growth": {
@@ -2078,12 +2078,12 @@
     "weapon": "iron_dagger",
     "stats": {
       "hp": 24,
-      "str": 8,
+      "str": 7,
       "mag": 0,
-      "skl": 10,
+      "skl": 9,
       "spd": 13,
       "lck": 6,
-      "def": 5,
+      "def": 4,
       "res": 4
     },
     "growth": {
@@ -2105,12 +2105,12 @@
     "weapon": "steel_axe",
     "stats": {
       "hp": 30,
-      "str": 12,
+      "str": 11,
       "mag": 0,
-      "skl": 8,
+      "skl": 7,
       "spd": 8,
       "lck": 3,
-      "def": 7,
+      "def": 6,
       "res": 3
     },
     "growth": {
@@ -2132,12 +2132,12 @@
     "weapon": "steel_lance",
     "stats": {
       "hp": 28,
-      "str": 10,
+      "str": 9,
       "mag": 0,
-      "skl": 8,
+      "skl": 7,
       "spd": 9,
       "lck": 3,
-      "def": 8,
+      "def": 7,
       "res": 3
     },
     "growth": {
@@ -2159,12 +2159,12 @@
     "weapon": "steel_axe",
     "stats": {
       "hp": 33,
-      "str": 11,
+      "str": 10,
       "mag": 0,
-      "skl": 6,
+      "skl": 5,
       "spd": 4,
       "lck": 2,
-      "def": 14,
+      "def": 13,
       "res": 2
     },
     "growth": {
@@ -2186,12 +2186,12 @@
     "weapon": "silver_sword",
     "stats": {
       "hp": 28,
-      "str": 11,
+      "str": 10,
       "mag": 0,
-      "skl": 12,
+      "skl": 11,
       "spd": 13,
       "lck": 5,
-      "def": 7,
+      "def": 6,
       "res": 4
     },
     "growth": {
@@ -2213,12 +2213,12 @@
     "weapon": "dark_tome",
     "stats": {
       "hp": 26,
-      "str": 3,
+      "str": 2,
       "mag": 13,
-      "skl": 11,
+      "skl": 10,
       "spd": 9,
       "lck": 4,
-      "def": 5,
+      "def": 4,
       "res": 10
     },
     "growth": {
@@ -2240,12 +2240,12 @@
     "weapon": "silver_sword",
     "stats": {
       "hp": 36,
-      "str": 14,
+      "str": 13,
       "mag": 0,
-      "skl": 15,
+      "skl": 14,
       "spd": 15,
       "lck": 6,
-      "def": 9,
+      "def": 8,
       "res": 6
     },
     "growth": {
@@ -2267,12 +2267,12 @@
     "weapon": "silver_sword",
     "stats": {
       "hp": 33,
-      "str": 12,
+      "str": 11,
       "mag": 0,
-      "skl": 11,
+      "skl": 10,
       "spd": 9,
       "lck": 4,
-      "def": 13,
+      "def": 12,
       "res": 4
     },
     "growth": {
@@ -2294,12 +2294,12 @@
     "weapon": "silver_lance",
     "stats": {
       "hp": 33,
-      "str": 12,
+      "str": 11,
       "mag": 0,
-      "skl": 11,
+      "skl": 10,
       "spd": 9,
       "lck": 4,
-      "def": 13,
+      "def": 12,
       "res": 4
     },
     "growth": {
@@ -2321,12 +2321,12 @@
     "weapon": "anima_tome",
     "stats": {
       "hp": 27,
-      "str": 3,
+      "str": 2,
       "mag": 14,
-      "skl": 11,
+      "skl": 10,
       "spd": 9,
       "lck": 4,
-      "def": 5,
+      "def": 4,
       "res": 11
     },
     "growth": {
@@ -2348,12 +2348,12 @@
     "weapon": "dark_tome",
     "stats": {
       "hp": 38,
-      "str": 5,
+      "str": 4,
       "mag": 16,
-      "skl": 13,
+      "skl": 12,
       "spd": 10,
       "lck": 6,
-      "def": 8,
+      "def": 7,
       "res": 14
     },
     "growth": {
@@ -2375,12 +2375,12 @@
     "weapon": "shadow_dagger",
     "stats": {
       "hp": 34,
-      "str": 12,
+      "str": 11,
       "mag": 0,
-      "skl": 14,
+      "skl": 13,
       "spd": 15,
       "lck": 8,
-      "def": 9,
+      "def": 8,
       "res": 8
     },
     "growth": {
@@ -2402,12 +2402,12 @@
     "weapon": "silver_sword",
     "stats": {
       "hp": 35,
-      "str": 13,
+      "str": 12,
       "mag": 0,
-      "skl": 12,
+      "skl": 11,
       "spd": 10,
       "lck": 4,
-      "def": 14,
+      "def": 13,
       "res": 5
     },
     "growth": {
@@ -2429,12 +2429,12 @@
     "weapon": "silver_lance",
     "stats": {
       "hp": 35,
-      "str": 13,
+      "str": 12,
       "mag": 0,
-      "skl": 12,
+      "skl": 11,
       "spd": 10,
       "lck": 4,
-      "def": 14,
+      "def": 13,
       "res": 5
     },
     "growth": {
@@ -2456,12 +2456,12 @@
     "weapon": "dark_tome",
     "stats": {
       "hp": 28,
-      "str": 4,
+      "str": 3,
       "mag": 15,
-      "skl": 12,
+      "skl": 11,
       "spd": 10,
       "lck": 5,
-      "def": 6,
+      "def": 5,
       "res": 12
     },
     "growth": {
@@ -2483,12 +2483,12 @@
     "weapon": "silver_bow",
     "stats": {
       "hp": 28,
-      "str": 11,
+      "str": 10,
       "mag": 0,
-      "skl": 13,
+      "skl": 12,
       "spd": 10,
       "lck": 5,
-      "def": 7,
+      "def": 6,
       "res": 5
     },
     "growth": {
@@ -2515,7 +2515,7 @@
       "skl": 0,
       "spd": 0,
       "lck": 0,
-      "def": 10,
+      "def": 9,
       "res": 10
     },
     "growth": {
@@ -2537,12 +2537,12 @@
     "weapon": "silver_axe",
     "stats": {
       "hp": 37,
-      "str": 13,
+      "str": 12,
       "mag": 0,
-      "skl": 10,
+      "skl": 9,
       "spd": 8,
       "lck": 4,
-      "def": 14,
+      "def": 13,
       "res": 4
     },
     "growth": {
@@ -2563,14 +2563,14 @@
     "war_class": "cadet",
     "weapon": "iron_sword",
     "stats": {
-      "hp": 10,
+      "hp": 44,
       "str": 0,
       "mag": 0,
       "skl": 0,
       "spd": 0,
       "lck": 0,
-      "def": 0,
-      "res": 0
+      "def": 12,
+      "res": 12
     },
     "growth": {
       "hp": 50,
@@ -2590,14 +2590,14 @@
     "war_class": "cadet",
     "weapon": "iron_sword",
     "stats": {
-      "hp": 10,
+      "hp": 24,
       "str": 0,
       "mag": 0,
       "skl": 0,
       "spd": 0,
       "lck": 0,
-      "def": 0,
-      "res": 0
+      "def": 8,
+      "res": 8
     },
     "growth": {
       "hp": 50,

@@ -288,8 +288,8 @@
   "npc_spawns": [
     {
       "id": "hostage",
-      "x": 8,
-      "y": 3
+      "x": 17,
+      "y": 0
     }
   ],
   "enemy_spawns": [
