@@ -1,56 +1,88 @@
-# ShikanSRPG — Phase 2 engine (Godot 4.7.2 / GDScript)
+# ShikanSRPG — Phase 2 engine + Phase 3 UI (Godot 4.7.2 / GDScript)
 
-FE風オリジナルSRPG『士官学校と五年後の戦争』のエンジン層。
-ロジックはすべてシーン非依存の `RefCounted` クラス（`src/core/`）にあり、
-数値は `data/balance.json`／`data/characters.json` に集約している。
+FE風オリジナルSRPG『士官学校と五年後の戦争』。
+ロジックは `src/core/` の `RefCounted` クラス（F01〜F08）、画面は `scenes/` と `src/ui/` が担当する。
+
+## 初回セットアップ（立ち絵リンク）
+
+```sh
+cd game
+chmod +x scripts/link_assets.sh
+./scripts/link_assets.sh
+```
+
+`assets/portraits/` と `assets/art-gate/` にリポジトリ直下の PNG へシンボリックリンクが張られる。
 
 ## 構成
 
 ```
 game/
   project.godot
+  scenes/
+    main.tscn              メインシーン（1920×1080・リサイズ追従）
+    main.gd                画面フェーズ切替
+    screens/               U01〜U07 各画面スクリプト
+  src/
+    core/                  Phase 2 ロジック（原則変更しない）
+    ui/                    フロー・マップ描画補助・戦闘解決 UI
   data/
-    balance.json            地形・武器・相性・成長・支援・拠点・CC等の全数値
-    characters.json         原案12名の基礎ステータス/成長率/学園・戦争兵種
-    dialogue/               会話スクリプトJSON（序章サンプル同梱）
-  src/core/
-    data_db.gd      DataDB       JSONローダ（全ロジックの数値窓口）
-    unit.gd         Unit         ユニット実行時状態（保存/復元対応）
-    map_grid.gd     MapGrid      F01 グリッド・地形効果・ダイクストラ移動範囲/経路
-    combat.gd       Combat       F02 相性・命中/回避/必殺・ダメージ・追撃・予測
-    enemy_ai.gd     EnemyAI      F03 敵AI（射程内最適攻撃/接近/ボス待機）
-    growth.gd       Growth       F04 EXP・レベルアップ（乱数/固定）・兵種分岐
-    support.gd      SupportSystem F05 支援値蓄積・C/B/Aランク・説得条件
-    dialogue.gd     DialoguePlayer F06 会話再生（送り/スキップ/オート/バックログ）
-    base_camp.gd    BaseCamp     F07 拠点AP制（会話/訓練/整備/完全スキップ）
-    save_system.gd  SaveSystem   F08 JSONセーブ/ロード・タイムスキップ変換
+    balance.json
+    characters.json
+    dialogue/              序章会話 JSON
+    maps/prologue_training.json
+  scripts/link_assets.sh
   tests/
-    run_tests.gd    ランナー（tests/test_f*.gd を順に実行）
-    test_base.gd    assert ハーネス
-    test_f01..f08   チケット別テスト
   run_tests.sh
 ```
+
+## 画面遷移（U01）
+
+`GameFlow` オートロードが章フローを管理する。
+
+| フェーズ | 内容 |
+|---------|------|
+| TITLE | 仮ロゴ・新規開始 |
+| DIALOGUE | 序章 `prologue_intro.json`（U05） |
+| PREP | 出撃準備スタブ |
+| MAP | 北演習場・味方4／敵3（U02〜U03, U04, U07） |
+| BASE | 拠点 AP（U06） |
+| NEXT_STUB | 次章スタブ → タイトルへ |
+
+遷移 API（`GameFlow`）:
+
+- `begin_new_game()` — タイトルから序章開始
+- `on_dialogue_finished()` / `on_prep_finished()` / `on_map_victory()` / `on_base_finished()` / `on_next_stub_continue()`
+- `store_turn_snapshot(units)` / `rewind_turn()` — 巻き戻し（U07）
+- `set_loss_mode("classic"|"casual")` — ロストモード
 
 ## テスト実行
 
 ```sh
 ./run_tests.sh
-# または直接:
-~/.local/opt/godot-4.7.2/Godot_v4.7.2-stable_linux.x86_64 \
-  --headless --path . -s tests/run_tests.gd
 ```
 
-終了コード 0=全件PASS。出力の最終行に `N suites, M assertions: X passed, Y failed`。
+終了コード 0=全件PASS。Phase 2 の 157 アサーションは UI 追加後も PASS 必須。
 
-注意：新規 `class_name` を追加した場合、エディタのグローバルクラス
-キャッシュが無い環境ではテスト側は `preload` で読む形にしてある
-（テスト/相互依存は preload 前提なのでエディタ起動不要）。
+## メインシーン起動確認（ヘッドレス）
 
-## 設計メモ
+ゲーム本編シーンをエラーなくロードできることを確認する:
 
-- 武器相性：物理(剣>斧>槍>剣)・魔法(理>光>闇>理)、命中±15・威力±1。
-- 支援Aは `war_phase` フラグ時のみ開放（`SupportSystem.rank`）。
-- 説得条件は `SupportSystem.can_persuade(cond, ctx)` に
-  ランク・対象ペア・章フラグ・生存条件を辞書で渡す形式。
-- タイムスキップ：学園編レベル+5（上限20）で war_class に変換、
-  支援・生死・フラグはそのまま引き継ぎ（`SaveSystem.timeskip`）。
+```sh
+GODOT=~/.local/opt/godot-4.7.2/Godot_v4.7.2-stable_linux.x86_64
+
+# 1) ユニットテスト（従来どおり）
+"$GODOT" --headless --path . -s tests/run_tests.gd; echo "tests exit: $?"
+
+# 2) メインシーンのロード（約 2 秒で終了）
+"$GODOT" --headless --path . --quit-after 120
+echo "main boot exit: $?"
+```
+
+`--quit-after 120` でメインシーン（`scenes/main.tscn`）を初期化し、stderr にスクリプトエラーが無いことを目視確認する。
+GUI ありの操作確認は同バイナリで `project.godot` を開き、F5 実行。
+
+## 設計メモ（Phase 2）
+
+- 武器相性・支援・拠点 AP・セーブ形式は `data/balance.json` を参照。
+- `balance.json` の `meta.rewind_per_chapter` が章ごとの巻き戻し回数（U07）。
+- マップ上ユニットは兵種色チップ＋頭文字プレースホルダ。立ち絵は会話・ステータス・拠点会話で使用。
