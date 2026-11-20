@@ -86,6 +86,7 @@ const MAP_DIR := "res://data/maps/"
 
 var db: DataDB
 var support: SupportSystem
+var convos: SupportConversations
 var save_system: SaveSystem
 var chapter_id: String = "prologue"
 var game_phase: String = "academy"
@@ -106,11 +107,13 @@ var roster: Dictionary = {}        # char_id -> Unit (persistent across maps)
 
 const DialoguePlayer = preload("res://src/core/dialogue.gd")
 const SupportSystem = preload("res://src/core/support.gd")
+const SupportConversations = preload("res://src/core/support_conversations.gd")
 const SaveSystem = preload("res://src/core/save_system.gd")
 
 func _ready() -> void:
 	db = DataDB.load_default()
 	support = SupportSystem.new(db)
+	convos = SupportConversations.new()
 	save_system = SaveSystem.new(db)
 	_load_meta_defaults()
 	_change(Phase.TITLE)
@@ -199,6 +202,7 @@ func _save_boundary(back: int = 1) -> void:
 	# resume at the step we just entered (replay its dialogue/map intro)
 	state["step"] = maxi(0, step_index - back)
 	state["loss_mode"] = loss_mode
+	state["read_supports"] = convos.to_dict()
 	save_system.save(SAVE_PATH, state)
 
 func has_continue() -> bool:
@@ -209,6 +213,7 @@ func begin_new_game() -> void:
 	game_phase = "academy"
 	flags = {}
 	support = SupportSystem.new(db)
+	convos = SupportConversations.new()
 	supports_state = {}
 	roster = {}
 	step_index = 0
@@ -228,6 +233,7 @@ func continue_game() -> bool:
 	flags = state.get("flags", {})
 	loss_mode = String(state.get("loss_mode", loss_mode))
 	support.from_dict(state.get("supports", {}))
+	convos.from_dict(state.get("read_supports", {}))
 	roster.clear()
 	for u in SaveSystem.units_from_state(state):
 		roster[u.id] = u
@@ -248,6 +254,9 @@ func on_map_victory(units: Array = []) -> void:
 
 func on_base_finished() -> void:
 	advance()
+
+func is_war_phase() -> bool:
+	return game_phase == "war"
 
 func on_end_continue() -> void:
 	_change(Phase.TITLE)

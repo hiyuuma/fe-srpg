@@ -1,5 +1,6 @@
 extends Control
-## U06/S03: Base camp UI wired to F07 BaseCamp + slice flow (AP kind + base_sample talk).
+## U06/S03/C01: Base camp UI wired to F07 BaseCamp + slice flow
+## (AP kind) plus the 交流 menu that plays unlocked support talks.
 
 const BaseCamp = preload("res://src/core/base_camp.gd")
 const DialoguePlayer = preload("res://src/core/dialogue.gd")
@@ -55,7 +56,7 @@ func _build() -> void:
 		var nl := Label.new()
 		nl.text = n
 		vb.add_child(nl)
-	vb.add_child(_btn("会話（支援会話サンプル）", _talk_pair))
+	vb.add_child(_btn("交流（支援会話）", _open_supports))
 	vb.add_child(_btn("訓練（レン）", _train_ren))
 	vb.add_child(_btn("整備（クラスチェンジ）", _open_promote))
 	vb.add_child(_btn("完全スキップ", func(): camp.skip(); _go_map()))
@@ -72,12 +73,80 @@ func _sync_ap(lbl: Label) -> void:
 		lbl = ap_label
 	lbl.text = "残り AP: %d / %d" % [camp.ap, camp.ap_given]
 
-func _talk_pair() -> void:
-	if not camp.talk("ren", "dirk"):
-		return
-	GameFlow.support.on_base_talk("ren", "dirk")
-	_show_sample_dialogue()
-	_sync_ap(ap_label)
+## C01: 交流 — list support talks unlocked by the pair's current rank
+## and not yet read; selecting one plays it back and records it read.
+func _open_supports() -> void:
+	var win := Window.new()
+	win.title = "交流：支援会話"
+	win.size = Vector2i(640, 480)
+	var vb := VBoxContainer.new()
+	win.add_child(vb)
+	var entries: Array = GameFlow.convos.unlocked(
+		GameFlow.support, GameFlow.is_war_phase())
+	var any := false
+	for e in entries:
+		if GameFlow.convos.is_read(e["id"]):
+			continue
+		any = true
+		var label := "%s × %s（支援%s）" % [
+			_char_name(e["a"]), _char_name(e["b"]), e["rank"]]
+		var b := Button.new()
+		b.text = label
+		var entry: Dictionary = e
+		b.pressed.connect(func():
+			win.queue_free()
+			_play_support(entry))
+		vb.add_child(b)
+	if not any:
+		var none := Label.new()
+		none.text = "見られる支援会話はありません。"
+		vb.add_child(none)
+	var close := Button.new()
+	close.text = "閉じる"
+	close.pressed.connect(win.queue_free)
+	vb.add_child(close)
+	add_child(win)
+	win.popup_centered()
+
+## Play one delivered support talk, then mark it read and persist the
+## read set into the chapter-boundary save.
+func _play_support(entry: Dictionary) -> void:
+	var win := Window.new()
+	win.title = "%s × %s（支援%s）" % [
+		_char_name(entry["a"]), _char_name(entry["b"]), entry["rank"]]
+	win.size = Vector2i(720, 480)
+	var vb := VBoxContainer.new()
+	win.add_child(vb)
+	var bust := TextureRect.new()
+	bust.custom_minimum_size = Vector2(160, 240)
+	var path := PortraitDB.bust_for(entry["a"])
+	if ResourceLoader.exists(path):
+		bust.texture = load(path)
+	vb.add_child(bust)
+	var rt := RichTextLabel.new()
+	rt.custom_minimum_size = Vector2(0, 200)
+	rt.fit_content = true
+	rt.scroll_active = false
+	var lines := ""
+	if FileAccess.file_exists(entry["path"]):
+		var dp := DialoguePlayer.load_file(entry["path"])
+		while not dp.is_finished():
+			var s: Dictionary = dp.next()
+			var n := PortraitDB.display_name(GameFlow.db, s.get("speaker", ""))
+			lines += (n if n else "") + ": " + s.get("text", "") + "\n\n"
+	else:
+		lines = "（会話データ未着）"
+	rt.text = lines
+	vb.add_child(rt)
+	var close := Button.new()
+	close.text = "閉じる"
+	close.pressed.connect(func():
+		GameFlow.convos.mark_read(entry["id"])
+		GameFlow._save_boundary()
+		win.queue_free())
+	vb.add_child(close)
+	add_child(win)
+	win.popup_centered()
 
 func _train_ren() -> void:
 	var ren: Unit = null
@@ -151,42 +220,6 @@ func _open_promote() -> void:
 	vb.add_child(close)
 	add_child(win)
 	win.popup_centered()
-
-## base_sample.json（未着ならダミー）をそのまま流す簡易ウィンドウ。
-func _show_sample_dialogue() -> void:
-	var win := Window.new()
-	win.title = "支援会話"
-	win.size = Vector2i(720, 480)
-	var vb := VBoxContainer.new()
-	win.add_child(vb)
-	var bust := TextureRect.new()
-	bust.custom_minimum_size = Vector2(160, 240)
-	var path := PortraitDB.bust_for("ren")
-	if ResourceLoader.exists(path):
-		bust.texture = load(path)
-	vb.add_child(bust)
-	var rt := RichTextLabel.new()
-	rt.custom_minimum_size = Vector2(0, 200)
-	rt.fit_content = true
-	rt.scroll_active = false
-	var dp := DialoguePlayer.new()
-	var fpath := GameFlow.dialogue_path("base_sample")
-	if FileAccess.file_exists(fpath):
-		dp = DialoguePlayer.load_file(fpath)
-	else:
-		dp.load_string('{"id":"base_sample","scenes":[{"speaker":"narrator","text":"（base_sample：会話データ未着）"}]}')
-	var lines := ""
-	while not dp.is_finished():
-		var s: Dictionary = dp.next()
-		var n := PortraitDB.display_name(GameFlow.db, s.get("speaker", ""))
-		lines += (n if n else "") + ": " + s.get("text", "") + "\n\n"
-	rt.text = lines
-	vb.add_child(rt)
-	var close := Button.new()
-	close.text = "閉じる"
-	close.pressed.connect(win.queue_free)
-	vb.add_child(close)
-	add_child(win)
 
 func _go_map() -> void:
 	camp.finish()
