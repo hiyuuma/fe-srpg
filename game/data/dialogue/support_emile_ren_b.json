@@ -1,0 +1,139 @@
+{
+  "id": "support_emile_ren_b",
+  "title": "支援B：エミール × レン『手を汚す役目、縫う役目』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "実戦のあった日の夜。水場で剣の刃を洗っていたレンの背後に、エミールがそっと手巾を差し出した。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "troubled",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "レン、もう三十分も水を流しっぱなしですよ。刃の汚れはとっくに落ちています。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "bitter",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "……悪い、気づかなかった。お前こそ、まだ休んでなかったのか。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "負傷者の手当がやっと終わったところです。……レン、手が冷え切っていますね。拭いてください。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "エミール。俺は今日、みんなに「斬れ」と命じた。仮指揮官として、それで正しかったはずだ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "bitter",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "だが……剣を振るったあとのみんなの顔を見て、俺は初めて怖くなった。これを続けていいのかと。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "serious",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "……僕も怖かったですよ。初めて人の血を拭ったとき、正直、膝から崩れ落ちそうでした。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "でも、レンが前に立って指示を出してくれたから、第七班は誰一人死なずに帰ってこられたんです。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "bitter",
+      "bg": "academy_courtyard",
+      "bgm": "camp_night_quiet",
+      "text": "人を殺さないために士官学校へ来たお前に、こんな戦場を見せてすまないな。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "stern",
+      "bg": "academy_courtyard",
+      "bgm": "reunion_warmth",
+      "text": "駄目ですよ、レン。謝らないでください。僕がここに来たのは、綺麗な部屋で祈るためじゃありません。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "resolve",
+      "bg": "academy_courtyard",
+      "bgm": "reunion_warmth",
+      "text": "誰かが傷つく現場で、一つでも多くの命を繋ぐためです。……たとえ戦場がどれほど汚れていても。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "reunion_warmth",
+      "text": "……エミール。お前、昔からそうやって肝心なときほど頑固だよな。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "reunion_warmth",
+      "text": "ええ、そこは譲れませんから。……レン、君はこれからも難しい決断を背負うことになります。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "resolve",
+      "bg": "academy_courtyard",
+      "bgm": "reunion_warmth",
+      "text": "君がみんなを守るために手を汚す役目を引き受けるなら、僕は一番近くで君を繋ぎ止める役目をやります。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "reunion_warmth",
+      "text": "……心強いな。お前が隣にいてくれるなら、俺はまだ踏み外さずに歩けそうだ。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "reunion_warmth",
+      "text": "もちろんです。もしレンが無茶をして倒れそうになったら、そのときは僕が力尽くで止めますからね。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "reunion_warmth",
+      "text": "そいつは敵わないな。……ありがとう、エミール。少し頭が冷えたよ。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "reunion_warmth",
+      "text": "よかったです。さあ、部屋に戻って温かい薄荷茶を飲みましょう。今夜はちゃんと眠ってくださいね。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "reunion_warmth",
+      "text": "冷えた手を拭いながら、レンは隣を歩く友の静かな覚悟に、深く息を吐いた。"
+    }
+  ]
+}

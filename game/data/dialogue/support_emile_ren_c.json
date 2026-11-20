@@ -1,0 +1,111 @@
+{
+  "id": "support_emile_ren_c",
+  "title": "支援C：エミール × レン『橋下区の匂いと薬草茶』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "休日の昼下がり、士官学校の食堂。湯気の立つ大きな急須を挟んで、レンとエミールが向かい合っていた。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "smile",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "はい、レン。橋下区の薬草市で買ってきた薄荷茶です。昔の救護院と同じ味ですよ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "……ああ、懐かしい香りだ。ガキの頃、川原で転んで擦りむくたびに飲まされたやつだな。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "laugh",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "ふふ、レンはよく膝を擦りむいて救護院へ担ぎ込まれてきましたよね。孤児院の子たちを庇って。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "昔の話を掘り返すな。お前こそ、包帯を巻く手が遅いって院長に怒られていたじゃないか。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "shy",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "うっ、それは今思い出さなくてもいいですよ！ でも、おかげで今は誰より早く巻けるようになりました。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "たしかにな。第七班にエミールがいて本当に助かっている。貴族ばかりの学校で、一番息が抜ける。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "smile",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "僕も同じです。……そういえばレン、昨日の夕飯も野菜スープに香辛料を山ほど入れてましたね？"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "橋下区の安食堂で覚えた味だ。体が温まるし、腹持ちがいい。……今度、お前にも作ってやろうか。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "surprised",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "本当ですか？ ぜひ！ でも胃に優しい分量にしてくださいね？ 辛すぎるとお腹を壊しますから。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "分かった、胡椒は控えめにしておく。その代わり、焼き立ての黒パンは二人分確保してこい。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "smile",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "喜んで！ そうだ、昔よく行っていた白橋のたもとのパン屋、今も元気に開いていますかね。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "この前の休日に通ったが、相変わらず朝早くから行列だった。変わっていない場所があるのはいいな。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "smile",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "本当ですね。……これからも、たまにはこうやって橋下区の話をして息抜きしましょうね、レン。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "ああ。また薄荷茶を頼む、エミール。"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "id": "support_emile_ren_a",
+  "title": "支援A：エミール × レン『震える手と、何度でも縫う針』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "old_station_camp",
+      "bgm": "camp_night_quiet",
+      "text": "旧駅舎の隠れ野営地・夜。血の染みた革エプロン姿のエミールが、レンの左腕の裂傷を丁寧に縫っていた。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "serious",
+      "bg": "old_station_camp",
+      "bgm": "camp_night_quiet",
+      "text": "……はい、あと二針です。少し滲みますから、我慢してくださいね、レン。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "old_station_camp",
+      "bgm": "camp_night_quiet",
+      "text": "ああ。……すまないな、エミール。お前の白衣、また俺の血で汚してしまった。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "bitter",
+      "bg": "old_station_camp",
+      "bgm": "camp_night_quiet",
+      "text": "気になさらないで。ルヴェンが落ちたあの春の日から、もう真っ白な白衣なんて残っていませんから。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "bitter",
+      "bg": "old_station_camp",
+      "bgm": "camp_night_quiet",
+      "text": "……あれからずっと、お前は俺の隣にいてくれたな。白橋が燃えた日も、市民を逃がした夜も。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "calm",
+      "bg": "old_station_camp",
+      "bgm": "camp_night_quiet",
+      "text": "はい。橋下区のパン屋が焼けてしまったのを見たときは、僕もさすがに泣いてしまいましたけれど。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "troubled",
+      "bg": "old_station_camp",
+      "bgm": "camp_night_quiet",
+      "text": "なあ、エミール。……俺は五年で変わっただろうか。かつての仲間と刃を交えるたびに、分からなくなる。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "bitter",
+      "bg": "old_station_camp",
+      "bgm": "camp_night_quiet",
+      "text": "決断を速くすればするほど、冷たい人間になっていく気がする。お前が知っていたレンのままか？"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "old_station_camp",
+      "bgm": "reunion_warmth",
+      "text": "エミールは糸を結び終えると、包帯を巻く手を一瞬だけ止め、レンの目を真っ直ぐ見つめた。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "serious",
+      "bg": "old_station_camp",
+      "bgm": "reunion_warmth",
+      "text": "変わりましたよ。顔つきも鋭くなったし、昔よりずっと重いものを一人で背負うようになりました。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "smile",
+      "bg": "old_station_camp",
+      "bgm": "reunion_warmth",
+      "text": "でも、仲間の名前を呼ぶ声の温度は、橋下区で孤児院の子を庇っていた頃と何も変わっていません。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "surprised",
+      "bg": "old_station_camp",
+      "bgm": "reunion_warmth",
+      "text": "……エミール。お前にそう言われると、嘘みたいに肩の力が抜けるな。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "bitter",
+      "bg": "old_station_camp",
+      "bgm": "reunion_warmth",
+      "text": "本当のことです。……正直、僕もこの五年で多くの死を看取って、手が震える日があります。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "resolve",
+      "bg": "old_station_camp",
+      "bgm": "reunion_warmth",
+      "text": "けれど、手が震えていても、針は通せます。レン、君が生きている限り、僕は何度でも傷を縫うよ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "old_station_camp",
+      "bgm": "reunion_warmth",
+      "text": "……ありがとう、エミール。お前が後ろで針を構えているなら、俺も途中で倒れるわけにはいかないな。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "smile",
+      "bg": "old_station_camp",
+      "bgm": "reunion_warmth",
+      "text": "ええ、絶対に生きて帰ってきてください。……そして戦争が終わったら、ルヴェンへ帰りましょう。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "old_station_camp",
+      "bgm": "reunion_warmth",
+      "text": "ああ。救護院を立て直して、白橋のたもとに新しいパン屋ができるのを一緒に見届けよう。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "laugh",
+      "bg": "old_station_camp",
+      "bgm": "reunion_warmth",
+      "text": "そのときは、あの胡椒控えめの安スープも作ってくださいね。約束ですよ、レン。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "old_station_camp",
+      "bgm": "reunion_warmth",
+      "text": "約束だ。鍋いっぱいに作ってやる。……だから、お前も最後まで俺の隣にいてくれ。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "resolve",
+      "bg": "old_station_camp",
+      "bgm": "reunion_warmth",
+      "text": "もちろんです。最後まで、一番近くで君の背中を支えます。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "old_station_camp",
+      "bgm": "reunion_warmth",
+      "text": "包帯を結び終えたエミールの手は、もう震えていなかった。五年を共に歩いた、無二の相棒の夜だった。"
+    }
+  ]
+}
