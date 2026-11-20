@@ -17,7 +17,7 @@ func _ready() -> void:
 	title.add_theme_font_size_override("font_size", 28)
 	vb.add_child(title)
 	var body := Label.new()
-	body.text = "第七混成班・適性査定演習へ向かいます。\n北演習場マップへ進みます。"
+	body.text = "出撃準備（スタブ）\n次のマップ: %s" % GameFlow.current_map_id
 	body.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	vb.add_child(body)
 	var go := Button.new()

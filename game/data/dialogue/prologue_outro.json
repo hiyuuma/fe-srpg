@@ -1,0 +1,21 @@
+{
+  "id": "prologue_outro",
+  "title": "序章 戦闘後（ダミー）",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "text": "【ダミー】演習を終えた第七班。リディア教官の講評と、班の空気の変化。"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "",
+      "text": "悪くない連携だった。だが慢心するな。――解散。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "",
+      "text": "（みんな、怪我なく帰ってこれた。まずはそれで十分だ）"
+    }
+  ]
+}

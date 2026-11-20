@@ -1,0 +1,21 @@
+{
+  "id": "ch1_outro",
+  "title": "第1章締め（ダミー）",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "text": "【ダミー】惜敗を認めたロタールは意味深な言葉を残して去る。"
+    },
+    {
+      "speaker": "lothar",
+      "expression": "",
+      "text": "見事だ。だが、刃に血が乗ったとき、同じように笑っていられるか見ものだな。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "",
+      "text": "勝ったぞ！ 今夜は祝杯だ、全員付き合え！"
+    }
+  ]
+}

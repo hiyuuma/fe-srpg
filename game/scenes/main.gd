@@ -33,7 +33,7 @@ func _on_phase(phase: int) -> void:
 			scr = MapScreen.new()
 		GameFlow.Phase.BASE:
 			scr = BaseCampScreen.new()
-		GameFlow.Phase.NEXT_STUB:
+		GameFlow.Phase.END:
 			scr = NextStubScreen.new()
 		_:
 			scr = TitleScreen.new()

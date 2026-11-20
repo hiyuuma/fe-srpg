@@ -1,0 +1,118 @@
+{
+  "id": "ch8_outro",
+  "title": "第8章『霧の関門、蒼き誓い』戦闘後",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "grey_bridge_fog",
+      "bgm": "wind_river_quiet",
+      "text": "川風とともに霧がわずかに晴れ、激戦の続いたグレイ橋頭堡に静寂が戻った。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "bitter",
+      "bg": "grey_bridge_fog",
+      "bgm": "wind_river_quiet",
+      "text": "……帝国目付も落ちたか。これ以上ここで部下をすり潰すのは、さすがに割に合わないな。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "surprised",
+      "bg": "grey_bridge_fog",
+      "bgm": "wind_river_quiet",
+      "text": "ニクラス！ 剣を収めたのか……！？ なら、今すぐこっちへ来い！ 一緒に戦おう！"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "troubled",
+      "bg": "grey_bridge_fog",
+      "bgm": "wind_river_quiet",
+      "text": "馬鹿、まだ早すぎる。今俺が寝返ったと伝われば、ホルン村の妹に報復が向かう。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "grey_bridge_fog",
+      "bgm": "wind_river_quiet",
+      "text": "戦線崩壊による撤退――そう装って部隊ごと引くつもりか、ニクラス。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "calm",
+      "bg": "grey_bridge_fog",
+      "bgm": "wind_river_quiet",
+      "text": "話が早くて助かるよ、仮指揮官。目付が死んだ以上、報告書は俺の好きに書けるからな。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "troubled",
+      "bg": "grey_bridge_fog",
+      "bgm": "wind_river_quiet",
+      "text": "待てよ、ニクラス！ それでまた離れ離れかよ……お前、本当に大丈夫なんだろうな？"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "smile",
+      "bg": "grey_bridge_fog",
+      "bgm": "wind_river_quiet",
+      "text": "心配するな。次はホルン村の空の下で会おう。……それまで死ぬなよ、赤馬鹿。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "grey_bridge_fog",
+      "bgm": "wind_river_quiet",
+      "text": "ニクラスは降伏騎士隊を率いて東岸へと退き、やがて深い霧の向こうに姿を消した。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "bitter",
+      "bg": "grey_bridge_fog",
+      "bgm": "wind_river_quiet",
+      "text": "……ちくしょう。あいつ、昔と変わらず一人で全部背負い込みやがって。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "calm",
+      "bg": "grey_bridge_fog",
+      "bgm": "wind_river_quiet",
+      "text": "でも、誰も命を落とさずに済みました。ニクラスさんも、きっと僕たちを信じて退いたんです。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "grey_bridge_fog",
+      "bgm": "wind_river_quiet",
+      "text": "ああ。撤退するとき、あいつは確かに笑っていた。……昔、食堂でツケを数えてた時みたいに。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "resolve",
+      "bg": "grey_bridge_fog",
+      "bgm": "wind_river_quiet",
+      "text": "決めたぜ、レン。ホルン村の妹さんを助け出して、あいつを絶対に俺たちの隣へ連れ戻す！"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "grey_bridge_fog",
+      "bgm": "wind_river_quiet",
+      "text": "約束したはずだ。五年後の春、また白橋で会うと。……こんな形で終わらせはしない。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "resolve",
+      "bg": "grey_bridge_fog",
+      "bgm": "wind_river_quiet",
+      "text": "行きましょう、レン。ソレンティア本隊と合流して、散り散りになった仲間を探し出すために。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "grey_bridge_fog",
+      "bgm": "wind_river_quiet",
+      "text": "霧の向こうに小さく残った約束を胸に、白橋隊は再び戦乱の大地へ足を踏み出した。"
+    }
+  ]
+}

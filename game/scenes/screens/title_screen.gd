@@ -26,6 +26,11 @@ func _ready() -> void:
 	start.text = "はじめから（序章）"
 	start.pressed.connect(func(): GameFlow.begin_new_game())
 	center.add_child(start)
+	var cont := Button.new()
+	cont.text = "つづきから（章区切りセーブ）"
+	cont.disabled = not GameFlow.has_continue()
+	cont.pressed.connect(func(): GameFlow.continue_game())
+	center.add_child(cont)
 	var settings := Button.new()
 	settings.text = "設定（ロスト／巻き戻し）"
 	settings.pressed.connect(_open_settings)

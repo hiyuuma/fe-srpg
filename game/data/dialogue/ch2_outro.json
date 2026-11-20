@@ -1,0 +1,132 @@
+{
+  "id": "ch2_outro",
+  "title": "第2章『刻印なき刃』戦闘後",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "east_highway_bridge",
+      "bgm": "aftermath_heavy",
+      "text": "倒れた襲撃隊長は『白嶺の契約はもう動き出している』と掠れた声で呟き、息絶えた。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "east_highway_bridge",
+      "bgm": "aftermath_heavy",
+      "text": "特使団の馬車は無事に守られた。だが霧の橋の上には、初めて嗅ぐ鉄と血の匂いが残る。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "troubled",
+      "bg": "east_highway_bridge",
+      "bgm": "aftermath_heavy",
+      "text": "……すみません、レン。布で拭いても、指の震えが止まらなくて……"
+    },
+    {
+      "speaker": "killian",
+      "expression": "stern",
+      "bg": "east_highway_bridge",
+      "bgm": "aftermath_heavy",
+      "text": "仕事と割り切れ、エミール。そうしないと壊れるぞ。……俺も昔、それで痛い目を見た。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "troubled",
+      "bg": "east_highway_bridge",
+      "bgm": "aftermath_heavy",
+      "text": "……俺は騎士になるつもりだったのに、実際に人を斬ったら足がすくみやがった。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "serious",
+      "bg": "east_highway_bridge",
+      "bgm": "aftermath_heavy",
+      "text": "それが外の世界だ、お坊ちゃん。……だが、こいつらはダリオンの傭兵じゃねぇ。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "serious",
+      "bg": "east_highway_bridge",
+      "bgm": "aftermath_heavy",
+      "text": "ほら、これを見なよ。隊長の剣、制式軍用の刻印がやすりで削り落とされてる。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "troubled",
+      "bg": "east_highway_bridge",
+      "bgm": "aftermath_heavy",
+      "text": "懐からこれも出たよ。妙な符丁が刻まれた金属札――ただの山賊が持つ代物じゃないね。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "surprised",
+      "bg": "east_highway_bridge",
+      "bgm": "aftermath_heavy",
+      "text": "待ってください、その記号！ メルカ商業共和国の商務暗号と、別の国の符丁が混ざっています！"
+    },
+    {
+      "speaker": "severina",
+      "expression": "surprised",
+      "bg": "east_highway_bridge",
+      "bgm": "aftermath_heavy",
+      "text": "（……この剣の焼き入れと削り跡、帝国の軍工廠の鍛造癖に似ている……まさか）"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "east_highway_bridge",
+      "bgm": "aftermath_heavy",
+      "text": "セヴェリーナ、何か気づいたのか？ 顔色が悪いぞ。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "stern",
+      "bg": "east_highway_bridge",
+      "bgm": "aftermath_heavy",
+      "text": "……いや、確証のない推測は口にしない。証拠品は教官に預けるべきだ。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "angry",
+      "bg": "east_highway_bridge",
+      "bgm": "aftermath_heavy",
+      "text": "ハルシアの特使を狙い、白嶺鉱床の名を口にしたのだ。誰かが条約改定を潰そうとしている！"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "serious",
+      "bg": "east_highway_bridge",
+      "bgm": "aftermath_heavy",
+      "text": "全員、よく持ちこたえた。刻印なき武具と暗号符は私が預かる。今は学園へ戻るぞ。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "serious",
+      "bg": "academy_courtyard",
+      "bgm": "aftermath_heavy",
+      "text": "……なあレン。あんた、もし将来俺たちが別々の国で剣を向け合ったら、どうするつもりだ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "academy_courtyard",
+      "bgm": "aftermath_heavy",
+      "text": "そうならないために、今ここで隣に立ってるんだろ。……誰一人、敵にはさせない。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "bitter",
+      "bg": "academy_courtyard",
+      "bgm": "aftermath_heavy",
+      "text": "……へっ、相変わらず眩しい理想だな。そう言い切れるうちは、まだ俺たちも学生か。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "aftermath_heavy",
+      "text": "夕暮れの中庭に長い影が伸びる。初実戦の重みは、十名の胸に静かな波紋を残した。"
+    }
+  ]
+}

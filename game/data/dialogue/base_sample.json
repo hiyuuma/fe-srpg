@@ -1,0 +1,174 @@
+{
+  "id": "base_sample",
+  "title": "拠点会話サンプル（レン×ディルク／レン×セヴェリーナ）",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "【拠点会話①：レン×ディルク（支援C相当・日常寄り）】早朝の北演習場。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "grin",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "おう、レン！ 早起きだな。ちょうど槍の相手が欲しかったんだ、一本付き合ってくれよ！"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "構わないけど、また朝食前に汗だくになってニクラスに呆れられるぞ。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "laugh",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "いいんだよ、あいつはほっといても小言を言うんだから！ ほら、行くぜ！"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "木剣と模擬槍が乾いた音を立てて交錯し、二人は息を切らして芝生に腰を下ろした。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "troubled",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "……はぁ、すげぇなレン。平民出身って聞いたけど、その踏み込みの速さはどこで覚えたんだ？"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "橋下区で育ったからね。動きの癖を見抜けないと、喧嘩でも仕事でも食い負けるんだ。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "bitter",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "そっか……俺なんか優秀な兄貴と比べられてばかりでさ。家名じゃなく自分の槍で認められたいんだ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "さっきの突き、腕が痺れたぞ。お前の槍は、もう十分お前自身の武器だ。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "grin",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "っ、真顔でそういうこと言うなよ、照れるだろ！ ……よし、腹減ったな。食堂行くぜ！"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "ああ。焼き立てのパンがなくなる前に急ごう。今日はお前の奢りじゃなくていいからな。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "laugh",
+      "bg": "academy_training_ground",
+      "bgm": "academy_daily",
+      "text": "ハハッ、それニクラスにも言われた！ 競争だレン、先に着いた方がスープ大盛りな！"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "【拠点会話②：レン×セヴェリーナ（支援C相当・衝突寄り）】昼下がりの士官学校・食堂。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "surprised",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "……レンか。今、平民街の屋台の串焼きとやらを味見していたところだ。妙な目で見るな。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "別に笑ってないよ。安スープに香辛料を少し足すと美味いんだ、試してみるか？"
+    },
+    {
+      "speaker": "severina",
+      "expression": "shy",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "べ、別に感動などしていない。……市民の栄養価と物価の確認だ。誤解するな。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_dining",
+      "bgm": "academy_warm",
+      "text": "真面目だな、あんたは。たまには皇女の看板を下ろして飯を食ったって誰も文句は言わない。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "stern",
+      "bg": "academy_dining",
+      "bgm": "rival_tension",
+      "text": "……気楽なことを言う。お前は国を背負ったことがないから、そんな甘い言葉が出るのだ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "academy_dining",
+      "bgm": "rival_tension",
+      "text": "甘い、か。たしかに俺に背負う国はない。だが、目の前の仲間を雑に扱う気もない。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "stern",
+      "bg": "academy_dining",
+      "bgm": "rival_tension",
+      "text": "戦場で情に流されれば、背後で待つ百万の民が飢え死にする。指揮官に必要なのは冷徹な計算だ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "academy_dining",
+      "bgm": "rival_tension",
+      "text": "計算だけで人は動かない。背中を預ける相手の顔も知らずに、本当に国を守れるのか？"
+    },
+    {
+      "speaker": "severina",
+      "expression": "troubled",
+      "bg": "academy_dining",
+      "bgm": "rival_tension",
+      "text": "…………お前は、帝国の皇女に向かってよくそこまで真っ直ぐ言い返せるな。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_dining",
+      "bgm": "academy_daily",
+      "text": "今は同じ第七班の同級生だからな。ほら、スープが冷めるぞ、セヴェリーナ。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "calm",
+      "bg": "academy_dining",
+      "bgm": "academy_daily",
+      "text": "……ふん、本当に妙な男だ。だが、その減らず口を叩けるうちは、お前のやり方も見ておいてやろう。"
+    }
+  ]
+}

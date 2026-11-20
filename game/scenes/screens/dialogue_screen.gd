@@ -17,7 +17,13 @@ var backlog_win: Window
 
 func _ready() -> void:
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-	player = DialoguePlayer.load_file("res://data/dialogue/prologue_intro.json")
+	var path := GameFlow.dialogue_path(GameFlow.current_dialogue_id)
+	if FileAccess.file_exists(path):
+		player = DialoguePlayer.load_file(path)
+	else:
+		# 会話 JSON 未着でも進行だけは止めない（ダミー差し替え前提）
+		player = DialoguePlayer.new()
+		player.load_string('{"id":"missing","scenes":[{"speaker":"narrator","text":"（%s：会話データ未着）"}]}' % GameFlow.current_dialogue_id)
 	_build_ui()
 	_advance()
 

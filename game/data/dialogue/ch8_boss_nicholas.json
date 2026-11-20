@@ -1,0 +1,90 @@
+{
+  "id": "ch8_boss_nicholas",
+  "title": "第8章『霧の関門、蒼き誓い』敵将ニクラス会話",
+  "scenes": [
+    {
+      "speaker": "nicholas",
+      "expression": "bitter",
+      "bg": "grey_bridge_fog",
+      "bgm": "boss_nicholas",
+      "text": "久しぶりだな、レン。五年前の『また橋で会おう』って約束、こんな鉄橋で果たすとはな。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "grey_bridge_fog",
+      "bgm": "boss_nicholas",
+      "text": "剣を引いてくれ、ニクラス。お前と殺し合うために、俺はここまで生き延びたわけじゃない。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "cold",
+      "bg": "grey_bridge_fog",
+      "bgm": "boss_nicholas",
+      "text": "お前らしい甘さだ。だが、誇りを捨ててでも守りたい命が俺の後ろにはあるんだよ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "grey_bridge_fog",
+      "bgm": "boss_nicholas",
+      "text": "覚えているぞ。学園の夜、お前が落とした妹さんへの手紙のことも、あの時の言葉も。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "surprised",
+      "bg": "grey_bridge_fog",
+      "bgm": "boss_nicholas",
+      "text": "……ちっ、まだ覚えてやがったのか。『国同士が戦ったら、俺は迷わず家族を選ぶ』ってやつか。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "grey_bridge_fog",
+      "bgm": "boss_nicholas",
+      "text": "家族を捨てろとは言わない。ホルン村と妹さんは、俺たち白橋隊が必ず救い出してみせる。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "bitter",
+      "bg": "grey_bridge_fog",
+      "bgm": "boss_nicholas",
+      "text": "綺麗な計算書だな。……だが、帝国目付が見ている前で矛を収めれば、明日には村が焼かれる。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "stern",
+      "bg": "grey_bridge_fog",
+      "bgm": "boss_nicholas",
+      "text": "今の俺は裏切り者の隊長だ。口先だけで剣を降ろせるほど、戦場は優しくない。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "grey_bridge_fog",
+      "bgm": "boss_nicholas",
+      "text": "なら証明してみせる。帝国目付の目を断ち、お前が剣を引ける条件をこの場で作る。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "troubled",
+      "bg": "grey_bridge_fog",
+      "bgm": "boss_nicholas",
+      "text": "……本気で俺の計算を覆すつもりか。学園の頃よりよほど頑固になったな、仮指揮官。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "stern",
+      "bg": "grey_bridge_fog",
+      "bgm": "boss_nicholas",
+      "text": "いいだろう。あの夜の話をまだ本気で信じるなら、まず目付を黙らせてみせろ。話はそれからだ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "grey_bridge_fog",
+      "bgm": "boss_nicholas",
+      "text": "約束する。――お前をここで死なせはしない、ニクラス。"
+    }
+  ]
+}

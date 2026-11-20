@@ -1,4 +1,5 @@
 extends Control
+## S03: slice-complete screen (end of the vertical slice script).
 
 func _ready() -> void:
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
@@ -10,10 +11,10 @@ func _ready() -> void:
 	vb.offset_bottom = 80
 	add_child(vb)
 	var lbl := Label.new()
-	lbl.text = "第1章（スタブ）\nスライスではタイトルへ戻ります。"
+	lbl.text = "バーティカルスライス完了\n序章〜第2章＋第8章モデルを走破しました。"
 	lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	vb.add_child(lbl)
 	var btn := Button.new()
 	btn.text = "タイトルへ"
-	btn.pressed.connect(func(): GameFlow.on_next_stub_continue())
+	btn.pressed.connect(func(): GameFlow.on_end_continue())
 	vb.add_child(btn)

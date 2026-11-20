@@ -14,31 +14,132 @@
       "expression": "stern",
       "bg": "academy_courtyard",
       "bgm": "academy_daily",
-      "text": "……特待生、と言ったな。ルヴェンの平民がどれほどのものか、まずは背後を預けられるかどうかで見極めさせてもらう。"
+      "text": "……特待生、と言ったな。ルヴェンの平民がどれほどのものか、まずは見極めさせてもらう。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "値踏みするなら好きにしてくれ。ただ、名前くらいは先に名乗るのが筋じゃないか。"
     },
     {
       "speaker": "goran",
       "expression": "grin",
       "bg": "academy_courtyard",
-      "text": "へっ、帝国の姫さんがずいぶんご立派な口上だな。こっちは貴族様のお守りをするつもりはねぇよ。"
+      "bgm": "academy_daily",
+      "text": "へっ、帝国の姫さんがご立派な口上だな。こっちは貴族様のお守りをするつもりはねぇよ。"
     },
     {
       "speaker": "dirk",
       "expression": "angry",
       "bg": "academy_courtyard",
+      "bgm": "academy_daily",
       "text": "おい、口を慎め！ 相手はカレヴの――"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "やめとけ、ディルク。入学初日から大乱闘じゃ、どうせ連帯責任で減点されるのがオチだ。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "grin",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "へぇ、噂どおりの寄せ集めじゃん。多国籍の実験班って聞いてたけど、退屈はしなさそうだね。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "smirk",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "喧嘩なら外でやってくれよ。授業料の元を取る前に怪我しちゃ、俺の計算が割に合わん。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "あ、すみません！ 導晶石の配列メモを落として……あの、こちらが第七班ですよね？"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "stern",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "騒がしいな。ハルシアの高地なら、そんな言い争いは強風が一瞬で吹き飛ばしてくれるものを。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "troubled",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "みなさん、落ち着いてください。怪我人が出たら、さっそく僕の出番になってしまいますよ。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "drill_theme",
+      "text": "五国から集められた十名が揃った第七班。そこへ硬い靴音が響き、場の空気が凍りつく。"
     },
     {
       "speaker": "lydia",
       "expression": "calm",
       "bg": "academy_courtyard",
       "bgm": "drill_theme",
-      "text": "そこまでだ、第七班。ここでは爵位も国境も校門の外に置いてこい。……特待生レン、お前がこの班の仮指揮官だ。全員を動かして、私から一本取ってみせろ。"
+      "text": "そこまでだ、第七班。ここでは爵位も国境も校門の外に置いてこい。"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "stern",
+      "bg": "academy_training_ground",
+      "bgm": "drill_theme",
+      "text": "言い争いは北演習場でやれ。模擬刃で構わん、三十分以内に私の旗を奪ってみせろ。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "surprised",
+      "bg": "academy_training_ground",
+      "bgm": "drill_theme",
+      "text": "教官、いきなり模擬戦ですか。まだ班の指揮系統すら決まっておりません。"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "calm",
+      "bg": "academy_training_ground",
+      "bgm": "drill_theme",
+      "text": "特待生レン、お前がこの班の仮指揮官だ。全員を動かして、私から一本取ってみせろ。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "grin",
+      "bg": "academy_training_ground",
+      "bgm": "drill_theme",
+      "text": "いきなりレンが指揮官か！ まあ悪くねぇぜ。細かいことは任せた、一番槍は俺が行く！"
+    },
+    {
+      "speaker": "goran",
+      "expression": "smirk",
+      "bg": "academy_training_ground",
+      "bgm": "drill_theme",
+      "text": "チッ、平民に指図されるのも癪だが……教官の鼻を明かせるなら乗ってやるよ。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "stern",
+      "bg": "academy_training_ground",
+      "bgm": "drill_theme",
+      "text": "よいだろう。背後を預けるに足る手腕かどうか、この場で測らせてもらう。"
     },
     {
       "speaker": "ren",
       "expression": "resolve",
-      "bg": "academy_courtyard",
+      "bg": "academy_training_ground",
+      "bgm": "drill_theme",
       "text": "了解しました、教官。――みんな、一度だけ俺の合図に合わせてくれ。"
     }
   ]

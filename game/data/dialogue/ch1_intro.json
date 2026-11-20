@@ -1,0 +1,21 @@
+{
+  "id": "ch1_intro",
+  "title": "第1章導入（ダミー）",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "text": "【ダミー】大陸暦842年5月。月例対抗戦、相手はロタール率いる第一特進班。"
+    },
+    {
+      "speaker": "lothar",
+      "expression": "",
+      "text": "皇女殿下がこのような雑多な混成班に置かれるのは帝国の損失だ。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "",
+      "text": "……行くぞ、第七班。班の誇りを見せつけてやる。"
+    }
+  ]
+}

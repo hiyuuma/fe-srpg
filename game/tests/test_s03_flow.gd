@@ -1,0 +1,96 @@
+extends TestBase
+## S03: GameFlow slice script — real chapter progression, timeskip,
+## chapter-boundary save / continue.
+
+const GameFlowScript = preload("res://src/ui/game_flow.gd")
+
+var gf: Node
+var phases: Array = []
+
+func mkflow() -> Node:
+	var f: Node = GameFlowScript.new()
+	f.phase_changed.connect(func(p): phases.append(p))
+	f._ready()
+	phases.clear()  # drop the initial TITLE emit
+	return f
+
+func drive_to_end(units_per_map: Array = []) -> void:
+	var guard := 0
+	while guard < 64:
+		guard += 1
+		var p: int = phases.back() if not phases.is_empty() else -1
+		match p:
+			GameFlowScript.Phase.DIALOGUE: gf.on_dialogue_finished()
+			GameFlowScript.Phase.PREP: gf.on_prep_finished()
+			GameFlowScript.Phase.MAP: gf.on_map_victory(units_per_map)
+			GameFlowScript.Phase.BASE: gf.on_base_finished()
+			GameFlowScript.Phase.END: return
+			_: return
+
+func run() -> void:
+	var Ph := GameFlowScript.Phase
+
+	# --- full slice walk ---
+	gf = mkflow()
+	phases = []
+	gf.begin_new_game()
+	drive_to_end()
+	var want := [
+		Ph.DIALOGUE, Ph.PREP, Ph.MAP, Ph.DIALOGUE, Ph.BASE,      # prologue + first base
+		Ph.DIALOGUE, Ph.PREP, Ph.MAP, Ph.DIALOGUE, Ph.BASE,      # ch1 + academy base
+		Ph.DIALOGUE, Ph.PREP, Ph.MAP, Ph.DIALOGUE, Ph.BASE,      # ch2 + academy base
+		Ph.DIALOGUE, Ph.BASE, Ph.PREP, Ph.MAP, Ph.DIALOGUE,      # ch8 intro + field camp + map + outro
+		Ph.END,
+	]
+	eq(phases.size(), want.size(), "phase count through slice")
+	for i in mini(phases.size(), want.size()):
+		eq(phases[i], want[i], "phase[%d]" % i)
+	eq(gf.game_phase, "war", "war phase after timeskip")
+	eq(gf.step_index, GameFlowScript.SLICE_SCRIPT.size(), "script consumed")
+
+	# dialogue / map ids track the script
+	gf = mkflow()
+	phases = []
+	gf.begin_new_game()
+	eq(gf.current_dialogue_id, "prologue_intro", "first dialogue id")
+	gf.on_dialogue_finished()
+	eq(gf.current_map_id, "prologue_training", "first map id")
+	gf.on_prep_finished()
+	gf.on_map_victory([])
+	eq(gf.current_dialogue_id, "prologue_outro", "outro dialogue id")
+	gf.on_dialogue_finished()
+	eq(gf.current_base_kind, "first", "first base AP kind")
+
+	# --- roster persists & timeskip converts academy -> war ---
+	gf = mkflow()
+	phases = []
+	var ren := Unit.new()
+	ren.id = "ren"; ren.faction = "player"; ren.class_id = "cadet"
+	ren.level = 5; ren.weapon_id = "iron_sword"; ren.stats = {"hp": 20}
+	gf.begin_new_game()
+	# capture ren at the prologue victory, then walk the rest with no captures
+	gf.on_dialogue_finished()
+	gf.on_prep_finished()
+	gf.on_map_victory([ren])
+	drive_to_end([])
+	var wr: Unit = gf.roster.get("ren")
+	ok(wr != null, "ren survives in roster")
+	eq(wr.class_id, "officer_sword", "timeskip swaps class")
+	eq(wr.level, 10, "timeskip level +5")
+
+	# --- chapter-boundary save + continue ---
+	gf = mkflow()
+	phases = []
+	gf.begin_new_game()           # -> DIALOGUE prologue_intro (boundary save)
+	ok(gf.has_continue(), "boundary save written")
+	var saved_step: int = gf.step_index
+	var gf2 := mkflow()
+	ok(gf2.continue_game(), "continue_game loads save")
+	eq(gf2.step_index, saved_step, "continue resumes same step")
+	eq(phases.back(), Ph.DIALOGUE, "continue lands on dialogue phase")
+	eq(gf2.current_dialogue_id, "prologue_intro", "continue same dialogue")
+
+	# missing save -> false
+	DirAccess.remove_absolute(GameFlowScript.SAVE_PATH)
+	var gf3 := mkflow()
+	ok(not gf3.continue_game(), "no save -> continue false")

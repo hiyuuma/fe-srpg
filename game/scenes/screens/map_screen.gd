@@ -2,6 +2,7 @@ extends Control
 ## U02–U04, U07: tactical map + battle flow UI.
 
 const MapLoader = preload("res://src/ui/map_loader.gd")
+const MapRules = preload("res://src/core/map_rules.gd")
 const CombatResolve = preload("res://src/ui/combat_resolve.gd")
 const Combat = preload("res://src/core/combat.gd")
 const EnemyAI = preload("res://src/core/enemy_ai.gd")
@@ -27,18 +28,41 @@ var board: Control
 var hud: Label
 var forecast_panel: PanelContainer
 var result_panel: PanelContainer
+var turn_count: int = 0
+var battle_over: bool = false
 
 func _ready() -> void:
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	rng.randomize()
-	var loaded := MapLoader.load_map(GameFlow.db, "res://data/maps/prologue_training.json")
+	var loaded := MapLoader.load_map(GameFlow.db, GameFlow.map_path(GameFlow.current_map_id))
 	map_data = loaded["meta"]
 	grid = loaded["grid"]
 	units = MapLoader.spawn_units(GameFlow.db, map_data)
+	_apply_roster()
+	_apply_init_supports()
 	cbt = Combat.new(GameFlow.db)
 	ai = EnemyAI.new(GameFlow.db)
 	_build_ui()
 	_begin_player_turn()
+
+## Keep levels/exp/stats gained in earlier chapters (roster survives via GameFlow).
+func _apply_roster() -> void:
+	for u in units:
+		if u.faction != "player" or not GameFlow.roster.has(u.id):
+			continue
+		var r: Unit = GameFlow.roster[u.id]
+		u.stats = r.stats.duplicate()
+		u.hp = mini(u.stats.get("hp", 1), maxi(r.hp, 1))
+		u.level = r.level
+		u.exp = r.exp
+		u.class_id = r.class_id
+		u.weapon_id = r.weapon_id
+		u.flyer = r.flyer
+
+## Slice hook (S04): ch8 seeds the persuade-pair support at B equivalent.
+func _apply_init_supports() -> void:
+	for k in map_data.get("init_supports", {}):
+		GameFlow.support.points[k] = int(map_data["init_supports"][k])
 
 func _build_ui() -> void:
 	var top := HBoxContainer.new()
@@ -114,9 +138,11 @@ func _make_result_panel() -> PanelContainer:
 
 func _begin_player_turn() -> void:
 	turn_side = "player"
+	turn_count += 1
 	for u in units:
 		if u.faction == "player" and u.is_alive():
 			u.acted = false
+	_spawn_reinforcements()
 	GameFlow.store_turn_snapshot(units, {"turn_side": turn_side})
 	mode = ActionMode.SELECT
 	selected = null
@@ -124,6 +150,16 @@ func _begin_player_turn() -> void:
 	path_preview = []
 	_refresh_board()
 	_update_hud()
+
+func _spawn_reinforcements() -> void:
+	for wave in map_data.get("reinforcements", []):
+		if int(wave.get("turn", -1)) != turn_count:
+			continue
+		for sp in wave.get("spawns", []):
+			var u: Unit = MapLoader._spawn_one(GameFlow.db, sp, "enemy")
+			u.is_boss = sp.get("boss", false)
+			units.append(u)
+		hud.text = "敵増援出現！"
 
 func _update_hud() -> void:
 	hud.text = "%s | フェーズ: %s | 巻き戻し残: %d" % [
@@ -281,6 +317,8 @@ func _check_deaths() -> void:
 		if u.hp <= 0:
 			u.alive = false
 			u.hp = 0
+		if not u.is_alive() and u.flag_on_death != "":
+			GameFlow.flags[u.flag_on_death] = true
 		if not u.is_alive() and u.faction == "player":
 			var sig := GameFlow.handle_unit_death(u)
 			if sig == "lost":
@@ -289,16 +327,23 @@ func _check_deaths() -> void:
 				hud.text = "撤退（カジュアル）"
 
 func _check_victory() -> bool:
-	var enemies := false
-	for u in units:
-		if u.faction == "enemy" and u.is_alive():
-			enemies = true
-			break
-	if not enemies:
-		hud.text = "演習クリア！ 拠点へ"
-		GameFlow.store_turn_snapshot(units)
-		get_tree().create_timer(0.8).timeout.connect(func(): GameFlow.on_map_victory())
+	if battle_over:
 		return true
+	match MapRules.evaluate(map_data, units):
+		"victory":
+			battle_over = true
+			hud.text = "クリア！ 拠点へ"
+			GameFlow.store_turn_snapshot(units)
+			get_tree().create_timer(0.8).timeout.connect(func(): GameFlow.on_map_victory(units))
+			return true
+		"defeat":
+			battle_over = true
+			hud.text = "敗北……"
+			var body: Label = result_panel.get_child(0).get_meta("body")
+			body.text = "敗北。タイトルへ戻ります。"
+			result_panel.visible = true
+			get_tree().create_timer(1.5).timeout.connect(func(): GameFlow._change(GameFlow.Phase.TITLE))
+			return true
 	return false
 
 func _open_status() -> void:

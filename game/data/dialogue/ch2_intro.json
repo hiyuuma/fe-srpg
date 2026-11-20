@@ -1,0 +1,21 @@
+{
+  "id": "ch2_intro",
+  "title": "第2章導入（ダミー）",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "text": "【ダミー】大陸暦842年7月。校外行軍演習の最中、渓谷から煙と悲鳴が上がる。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "",
+      "text": "ハルシア高地連邦の特使馬車が襲われている！"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "",
+      "text": "これは演習ではない。殺される前に止めろ。"
+    }
+  ]
+}

@@ -1,10 +1,39 @@
 extends Node
-## U01: Chapter flow coordinator — title → dialogue → prep → map → base → next stub.
+## S03: Chapter flow coordinator — drives the vertical slice script:
+## title → prologue(dlg→map→dlg) → base → ch1 → base → ch2 → base
+##       → timeskip → ch8 model(base→map→dlg) → slice-complete screen.
 ## Holds shared session state for UI layers; does not mutate Phase-2 logic classes.
 
-enum Phase { TITLE, DIALOGUE, PREP, MAP, BASE, NEXT_STUB }
+enum Phase { TITLE, DIALOGUE, PREP, MAP, BASE, END }
 
 signal phase_changed(phase: Phase)
+
+## Slice script. Each step advances the shared state machine.
+## kinds: dialogue / map / base / timeskip / end
+const SLICE_SCRIPT := [
+	{"kind": "dialogue", "id": "prologue_intro"},
+	{"kind": "map", "id": "prologue_training"},
+	{"kind": "dialogue", "id": "prologue_outro"},
+	{"kind": "base", "ap": "first"},
+	{"kind": "dialogue", "id": "ch1_intro"},
+	{"kind": "map", "id": "ch1"},
+	{"kind": "dialogue", "id": "ch1_outro"},
+	{"kind": "base", "ap": "academy"},
+	{"kind": "dialogue", "id": "ch2_intro"},
+	{"kind": "map", "id": "ch2"},
+	{"kind": "dialogue", "id": "ch2_outro"},
+	{"kind": "base", "ap": "academy"},
+	{"kind": "timeskip"},
+	{"kind": "dialogue", "id": "ch8_intro"},
+	{"kind": "base", "ap": "field_camp"},
+	{"kind": "map", "id": "ch8_model"},
+	{"kind": "dialogue", "id": "ch8_outro"},
+	{"kind": "end"},
+]
+
+const SAVE_PATH := "user://slice_save.json"
+const DIALOGUE_DIR := "res://data/dialogue/"
+const MAP_DIR := "res://data/maps/"
 
 var db: DataDB
 var support: SupportSystem
@@ -18,6 +47,13 @@ var loss_mode: String = "classic"  # classic | casual
 var rewinds_left: int = 3
 var turn_snapshot: Dictionary = {}
 var supports_state: Dictionary = {}
+
+# S03 slice progression state
+var step_index: int = 0
+var current_dialogue_id: String = "prologue_intro"
+var current_map_id: String = "prologue_training"
+var current_base_kind: String = "first"
+var roster: Dictionary = {}        # char_id -> Unit (persistent across maps)
 
 const DialoguePlayer = preload("res://src/core/dialogue.gd")
 const SupportSystem = preload("res://src/core/support.gd")
@@ -38,29 +74,133 @@ func _load_meta_defaults() -> void:
 func _change(p: Phase) -> void:
 	phase_changed.emit(p)
 
+## ----- slice script driver -----
+
+func current_step() -> Dictionary:
+	if step_index < SLICE_SCRIPT.size():
+		return SLICE_SCRIPT[step_index]
+	return {}
+
+func dialogue_path(id: String) -> String:
+	return DIALOGUE_DIR + id + ".json"
+
+func map_path(id: String) -> String:
+	return MAP_DIR + id + ".json"
+
+## Advance one script step; skips non-interactive steps (timeskip).
+func advance() -> void:
+	var guard := 0
+	while step_index < SLICE_SCRIPT.size() and guard < 64:
+		guard += 1
+		var step: Dictionary = SLICE_SCRIPT[step_index]
+		step_index += 1
+		match String(step.get("kind", "")):
+			"dialogue":
+				current_dialogue_id = step["id"]
+				_save_boundary()
+				_change(Phase.DIALOGUE)
+				return
+			"map":
+				current_map_id = step["id"]
+				chapter_id = String(step["id"])
+				_save_boundary()
+				_change(Phase.PREP)
+				return
+			"base":
+				current_base_kind = step.get("ap", "academy")
+				_change(Phase.BASE)
+				return
+			"timeskip":
+				_apply_timeskip()
+				continue
+			"end":
+				_save_boundary()
+				_change(Phase.END)
+				return
+	_change(Phase.END)
+
+func _apply_timeskip() -> void:
+	var state := save_system.make_state(
+		roster_units(), support.to_dict(), chapter_id, game_phase, flags)
+	var war := save_system.timeskip(state)
+	game_phase = "war"
+	roster.clear()
+	for u in SaveSystem.units_from_state(war):
+		roster[u.id] = u
+	support.from_dict(war.get("supports", {}))
+	# resume AFTER the timeskip step (it must not be re-applied on load)
+	_save_boundary(0)
+
+func roster_units() -> Array:
+	var out: Array = []
+	for id in roster:
+		out.append(roster[id])
+	return out
+
+## Persistent roster update after a map ends (player units only).
+func capture_roster(units: Array) -> void:
+	for u in units:
+		if u.faction == "player":
+			roster[u.id] = u
+
+## Chapter-boundary save (F08 shape + slice step index).
+func _save_boundary(back: int = 1) -> void:
+	var state := save_system.make_state(
+		roster_units(), support.to_dict(), chapter_id, game_phase, flags)
+	# resume at the step we just entered (replay its dialogue/map intro)
+	state["step"] = maxi(0, step_index - back)
+	state["loss_mode"] = loss_mode
+	save_system.save(SAVE_PATH, state)
+
+func has_continue() -> bool:
+	return FileAccess.file_exists(SAVE_PATH)
+
 func begin_new_game() -> void:
 	chapter_id = "prologue"
 	game_phase = "academy"
 	flags = {}
 	support = SupportSystem.new(db)
 	supports_state = {}
+	roster = {}
+	step_index = 0
 	_load_meta_defaults()
-	_change(Phase.DIALOGUE)
+	# fresh run starts from a clean save
+	if FileAccess.file_exists(SAVE_PATH):
+		DirAccess.remove_absolute(SAVE_PATH)
+	advance()
+
+func continue_game() -> bool:
+	var state := save_system.load_state(SAVE_PATH)
+	if state.is_empty():
+		return false
+	step_index = int(state.get("step", 0))
+	chapter_id = String(state.get("chapter", "prologue"))
+	game_phase = String(state.get("phase", "academy"))
+	flags = state.get("flags", {})
+	loss_mode = String(state.get("loss_mode", loss_mode))
+	support.from_dict(state.get("supports", {}))
+	roster.clear()
+	for u in SaveSystem.units_from_state(state):
+		roster[u.id] = u
+	advance()
+	return true
+
+## ----- phase callbacks used by the screens -----
 
 func on_dialogue_finished() -> void:
-	_change(Phase.PREP)
+	advance()
 
 func on_prep_finished() -> void:
 	_change(Phase.MAP)
 
-func on_map_victory() -> void:
-	_change(Phase.BASE)
+func on_map_victory(units: Array = []) -> void:
+	capture_roster(units)
+	advance()
 
 func on_base_finished() -> void:
-	_change(Phase.NEXT_STUB)
+	advance()
 
-func on_next_stub_continue() -> void:
-	# Slice: loop back to title for demo; real game would load next chapter.
+func on_end_continue() -> void:
 	_change(Phase.TITLE)
 
 func set_loss_mode(mode: String) -> void:

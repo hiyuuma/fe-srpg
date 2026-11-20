@@ -7,7 +7,7 @@ const PATH := "res://data/dialogue/prologue_intro.json"
 func run() -> void:
 	var d := DialoguePlayer.load_file(PATH)
 	eq(d.data.get("id"), "prologue_intro", "script id loaded")
-	eq(d.scenes.size(), 6, "scene count")
+	ok(d.scenes.size() >= 6, "scene count")
 	ok(not d.is_finished(), "not finished at start")
 	eq(d.current(), {}, "current empty before start")
 
@@ -23,7 +23,7 @@ func run() -> void:
 	# finish all
 	while not d.is_finished():
 		d.next()
-	eq(d.backlog.size(), 6, "full backlog")
+	eq(d.backlog.size(), d.scenes.size(), "full backlog")
 	eq(d.next(), {}, "next at end returns empty")
 
 	# skip stops immediately
