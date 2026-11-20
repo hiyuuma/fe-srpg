@@ -1,13 +1,132 @@
 {
   "id": "ch12_intro",
-  "title": "ch12_intro（ダミー）",
+  "title": "第12章『五年前の証人』導入",
   "scenes": [
     {
       "speaker": "narrator",
       "expression": "",
-      "bg": "field_camp",
-      "bgm": "war_theme",
-      "text": "（ch12_intro：会話データ未着・シナリオレーン納品待ちのダミー）"
+      "bg": "old_station_camp",
+      "bgm": "camp_night_quiet",
+      "text": "ルヴェン郊外、草に埋もれた旧駅舎の隠れ野営地。ゴランは託された短剣と地下地図を懐へしまい直した。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "bitter",
+      "bg": "old_station_camp",
+      "bgm": "camp_night_quiet",
+      "text": "……枯れ谷の岩陰に削った墓標の感触が、まだ指に残ってやがる。ダリオンは俺が立て直すからな、カヤ。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "troubled",
+      "bg": "old_station_camp",
+      "bgm": "camp_night_quiet",
+      "text": "ゴランさん……。カヤさんと話した鍵開けのコツ、覚えています。旧文書庫の扉も、わたしが開けます。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "old_station_camp",
+      "bgm": "camp_night_quiet",
+      "text": "……背負ったものが増えるほど、引き返せなくなる。今夜ここで、五年前の偽旗の証拠を掴み切るぞ。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "old_treaty_archive",
+      "bgm": "archive_infiltration",
+      "text": "白橋隊が急行した旧条約文書庫。厚い石扉と長い回廊の奥から、剣戟の音と鋭い号令が響いていた。"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "stern",
+      "bg": "old_treaty_archive",
+      "bgm": "archive_infiltration",
+      "text": "……くっ、左腕が動かんとはいえ、元老院の犬どもにこの書簡を渡すわけにはいかん！"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "old_treaty_archive",
+      "bgm": "archive_infiltration",
+      "text": "白髪の増えた髪を結い上げ、左袖を留めた旅装のコート姿。五年前、消息を絶ったリディア教官だった。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "surprised",
+      "bg": "old_treaty_archive",
+      "bgm": "archive_infiltration",
+      "text": "リディア教官……！ 本当に生きておられたんですね！ すぐにお傷の手当てを！"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "old_treaty_archive",
+      "bgm": "archive_infiltration",
+      "text": "お待たせしました、教官！ 第七班、今ここへ合流します！"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "surprised",
+      "bg": "old_treaty_archive",
+      "bgm": "archive_infiltration",
+      "text": "レン……！ それにディルク、エミール、ミレイユ、シグリッド、ゴランまで……！"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "smile",
+      "bg": "old_treaty_archive",
+      "bgm": "archive_infiltration",
+      "text": "生き延びていてくれたか、レン。――その面構え、もう仮指揮官などとは呼べんな。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "resolve",
+      "bg": "old_treaty_archive",
+      "bgm": "archive_infiltration",
+      "text": "積もる話は後ですぜ、教官！ まずは包囲してきた元老院の粛清部隊を蹴散らしましょう！"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "stern",
+      "bg": "old_treaty_archive",
+      "bgm": "archive_infiltration",
+      "text": "頼む。奥の書庫に、先帝暗殺を命じた元老院と軍需商会の密約原本がある。奴らが焼き払う前に奪え！"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "serious",
+      "bg": "old_treaty_archive",
+      "bgm": "archive_infiltration",
+      "text": "敵は扉を閉ざして時間稼ぎをしながら、原本へ火を放つつもりだ。急がねば手遅れになるぞ！"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "resolve",
+      "bg": "old_treaty_archive",
+      "bgm": "archive_infiltration",
+      "text": "書庫の鍵と封印はわたしが解きます！ 皆さん、わたしが奥へ辿り着く道を開けてください！"
+    },
+    {
+      "speaker": "goran",
+      "expression": "resolve",
+      "bg": "old_treaty_archive",
+      "bgm": "archive_infiltration",
+      "text": "よし、火をつけられる前に扉ごとぶち抜いてやるぜ！ 教官は下がって見ててくれ！"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "old_treaty_archive",
+      "bgm": "archive_infiltration",
+      "text": "時間制限のある戦いだ。リディア教官を護衛しつつ、奥の書庫から原本を奪取する。――突入！"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "old_treaty_archive",
+      "bgm": "archive_infiltration",
+      "text": "五年ぶりの再会に胸を熱くしながら、白橋隊は真実を焼き消そうとする粛清部隊へ挑んだ。"
     }
   ]
 }
