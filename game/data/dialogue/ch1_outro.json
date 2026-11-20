@@ -42,7 +42,7 @@
       "expression": "troubled",
       "bg": "old_treaty_fort",
       "bgm": "academy_daily",
-      "text": "…………。"
+      "text": "……相変わらず、容赦のない男だ。"
     },
     {
       "speaker": "ren",
@@ -63,7 +63,7 @@
       "expression": "laugh",
       "bg": "old_treaty_fort",
       "bgm": "academy_warm",
-      "text": "そうだぜ！ 学年首席の連中を真正面からひっくり返したんだ、胸を張っていいだろ！"
+      "text": "そうだぜ！ 学年首席の班を真正面から押し切ったんだ、胸を張っていいだろ！"
     },
     {
       "speaker": "goran",
@@ -84,7 +84,7 @@
       "expression": "grin",
       "bg": "old_treaty_fort",
       "bgm": "academy_warm",
-      "text": "補給箱の鍵も全部いただいたし、戦果は満点じゃん。次の演習でも期待してるよ、指揮官さん？"
+      "text": "補給箱の鍵も全部いただいたし、戦果は満点じゃん。次も期待してるよ、仮指揮官さん？"
     },
     {
       "speaker": "killian",
