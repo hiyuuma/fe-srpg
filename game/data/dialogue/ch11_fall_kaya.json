@@ -1,13 +1,97 @@
 {
   "id": "ch11_fall_kaya",
-  "title": "ch11_fall_kaya（ダミー）",
+  "title": "第11章『砂塵の密約』カヤ決別討伐",
   "scenes": [
+    {
+      "speaker": "kaya",
+      "expression": "bitter",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "wind_river_quiet",
+      "text": "……あはは、やっぱりあたしの嘘は、最後まであんたたちには通じなかったね……。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "troubled",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "wind_river_quiet",
+      "text": "ゴラン……この短剣と、ダリオンの地下地図を……持っていってよ。あとのことは、あんたに託すさ……。"
+    },
+    {
+      "speaker": "kaya",
+      "expression": "smile",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "wind_river_quiet",
+      "text": "……ああ、やだな。デカブツのシチュー、大盛りで予約してたのに……食い損ねちゃったね……。"
+    },
     {
       "speaker": "narrator",
       "expression": "",
-      "bg": "field_camp",
-      "bgm": "war_theme",
-      "text": "（ch11_fall_kaya：会話データ未着・シナリオレーン納品待ちのダミー）"
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "wind_river_quiet",
+      "text": "砂塵の中に落ちた短剣と折り畳まれた地下地図を残し、諜報頭領カヤの瞳から静かに光が消えた。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "dry_valley_fort_sandstorm",
+      "bgm": "wind_river_quiet",
+      "text": "頭領を失った辺境の斥候たちは武器を落とし、砂嵐の向こうへと散り散りに姿を消していった。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "darion_rock_camp",
+      "bgm": "wind_river_quiet",
+      "text": "戦いのあと、岩陰の野営地へ戻ったゴランは、一言も発さず小刀で一本の木片を削り続けていた。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "bitter",
+      "bg": "darion_rock_camp",
+      "bgm": "wind_river_quiet",
+      "text": "……馬鹿チビめ。最後くらい、素直に助けてくれって言えばよかっただろが……。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "troubled",
+      "bg": "darion_rock_camp",
+      "bgm": "wind_river_quiet",
+      "text": "短剣も地下地図も、全部俺に押し付けやがって……。シチューの大盛り、いつでも作ってやったのによ。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "troubled",
+      "bg": "darion_rock_camp",
+      "bgm": "wind_river_quiet",
+      "text": "ゴランさん……。カヤさんとは学園で鍵開けと暗号の話ばかりしていました。優しくて頭が良かったのに。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "troubled",
+      "bg": "darion_rock_camp",
+      "bgm": "wind_river_quiet",
+      "text": "……せめて、ダリオンの風が一番よく通る岩の上へ、その墓標を立てましょう。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "bitter",
+      "bg": "darion_rock_camp",
+      "bgm": "wind_river_quiet",
+      "text": "すまない、ゴラン。カヤが命を懸けて守ろうとしたダリオンの明日を、俺たちが必ず繋ぐ。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "resolve",
+      "bg": "darion_rock_camp",
+      "bgm": "wind_river_quiet",
+      "text": "……ああ。短剣と地図は懐に入れた。カヤの分まで、俺がこの手でダリオンを立て直してやるよ。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "darion_rock_camp",
+      "bgm": "wind_river_quiet",
+      "text": "乾いた砂の上に粗削りの墓標が立てられた。ゴランは二度と振り返らず、斧を肩へ担ぎ上げた。"
     }
   ]
 }
