@@ -1,13 +1,125 @@
 {
   "id": "ch14_intro",
-  "title": "ch14_intro（ダミー）",
+  "title": "第14章『偽りの玉座を砕く』導入",
   "scenes": [
     {
       "speaker": "narrator",
       "expression": "",
-      "bg": "field_camp",
-      "bgm": "war_theme",
-      "text": "（ch14_intro：会話データ未着・シナリオレーン納品待ちのダミー）"
+      "bg": "imperial_suburb_camp",
+      "bgm": "camp_night_quiet",
+      "text": "カレヴ帝都郊外の最終野営地。決戦前夜の焚き火の傍らで、レンはロタールの黒鉄の遺剣を拭っていた。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "serious",
+      "bg": "imperial_suburb_camp",
+      "bgm": "camp_night_quiet",
+      "text": "……断崖に結んだ黒竜紋のマント、今も風に吹かれてるんだろうな。あいつ、最後まで真っ直ぐだったぜ。"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "bitter",
+      "bg": "imperial_suburb_camp",
+      "bgm": "camp_night_quiet",
+      "text": "黒鉄の翼が落ちてなお、帝都の守りは固い。だが、ロタールの覚悟を踏みにじった元老院だけは許せん。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "imperial_suburb_camp",
+      "bgm": "camp_night_quiet",
+      "text": "ロタールは最期に『殿下を頼む』と言い残した。この遺剣は、必ずセヴェリーナの前へ届ける。"
+    },
+    {
+      "speaker": "goran",
+      "expression": "calm",
+      "bg": "imperial_suburb_camp",
+      "bgm": "camp_night_quiet",
+      "text": "よし、湿っぽい顔はそこまでだ。ほら、有り合わせの肉と豆を煮込んだぜ。明日のために食っておけ。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "smile",
+      "bg": "imperial_suburb_camp",
+      "bgm": "camp_night_quiet",
+      "text": "ゴランさんの鍋の匂いで、学園の頃を思い出しますね。みんなでまた、笑い合える明日を作りましょう。"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "calm",
+      "bg": "imperial_suburb_camp",
+      "bgm": "camp_night_quiet",
+      "text": "……よく食って休め。明朝、我々は元老院議事堂前広場へ踏み込み、五年前の偽りを白日の下へ晒す。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "senate_square_capital",
+      "bgm": "capital_assault",
+      "text": "翌朝。カレヴ帝都外郭の元老院議事堂前広場では、強硬派と共和国軍需商会の私兵が城門を固めていた。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "angry",
+      "bg": "senate_square_capital",
+      "bgm": "capital_assault",
+      "text": "あの魔導砲台……わたしが共和国で書いた民生暖房の配列を、そのまま市街破壊用に転用しています！"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "resolve",
+      "bg": "senate_square_capital",
+      "bgm": "capital_assault",
+      "text": "絶対に許しません！ 導晶石の配列はわたしが一番知っています。砲台の制御炉を必ず止めてみせます！"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "angry",
+      "bg": "senate_square_capital",
+      "bgm": "capital_assault",
+      "text": "元老院の連中め、帝都の市民を盾にしてまで自分たちの椅子を守る気か！ 恥を知れ！"
+    },
+    {
+      "speaker": "goran",
+      "expression": "angry",
+      "bg": "senate_square_capital",
+      "bgm": "capital_assault",
+      "text": "先帝を殺して五国を焚きつけた張本人どもだぜ。一匹残らず議事堂から引きずり出してやる！"
+    },
+    {
+      "speaker": "sigrid",
+      "expression": "serious",
+      "bg": "senate_square_capital",
+      "bgm": "capital_assault",
+      "text": "広場には砲台の射線が交差している。城門の開閉機構を押さえなければ、議事堂の前庭へは入れんぞ。"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "stern",
+      "bg": "senate_square_capital",
+      "bgm": "capital_assault",
+      "text": "市街の民家を巻き込むな。まず左右の魔導砲台を沈黙させ、城門を突破して議事堂を制圧しろ！"
+    },
+    {
+      "speaker": "emile",
+      "expression": "resolve",
+      "bg": "senate_square_capital",
+      "bgm": "capital_assault",
+      "text": "市民の方々が避難できる道も確保します。皆さん、どうか無茶だけはしないでくださいね。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "senate_square_capital",
+      "bgm": "capital_assault",
+      "text": "五年前から続いた嘘に、ここで終止符を打つ。――白橋隊、突撃！ 偽りの玉座を砕け！"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "senate_square_capital",
+      "bgm": "capital_assault",
+      "text": "帝都の空に砲声が響く。開戦の黒幕を裁き、真実を解き放つための市街戦が始まった。"
     }
   ]
 }
