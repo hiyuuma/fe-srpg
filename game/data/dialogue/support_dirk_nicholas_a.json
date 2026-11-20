@@ -1,0 +1,153 @@
+{
+  "id": "support_dirk_nicholas_a",
+  "title": "支援A：ディルク × ニクラス『泥だらけの相棒』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "border_camp_forest",
+      "bgm": "camp_night_quiet",
+      "text": "前線野営地の焚き火の前。傷だらけの鎧を脱いだディルクの隣に、ニクラスが黙って腰を下ろした。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "calm",
+      "bg": "border_camp_forest",
+      "bgm": "camp_night_quiet",
+      "text": "……五年ぶりにこうやって隣で火に当たるとはな。お前の鎧も、ずいぶん傷が増えたなディルク。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "bitter",
+      "bg": "border_camp_forest",
+      "bgm": "camp_night_quiet",
+      "text": "ああ。兄貴が戦死して家督を継いでから、綺麗な騎士道なんて吹き飛んじまったよ。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "troubled",
+      "bg": "border_camp_forest",
+      "bgm": "camp_night_quiet",
+      "text": "……すまなかったな。お前が兄貴を失って必死だったとき、俺は帝国の紋章を肩につけていた。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "serious",
+      "bg": "border_camp_forest",
+      "bgm": "camp_night_quiet",
+      "text": "謝るのは俺の方だ、ニクラス。五年前、お前に「卑怯だ」なんて言って悪かった。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "bitter",
+      "bg": "border_camp_forest",
+      "bgm": "camp_night_quiet",
+      "text": "領地を背負って初めて分かったんだ。守るもんが背中にあったら、誰だって泥を啜るしかねぇよな。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "surprised",
+      "bg": "border_camp_forest",
+      "bgm": "camp_night_quiet",
+      "text": "……おいおい、あの赤馬鹿がそんな殊勝なことを言う日が来るとはな。明日、雪でも降るぞ。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "grin",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "うるせぇな！ でもな、一つだけ変わってねぇこともある。俺はやっぱり騎士の誓いを信じてる。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "calm",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "ほぉ。五年分の泥を浴びてもまだ折れないのか、その頑固さは。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "resolve",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "ああ。ただし俺の誓いは、お前やホルン村を切り捨てるためのもんじゃない。一緒に生き抜くためだ。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "bitter",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "……馬鹿野郎。グレイの鉄橋で俺を斬らずに救ってくれたときから、もう計算は狂いっぱなしだ。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "ニクラスは懐から、端が擦り切れて皺だらけになった一枚の紙切れを取り出した。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "smirk",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "ところでディルク。学園時代のツケ、銀貨十二枚の借用書だが――まだ返済されてないぞ。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "surprised",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "なっ……！ お前、この五年間ずっとそれを持って歩いてたのかよ！？"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "smile",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "当然だろ。五年分の利子を上乗せして取り立てるまでは、くたばるわけにいかなかったんでな。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "laugh",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "はははっ！ ……ちくしょう、泣かせるなよ、ニクラス！ そいつは戦争が終わったら倍にして返すぜ！"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "calm",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "口約束は信用しない。……生きてホルン村へ戻って、妹の前でたっぷり飯をおごってもらうぞ。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "grin",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "おう、任せとけ！ そしたらまた、お前が細かい計算をして俺が一番槍で突っ込むんだ。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "smile",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "……勘弁してくれ。でもまあ、泥に塗れても隣に立つ相手なら、お前以外にごめんだな。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "resolve",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "当たり前だ！ もう二度と背中は離さねぇぞ、相棒！"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "border_camp_forest",
+      "bgm": "reunion_warmth",
+      "text": "赤と緑の騎士は、戦場の灰に汚れた拳を軽く打ち合わせた。焚き火の火の粉が高く舞い上がる。"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "support_dirk_nicholas_b",
+  "title": "支援B：ディルク × ニクラス『誇りと算盤のあいだ』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_training_ground",
+      "bgm": "winter_tension",
+      "text": "冷たい風の吹く夕暮れの演習場。ディルクが槍を振っていると、ニクラスが手紙を畳んで歩み寄った。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "calm",
+      "bg": "academy_training_ground",
+      "bgm": "winter_tension",
+      "text": "おう、ニクラス。またホルン村から便りか？ 妹さんの体調はどうなんだ？"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "bitter",
+      "bg": "academy_training_ground",
+      "bgm": "winter_tension",
+      "text": "……薬代がまた上がったそうだ。王国の凶作と借金のせいで、国境の村はもう限界らしい。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "serious",
+      "bg": "academy_training_ground",
+      "bgm": "winter_tension",
+      "text": "くそっ、共和国への債務がそこまで響いてるのか。……俺の家から薬を回すよう兄貴に頼もうか？"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "cold",
+      "bg": "academy_training_ground",
+      "bgm": "rival_tension",
+      "text": "よしてくれ。名門ヴァルハイム家の施しで村が保つかよ。俺たちが欲しいのは同情じゃない。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "surprised",
+      "bg": "academy_training_ground",
+      "bgm": "rival_tension",
+      "text": "施しなんてつもりじゃねぇ！ 同じソレンティアの騎士として、仲間を助けるのは当然だろ！"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "stern",
+      "bg": "academy_training_ground",
+      "bgm": "rival_tension",
+      "text": "同じ、か。ディルク、お前はまだ分かっていない。お前の城と俺の村じゃ、冬の見え方が違うんだ。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "bitter",
+      "bg": "academy_training_ground",
+      "bgm": "rival_tension",
+      "text": "もしカレヴが攻めてきたら、真っ先に踏み潰されるのは国境のホルン村だ。王都の援軍は間に合わない。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "angry",
+      "bg": "academy_training_ground",
+      "bgm": "rival_tension",
+      "text": "だったら俺が一番槍で国境を守る！ ソレンティアの騎士は、絶対に帝国へ膝を屈したりしねぇ！"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "angry",
+      "bg": "academy_training_ground",
+      "bgm": "rival_tension",
+      "text": "いい加減にしろ、ディルク！ 騎士の誇りで妹の熱は下がらないし、村の腹も膨れないんだよ！"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "surprised",
+      "bg": "academy_training_ground",
+      "bgm": "rival_tension",
+      "text": "……っ。なんだよその言い方は。まさかお前、いざとなったら帝国に降るって言うのか！？"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "cold",
+      "bg": "academy_training_ground",
+      "bgm": "rival_tension",
+      "text": "村と妹が生き残る計算が立つなら、俺は誇りだろうが家名だろうが迷わずドブに捨てるさ。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "angry",
+      "bg": "academy_training_ground",
+      "bgm": "rival_tension",
+      "text": "ふざけるな！ あのとき一緒に誓った騎士道は嘘だったのか！？ お前はそんな卑怯な奴じゃ……！"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "bitter",
+      "bg": "academy_training_ground",
+      "bgm": "rival_tension",
+      "text": "……そう思いたいなら、勝手に思っていればいい。お前みたいに綺麗なままでいられる奴が羨ましいよ。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_training_ground",
+      "bgm": "winter_tension",
+      "text": "二人のあいだに、これまで一度もなかった重苦しい沈黙が落ちた。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "troubled",
+      "bg": "academy_training_ground",
+      "bgm": "winter_tension",
+      "text": "……待てよ、ニクラス。言いすぎた。卑怯だなんて、そんなつもりじゃ……。"
+    },
+    {
+      "speaker": "nicholas",
+      "expression": "calm",
+      "bg": "academy_training_ground",
+      "bgm": "winter_tension",
+      "text": "いい。……今日のところは頭を冷やそう。風邪を引くと、また俺の勘定が増えるからな。"
+    },
+    {
+      "speaker": "dirk",
+      "expression": "bitter",
+      "bg": "academy_training_ground",
+      "bgm": "winter_tension",
+      "text": "…………くそっ。俺は、お前の苦しみも知らずに、格好いいことばかり並べていたのか……。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_training_ground",
+      "bgm": "winter_tension",
+      "text": "夕闇に消えていく緑の背中を、ディルクは呼び止めることができなかった。"
+    }
+  ]
+}
