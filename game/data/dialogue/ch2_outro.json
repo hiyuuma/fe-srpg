@@ -70,7 +70,7 @@
       "expression": "surprised",
       "bg": "east_highway_bridge",
       "bgm": "aftermath_heavy",
-      "text": "（……この剣の焼き入れと削り跡、帝国の軍工廠の鍛造癖に似ている……まさか）"
+      "text": "（……この剣の焼き入れ、カレヴ軍工廠の鍛造癖に似ている……まさか）"
     },
     {
       "speaker": "ren",
@@ -126,7 +126,7 @@
       "expression": "",
       "bg": "academy_courtyard",
       "bgm": "aftermath_heavy",
-      "text": "夕暮れの中庭に長い影が伸びる。初実戦の重みは、十名の胸に静かな波紋を残した。"
+      "text": "夕暮れの中庭に長い影が伸びる。初めて実戦をくぐった十名の胸に、拭えない疑念が残った。"
     }
   ]
 }
