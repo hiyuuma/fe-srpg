@@ -1,0 +1,445 @@
+{
+  "id": "ch15",
+  "title": "カレヴ帝都・白城大回廊と玉座の間",
+  "chapter": "ch15",
+  "war": true,
+  "width": 18,
+  "height": 13,
+  "tiles": [
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "throne",
+    "throne",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "throne",
+    "throne",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "throne",
+    "throne",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "gate",
+    "gate",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "wall",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "wall",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall"
+  ],
+  "player_spawns": [
+    {
+      "id": "ren",
+      "x": 8,
+      "y": 11
+    },
+    {
+      "id": "dirk",
+      "x": 9,
+      "y": 11
+    },
+    {
+      "id": "emile",
+      "x": 7,
+      "y": 11
+    },
+    {
+      "id": "goran",
+      "x": 10,
+      "y": 11
+    },
+    {
+      "id": "mireille",
+      "x": 6,
+      "y": 11
+    },
+    {
+      "id": "sigrid",
+      "x": 11,
+      "y": 11
+    }
+  ],
+  "deploy_if_roster": [
+    {
+      "id": "nicholas",
+      "x": 5,
+      "y": 11
+    },
+    {
+      "id": "killian",
+      "x": 12,
+      "y": 11
+    },
+    {
+      "id": "kaya",
+      "x": 4,
+      "y": 11
+    }
+  ],
+  "enemy_spawns": [
+    {
+      "id": "severina",
+      "x": 8,
+      "y": 1,
+      "boss": true,
+      "class_id": "royal_guard",
+      "weapon": "regalia_lance",
+      "level": 20,
+      "stats": {
+        "hp": 48,
+        "str": 16,
+        "mag": 4,
+        "skl": 15,
+        "spd": 13,
+        "lck": 8,
+        "def": 14,
+        "res": 10
+      }
+    },
+    {
+      "id": "rg_sword",
+      "x": 7,
+      "y": 1
+    },
+    {
+      "id": "rg_sword",
+      "x": 9,
+      "y": 1
+    },
+    {
+      "id": "rg_lance",
+      "x": 6,
+      "y": 2
+    },
+    {
+      "id": "rg_lance",
+      "x": 10,
+      "y": 2
+    },
+    {
+      "id": "rg_mage",
+      "x": 8,
+      "y": 2
+    },
+    {
+      "id": "rg_bow",
+      "x": 5,
+      "y": 2
+    },
+    {
+      "id": "rg_bow",
+      "x": 11,
+      "y": 2
+    },
+    {
+      "id": "rg_sword",
+      "x": 3,
+      "y": 5
+    },
+    {
+      "id": "rg_lance",
+      "x": 14,
+      "y": 5
+    },
+    {
+      "id": "rg_mage",
+      "x": 5,
+      "y": 7
+    },
+    {
+      "id": "rg_sword",
+      "x": 12,
+      "y": 7
+    },
+    {
+      "id": "rg_lance",
+      "x": 6,
+      "y": 8
+    },
+    {
+      "id": "rg_bow",
+      "x": 10,
+      "y": 8
+    },
+    {
+      "id": "rg_sword",
+      "x": 8,
+      "y": 9
+    },
+    {
+      "id": "rg_lance",
+      "x": 9,
+      "y": 9
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 5,
+      "spawns": [
+        {
+          "id": "rg_sword",
+          "x": 1,
+          "y": 7
+        },
+        {
+          "id": "rg_lance",
+          "x": 16,
+          "y": 7
+        },
+        {
+          "id": "rg_mage",
+          "x": 9,
+          "y": 10
+        }
+      ]
+    }
+  ],
+  "persuade": {
+    "target": "severina",
+    "talkers": [
+      "ren"
+    ],
+    "dialogue": "ch15_boss_severina",
+    "join": false,
+    "cond": {
+      "rank": "B",
+      "pairs": [
+        [
+          "ren",
+          "severina"
+        ]
+      ],
+      "flags": [
+        "evidence_secured",
+        "truth_exposed"
+      ]
+    }
+  },
+  "aftermath": {
+    "severina": {
+      "fall_dialogue": "ch15_fall_severina",
+      "relic": {
+        "name": "白銀の槍穂"
+      },
+      "squad_retreat": false
+    }
+  },
+  "victory": {
+    "type": "boss",
+    "boss": "severina"
+  }
+}

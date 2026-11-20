@@ -1,0 +1,359 @@
+{
+  "id": "ch7",
+  "title": "陥落のルヴェン南橋・市民脱出",
+  "chapter": "ch7",
+  "war": true,
+  "width": 16,
+  "height": 12,
+  "tiles": [
+    "plain",
+    "rubble",
+    "floor",
+    "floor",
+    "rubble",
+    "floor",
+    "plain",
+    "forest",
+    "forest",
+    "plain",
+    "floor",
+    "rubble",
+    "floor",
+    "floor",
+    "plain",
+    "plain",
+    "plain",
+    "floor",
+    "floor",
+    "wall",
+    "wall",
+    "floor",
+    "floor",
+    "plain",
+    "plain",
+    "floor",
+    "floor",
+    "wall",
+    "wall",
+    "floor",
+    "floor",
+    "plain",
+    "rubble",
+    "floor",
+    "wall",
+    "floor",
+    "floor",
+    "wall",
+    "floor",
+    "plain",
+    "plain",
+    "floor",
+    "wall",
+    "floor",
+    "floor",
+    "wall",
+    "floor",
+    "rubble",
+    "floor",
+    "floor",
+    "wall",
+    "floor",
+    "rubble",
+    "floor",
+    "floor",
+    "plain",
+    "plain",
+    "floor",
+    "floor",
+    "rubble",
+    "floor",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "rubble",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "rubble",
+    "floor",
+    "floor",
+    "rubble",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "rubble",
+    "floor",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "forest",
+    "plain",
+    "plain",
+    "forest",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "forest",
+    "plain",
+    "plain",
+    "forest",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "river",
+    "river",
+    "river",
+    "river",
+    "river",
+    "river",
+    "river",
+    "bridge",
+    "bridge",
+    "river",
+    "river",
+    "river",
+    "river",
+    "river",
+    "river",
+    "river",
+    "river",
+    "river",
+    "river",
+    "river",
+    "river",
+    "river",
+    "river",
+    "bridge",
+    "bridge",
+    "river",
+    "river",
+    "river",
+    "river",
+    "river",
+    "river",
+    "river",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "bridge",
+    "bridge",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain"
+  ],
+  "player_spawns": [
+    {
+      "id": "ren",
+      "x": 6,
+      "y": 11
+    },
+    {
+      "id": "dirk",
+      "x": 9,
+      "y": 11
+    },
+    {
+      "id": "emile",
+      "x": 7,
+      "y": 11
+    },
+    {
+      "id": "goran",
+      "x": 8,
+      "y": 11
+    }
+  ],
+  "npc_spawns": [
+    {
+      "id": "civilians",
+      "x": 8,
+      "y": 10
+    }
+  ],
+  "enemy_spawns": [
+    {
+      "id": "emp_sword",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "id": "emp_sword",
+      "x": 12,
+      "y": 3
+    },
+    {
+      "id": "emp_lance",
+      "x": 5,
+      "y": 5
+    },
+    {
+      "id": "emp_lance",
+      "x": 10,
+      "y": 4
+    },
+    {
+      "id": "emp_bow",
+      "x": 7,
+      "y": 1
+    },
+    {
+      "id": "emp_bow",
+      "x": 8,
+      "y": 1
+    },
+    {
+      "id": "emp_axe",
+      "x": 2,
+      "y": 4
+    },
+    {
+      "id": "emp_axe",
+      "x": 13,
+      "y": 4
+    },
+    {
+      "id": "emp_mage",
+      "x": 14,
+      "y": 2
+    },
+    {
+      "id": "emp_guard",
+      "x": 9,
+      "y": 3
+    },
+    {
+      "id": "emp_guard",
+      "x": 6,
+      "y": 4
+    },
+    {
+      "id": "emp_sword",
+      "x": 15,
+      "y": 1
+    }
+  ],
+  "events": [
+    {
+      "id": "lothar_arrives",
+      "when": {
+        "turn": 3
+      },
+      "set_flags": [
+        "lothar_arrived"
+      ],
+      "spawns": [
+        {
+          "id": "lothar",
+          "x": 7,
+          "y": 0,
+          "boss": true,
+          "class_id": "black_iron_wyvern",
+          "weapon": "black_iron_axe",
+          "level": 15,
+          "stats": {
+            "hp": 40,
+            "str": 14,
+            "mag": 0,
+            "skl": 10,
+            "spd": 9,
+            "lck": 4,
+            "def": 12,
+            "res": 4
+          }
+        },
+        {
+          "id": "emp_dragoon",
+          "x": 6,
+          "y": 0
+        },
+        {
+          "id": "emp_dragoon",
+          "x": 8,
+          "y": 0
+        }
+      ]
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 4,
+      "spawns": [
+        {
+          "id": "emp_sword",
+          "x": 0,
+          "y": 5
+        },
+        {
+          "id": "emp_bow",
+          "x": 15,
+          "y": 5
+        }
+      ]
+    }
+  ],
+  "victory": {
+    "type": "survive",
+    "turns": 6,
+    "protect": [
+      "civilians"
+    ]
+  }
+}

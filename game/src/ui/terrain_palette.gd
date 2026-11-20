@@ -11,6 +11,11 @@ const COLORS := {
 	"wall": Color(0.35, 0.35, 0.38),
 	"floor": Color(0.72, 0.68, 0.62),
 	"cliff": Color(0.42, 0.4, 0.45),
+	"sand": Color(0.78, 0.7, 0.45),
+	"rubble": Color(0.42, 0.4, 0.38),
+	"canal": Color(0.2, 0.4, 0.65),
+	"gate": Color(0.5, 0.42, 0.3),
+	"throne": Color(0.75, 0.6, 0.35),
 }
 
 static func color_for(id: String) -> Color:

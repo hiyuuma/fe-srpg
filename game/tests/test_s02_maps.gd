@@ -60,7 +60,7 @@ func run() -> void:
 	eq(MapRules.evaluate(m2, u2), "defeat", "ch2 defeat when party wiped")
 
 	# --- ch8: war flags, nicholas override, watcher flag, init_supports ---
-	var r8: Array = load_units("ch8_model")
+	var r8: Array = load_units("ch8")
 	var m8: Dictionary = r8[0]
 	var u8: Array = r8[2]
 	ok(m8.get("war", false), "ch8 marked war phase")

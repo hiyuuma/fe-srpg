@@ -1,0 +1,451 @@
+{
+  "id": "ch11",
+  "title": "ダリオン辺境・枯れ谷の夜営砦",
+  "chapter": "ch11",
+  "war": true,
+  "width": 18,
+  "height": 13,
+  "tiles": [
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "mountain",
+    "mountain",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "mountain",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "mountain",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "sand",
+    "sand",
+    "sand",
+    "mountain",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "wall",
+    "gate",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "mountain",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "mountain",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "mountain",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "forest",
+    "sand",
+    "sand",
+    "forest",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "mountain",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand",
+    "sand"
+  ],
+  "player_spawns": [
+    {
+      "id": "ren",
+      "x": 3,
+      "y": 11
+    },
+    {
+      "id": "dirk",
+      "x": 5,
+      "y": 11
+    },
+    {
+      "id": "emile",
+      "x": 4,
+      "y": 12
+    },
+    {
+      "id": "goran",
+      "x": 6,
+      "y": 12
+    },
+    {
+      "id": "mireille",
+      "x": 2,
+      "y": 12
+    },
+    {
+      "id": "sigrid",
+      "x": 7,
+      "y": 11
+    }
+  ],
+  "deploy_if_roster": [
+    {
+      "id": "nicholas",
+      "x": 8,
+      "y": 11
+    },
+    {
+      "id": "killian",
+      "x": 9,
+      "y": 11
+    }
+  ],
+  "npc_spawns": [
+    {
+      "id": "hostage",
+      "x": 8,
+      "y": 3
+    }
+  ],
+  "enemy_spawns": [
+    {
+      "id": "kaya",
+      "x": 9,
+      "y": 2,
+      "boss": true,
+      "class_id": "spy_master",
+      "weapon": "shadow_dagger",
+      "level": 15,
+      "stats": {
+        "hp": 33,
+        "str": 11,
+        "mag": 0,
+        "skl": 16,
+        "spd": 17,
+        "lck": 9,
+        "def": 8,
+        "res": 9
+      }
+    },
+    {
+      "id": "jail_warden",
+      "x": 7,
+      "y": 2,
+      "flag_on_death": "hostage_saved"
+    },
+    {
+      "id": "dar_axe",
+      "x": 7,
+      "y": 3
+    },
+    {
+      "id": "dar_scout",
+      "x": 10,
+      "y": 3
+    },
+    {
+      "id": "dar_lance",
+      "x": 5,
+      "y": 5
+    },
+    {
+      "id": "dar_axe",
+      "x": 12,
+      "y": 5
+    },
+    {
+      "id": "dar_scout",
+      "x": 3,
+      "y": 7
+    },
+    {
+      "id": "dar_scout",
+      "x": 14,
+      "y": 7
+    },
+    {
+      "id": "dar_axe",
+      "x": 9,
+      "y": 7
+    },
+    {
+      "id": "dar_lance",
+      "x": 6,
+      "y": 8
+    },
+    {
+      "id": "dar_axe",
+      "x": 11,
+      "y": 8
+    },
+    {
+      "id": "dar_scout",
+      "x": 16,
+      "y": 9
+    },
+    {
+      "id": "dar_lance",
+      "x": 2,
+      "y": 9
+    }
+  ],
+  "events": [
+    {
+      "id": "sand_ambush",
+      "when": {
+        "turn": 4
+      },
+      "set_flags": [
+        "ambush_sprung"
+      ],
+      "spawns": [
+        {
+          "id": "dar_scout",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "id": "dar_axe",
+          "x": 0,
+          "y": 11
+        },
+        {
+          "id": "dar_scout",
+          "x": 17,
+          "y": 10
+        },
+        {
+          "id": "dar_axe",
+          "x": 17,
+          "y": 11
+        }
+      ]
+    }
+  ],
+  "persuade": {
+    "target": "kaya",
+    "talkers": [
+      "ren",
+      "goran"
+    ],
+    "dialogue": "ch11_boss_kaya",
+    "join": true,
+    "cond": {
+      "rank": "B",
+      "pairs": [
+        [
+          "ren",
+          "kaya"
+        ],
+        [
+          "goran",
+          "kaya"
+        ]
+      ],
+      "flags": [
+        "hostage_saved"
+      ]
+    }
+  },
+  "aftermath": {
+    "kaya": {
+      "fall_dialogue": "ch11_fall_kaya",
+      "relic": {
+        "name": "短剣と地下地図"
+      },
+      "squad_retreat": true
+    }
+  },
+  "victory": {
+    "type": "boss",
+    "boss": "kaya",
+    "protect": [
+      "hostage"
+    ]
+  }
+}

@@ -1,0 +1,430 @@
+{
+  "id": "ch10",
+  "title": "メルカ東運河・関税要塞",
+  "chapter": "ch10",
+  "war": true,
+  "width": 18,
+  "height": 13,
+  "tiles": [
+    "plain",
+    "forest",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "canal",
+    "canal",
+    "plain",
+    "wall",
+    "wall",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "forest",
+    "plain",
+    "plain",
+    "plain",
+    "canal",
+    "canal",
+    "plain",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "canal",
+    "canal",
+    "plain",
+    "wall",
+    "floor",
+    "floor",
+    "fort",
+    "floor",
+    "floor",
+    "wall",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "bridge",
+    "bridge",
+    "plain",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "canal",
+    "canal",
+    "plain",
+    "wall",
+    "wall",
+    "floor",
+    "gate",
+    "floor",
+    "wall",
+    "wall",
+    "plain",
+    "plain",
+    "plain",
+    "forest",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "canal",
+    "canal",
+    "plain",
+    "plain",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "canal",
+    "canal",
+    "plain",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "plain",
+    "forest",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "canal",
+    "canal",
+    "plain",
+    "floor",
+    "floor",
+    "floor",
+    "fort",
+    "floor",
+    "floor",
+    "floor",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "canal",
+    "canal",
+    "plain",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "bridge",
+    "bridge",
+    "plain",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "forest",
+    "plain",
+    "plain",
+    "plain",
+    "canal",
+    "canal",
+    "plain",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "floor",
+    "floor",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "canal",
+    "canal",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "canal",
+    "canal",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain"
+  ],
+  "player_spawns": [
+    {
+      "id": "ren",
+      "x": 2,
+      "y": 11
+    },
+    {
+      "id": "dirk",
+      "x": 4,
+      "y": 11
+    },
+    {
+      "id": "emile",
+      "x": 3,
+      "y": 12
+    },
+    {
+      "id": "goran",
+      "x": 5,
+      "y": 12
+    },
+    {
+      "id": "mireille",
+      "x": 1,
+      "y": 12
+    },
+    {
+      "id": "sigrid",
+      "x": 6,
+      "y": 11
+    }
+  ],
+  "deploy_if_roster": [
+    {
+      "id": "nicholas",
+      "x": 5,
+      "y": 11
+    }
+  ],
+  "enemy_spawns": [
+    {
+      "id": "killian",
+      "x": 13,
+      "y": 7,
+      "boss": true,
+      "class_id": "sniper",
+      "weapon": "wind_cutter",
+      "level": 14,
+      "stats": {
+        "hp": 34,
+        "str": 12,
+        "mag": 0,
+        "skl": 15,
+        "spd": 12,
+        "lck": 7,
+        "def": 8,
+        "res": 5
+      }
+    },
+    {
+      "id": "rep_overseer",
+      "x": 13,
+      "y": 2,
+      "flag_on_death": "overseer_down"
+    },
+    {
+      "id": "balista_gun",
+      "x": 12,
+      "y": 2
+    },
+    {
+      "id": "balista_gun",
+      "x": 11,
+      "y": 7
+    },
+    {
+      "id": "rep_sword",
+      "x": 12,
+      "y": 5
+    },
+    {
+      "id": "rep_lance",
+      "x": 14,
+      "y": 6
+    },
+    {
+      "id": "rep_bow",
+      "x": 15,
+      "y": 6
+    },
+    {
+      "id": "rep_merc",
+      "x": 11,
+      "y": 6
+    },
+    {
+      "id": "rep_sword",
+      "x": 10,
+      "y": 8
+    },
+    {
+      "id": "rep_lance",
+      "x": 9,
+      "y": 9
+    },
+    {
+      "id": "rep_bow",
+      "x": 12,
+      "y": 9
+    },
+    {
+      "id": "rep_merc",
+      "x": 15,
+      "y": 8
+    },
+    {
+      "id": "rep_sword",
+      "x": 16,
+      "y": 5
+    },
+    {
+      "id": "rep_lance",
+      "x": 14,
+      "y": 4
+    },
+    {
+      "id": "rep_bow",
+      "x": 13,
+      "y": 4
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 5,
+      "spawns": [
+        {
+          "id": "rep_merc",
+          "x": 0,
+          "y": 6
+        },
+        {
+          "id": "rep_bow",
+          "x": 0,
+          "y": 7
+        }
+      ]
+    }
+  ],
+  "persuade": {
+    "target": "killian",
+    "talkers": [
+      "ren",
+      "mireille"
+    ],
+    "dialogue": "ch10_boss_killian",
+    "join": true,
+    "cond": {
+      "rank": "B",
+      "pairs": [
+        [
+          "ren",
+          "killian"
+        ],
+        [
+          "mireille",
+          "killian"
+        ]
+      ],
+      "flags": [
+        "overseer_down"
+      ]
+    }
+  },
+  "aftermath": {
+    "killian": {
+      "fall_dialogue": "ch10_fall_killian",
+      "relic": {
+        "name": "懐中時計と勘定書の切れ端"
+      },
+      "squad_retreat": true
+    }
+  },
+  "victory": {
+    "type": "boss",
+    "boss": "killian"
+  }
+}

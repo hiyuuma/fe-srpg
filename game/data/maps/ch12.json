@@ -1,0 +1,355 @@
+{
+  "id": "ch12",
+  "title": "ルヴェン郊外・旧条約文書庫",
+  "chapter": "ch12",
+  "war": true,
+  "width": 16,
+  "height": 12,
+  "tiles": [
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "gate",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "gate",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "floor",
+    "wall",
+    "wall",
+    "wall",
+    "floor",
+    "floor",
+    "wall",
+    "wall",
+    "wall",
+    "floor",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "floor",
+    "wall",
+    "wall",
+    "wall",
+    "floor",
+    "floor",
+    "wall",
+    "wall",
+    "wall",
+    "floor",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "gate",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "gate",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "floor",
+    "floor",
+    "floor",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall",
+    "wall"
+  ],
+  "player_spawns": [
+    {
+      "id": "ren",
+      "x": 6,
+      "y": 10
+    },
+    {
+      "id": "dirk",
+      "x": 7,
+      "y": 10
+    },
+    {
+      "id": "emile",
+      "x": 8,
+      "y": 10
+    },
+    {
+      "id": "goran",
+      "x": 9,
+      "y": 10
+    },
+    {
+      "id": "mireille",
+      "x": 10,
+      "y": 10
+    },
+    {
+      "id": "sigrid",
+      "x": 7,
+      "y": 9
+    }
+  ],
+  "deploy_if_roster": [
+    {
+      "id": "nicholas",
+      "x": 5,
+      "y": 10
+    },
+    {
+      "id": "killian",
+      "x": 12,
+      "y": 10
+    },
+    {
+      "id": "kaya",
+      "x": 13,
+      "y": 10
+    }
+  ],
+  "npc_spawns": [
+    {
+      "id": "lydia",
+      "x": 7,
+      "y": 2
+    }
+  ],
+  "enemy_spawns": [
+    {
+      "id": "purge_captain",
+      "x": 8,
+      "y": 1,
+      "boss": true,
+      "flag_on_death": "evidence_secured"
+    },
+    {
+      "id": "purge_sword",
+      "x": 6,
+      "y": 2
+    },
+    {
+      "id": "purge_sword",
+      "x": 9,
+      "y": 2
+    },
+    {
+      "id": "purge_mage",
+      "x": 7,
+      "y": 1
+    },
+    {
+      "id": "purge_sword",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "id": "purge_mage",
+      "x": 13,
+      "y": 1
+    },
+    {
+      "id": "purge_sword",
+      "x": 3,
+      "y": 8
+    },
+    {
+      "id": "purge_mage",
+      "x": 12,
+      "y": 8
+    },
+    {
+      "id": "purge_sword",
+      "x": 13,
+      "y": 9
+    },
+    {
+      "id": "purge_sword",
+      "x": 1,
+      "y": 5
+    },
+    {
+      "id": "purge_mage",
+      "x": 14,
+      "y": 5
+    },
+    {
+      "id": "purge_sword",
+      "x": 7,
+      "y": 6
+    },
+    {
+      "id": "purge_sword",
+      "x": 8,
+      "y": 6
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 4,
+      "spawns": [
+        {
+          "id": "purge_sword",
+          "x": 1,
+          "y": 10
+        },
+        {
+          "id": "purge_mage",
+          "x": 14,
+          "y": 10
+        },
+        {
+          "id": "purge_sword",
+          "x": 7,
+          "y": 1
+        }
+      ]
+    }
+  ],
+  "victory": {
+    "type": "defeat_all",
+    "protect": [
+      "lydia"
+    ]
+  }
+}

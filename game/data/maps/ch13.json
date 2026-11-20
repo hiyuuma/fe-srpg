@@ -1,0 +1,459 @@
+{
+  "id": "ch13",
+  "title": "カレヴ国境・蒼天の断崖要塞",
+  "chapter": "ch13",
+  "war": true,
+  "width": 18,
+  "height": 13,
+  "tiles": [
+    "cliff",
+    "cliff",
+    "cliff",
+    "cliff",
+    "cliff",
+    "cliff",
+    "cliff",
+    "cliff",
+    "cliff",
+    "cliff",
+    "cliff",
+    "cliff",
+    "cliff",
+    "cliff",
+    "cliff",
+    "cliff",
+    "cliff",
+    "cliff",
+    "plain",
+    "plain",
+    "mountain",
+    "mountain",
+    "plain",
+    "plain",
+    "plain",
+    "fort",
+    "fort",
+    "fort",
+    "fort",
+    "plain",
+    "plain",
+    "plain",
+    "mountain",
+    "mountain",
+    "plain",
+    "plain",
+    "plain",
+    "mountain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "mountain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "forest",
+    "plain",
+    "plain",
+    "cliff",
+    "cliff",
+    "cliff",
+    "cliff",
+    "plain",
+    "plain",
+    "forest",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "cliff",
+    "cliff",
+    "plain",
+    "plain",
+    "cliff",
+    "cliff",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "cliff",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "cliff",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "forest",
+    "plain",
+    "plain",
+    "plain",
+    "cliff",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "cliff",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "forest",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "cliff",
+    "cliff",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "mountain",
+    "plain",
+    "plain",
+    "plain",
+    "cliff",
+    "cliff",
+    "plain",
+    "plain",
+    "plain",
+    "mountain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "forest",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "forest",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain",
+    "plain"
+  ],
+  "player_spawns": [
+    {
+      "id": "ren",
+      "x": 7,
+      "y": 12
+    },
+    {
+      "id": "dirk",
+      "x": 8,
+      "y": 12
+    },
+    {
+      "id": "emile",
+      "x": 9,
+      "y": 12
+    },
+    {
+      "id": "goran",
+      "x": 10,
+      "y": 12
+    },
+    {
+      "id": "mireille",
+      "x": 6,
+      "y": 12
+    },
+    {
+      "id": "sigrid",
+      "x": 11,
+      "y": 12
+    }
+  ],
+  "deploy_if_roster": [
+    {
+      "id": "nicholas",
+      "x": 5,
+      "y": 12
+    },
+    {
+      "id": "killian",
+      "x": 12,
+      "y": 12
+    },
+    {
+      "id": "kaya",
+      "x": 4,
+      "y": 12
+    }
+  ],
+  "enemy_spawns": [
+    {
+      "id": "lothar",
+      "x": 8,
+      "y": 1,
+      "boss": true,
+      "class_id": "black_iron_wyvern",
+      "weapon": "black_iron_axe",
+      "level": 18,
+      "stats": {
+        "hp": 46,
+        "str": 17,
+        "mag": 0,
+        "skl": 13,
+        "spd": 12,
+        "lck": 5,
+        "def": 15,
+        "res": 6
+      }
+    },
+    {
+      "id": "emp_dragoon",
+      "x": 7,
+      "y": 1
+    },
+    {
+      "id": "emp_dragoon",
+      "x": 9,
+      "y": 1
+    },
+    {
+      "id": "emp_dragoon",
+      "x": 10,
+      "y": 1
+    },
+    {
+      "id": "emp_general",
+      "x": 11,
+      "y": 2
+    },
+    {
+      "id": "emp_sniper",
+      "x": 4,
+      "y": 3
+    },
+    {
+      "id": "emp_mage",
+      "x": 13,
+      "y": 3
+    },
+    {
+      "id": "emp_lance",
+      "x": 6,
+      "y": 5
+    },
+    {
+      "id": "emp_lance",
+      "x": 11,
+      "y": 5
+    },
+    {
+      "id": "emp_guard",
+      "x": 8,
+      "y": 6
+    },
+    {
+      "id": "emp_sword",
+      "x": 3,
+      "y": 7
+    },
+    {
+      "id": "emp_axe",
+      "x": 14,
+      "y": 7
+    },
+    {
+      "id": "emp_bow",
+      "x": 9,
+      "y": 8
+    },
+    {
+      "id": "emp_sword",
+      "x": 5,
+      "y": 9
+    },
+    {
+      "id": "emp_lance",
+      "x": 12,
+      "y": 9
+    }
+  ],
+  "reinforcements": [
+    {
+      "turn": 3,
+      "spawns": [
+        {
+          "id": "emp_dragoon",
+          "x": 0,
+          "y": 1
+        },
+        {
+          "id": "emp_dragoon",
+          "x": 17,
+          "y": 1
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "spawns": [
+        {
+          "id": "emp_dragoon",
+          "x": 0,
+          "y": 12
+        },
+        {
+          "id": "emp_dragoon",
+          "x": 17,
+          "y": 12
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "spawns": [
+        {
+          "id": "emp_dragoon",
+          "x": 1,
+          "y": 1
+        },
+        {
+          "id": "emp_dragoon",
+          "x": 16,
+          "y": 1
+        },
+        {
+          "id": "emp_sniper",
+          "x": 17,
+          "y": 6
+        }
+      ]
+    }
+  ],
+  "persuade": {
+    "target": "lothar",
+    "talkers": [
+      "ren"
+    ],
+    "dialogue": "ch13_boss_lothar",
+    "cond": {
+      "never": true
+    }
+  },
+  "aftermath": {
+    "lothar": {
+      "fall_dialogue": "ch13_fall_lothar",
+      "relic": {
+        "name": "黒鉄の遺剣"
+      },
+      "squad_retreat": false
+    }
+  },
+  "victory": {
+    "type": "boss",
+    "boss": "lothar"
+  }
+}

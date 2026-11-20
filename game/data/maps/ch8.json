@@ -1,6 +1,6 @@
 {
-  "id": "ch8_model",
-  "title": "グレイ橋頭堡（第8章モデル）",
+  "id": "ch8",
+  "title": "国境・グレイ橋頭堡",
   "chapter": "ch8",
   "war": true,
   "width": 16,
@@ -216,13 +216,8 @@
       "y": 10
     },
     {
-      "id": "sigrid",
+      "id": "goran",
       "x": 2,
-      "y": 10
-    },
-    {
-      "id": "mireille",
-      "x": 3,
       "y": 10
     }
   ],
@@ -302,6 +297,21 @@
       "id": "imp_lance",
       "x": 14,
       "y": 7
+    },
+    {
+      "id": "imp_lance",
+      "x": 15,
+      "y": 5
+    },
+    {
+      "id": "imp_bow",
+      "x": 15,
+      "y": 3
+    },
+    {
+      "id": "emp_mage",
+      "x": 13,
+      "y": 6
     }
   ],
   "init_supports": {
@@ -330,10 +340,37 @@
       "flags": [
         "watcher_down"
       ]
-    }
+    },
+    "join": true
   },
   "victory": {
     "type": "boss",
     "boss": "nicholas"
+  },
+  "reinforcements": [
+    {
+      "turn": 4,
+      "spawns": [
+        {
+          "id": "imp_sword",
+          "x": 15,
+          "y": 7
+        },
+        {
+          "id": "imp_bow",
+          "x": 15,
+          "y": 2
+        }
+      ]
+    }
+  ],
+  "aftermath": {
+    "nicholas": {
+      "fall_dialogue": "ch8_fall_nicholas",
+      "relic": {
+        "name": "折れた剣と泥に塗れた騎士紋布"
+      },
+      "squad_retreat": true
+    }
   }
 }
