@@ -1,0 +1,153 @@
+{
+  "id": "support_mireille_severina_a",
+  "title": "支援A：ミレイユ × セヴェリーナ『冬を温める数式をもう一度』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "imperial_suburb_camp",
+      "bgm": "aftermath_heavy",
+      "text": "帝都郊外の野営地・夜。焚き火のそばで、ミレイユは震える指を握り締め、セヴェリーナの前に立った。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "serious",
+      "bg": "imperial_suburb_camp",
+      "bgm": "aftermath_heavy",
+      "text": "セヴェリーナさん。……一つだけ、ずっとお聞きしたかったことがあります。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "calm",
+      "bg": "imperial_suburb_camp",
+      "bgm": "aftermath_heavy",
+      "text": "言え、ミレイユ。私に答えられることなら、何一つ誤魔化さずに答えよう。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "angry",
+      "bg": "imperial_suburb_camp",
+      "bgm": "aftermath_heavy",
+      "text": "帝国軍がルヴェンの白橋を焼いた魔導砲……あれは、わたしが共和国で書かされた導晶炉の数式でした。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "troubled",
+      "bg": "imperial_suburb_camp",
+      "bgm": "aftermath_heavy",
+      "text": "五年前、わたしたちは子どもを冬から守る暖房炉の話をしたはずなのに……なぜ兵器にしたんですか！"
+    },
+    {
+      "speaker": "severina",
+      "expression": "bitter",
+      "bg": "imperial_suburb_camp",
+      "bgm": "aftermath_heavy",
+      "text": "……すまない、ミレイユ。お前の数式が共和国軍需商会から元老院へ流れたことは、私も後から知った。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "troubled",
+      "bg": "imperial_suburb_camp",
+      "bgm": "aftermath_heavy",
+      "text": "だが私は知りながら魔導砲の配備を止めなかった。開戦の勢いを止めれば帝国が潰れると恐れたからだ。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "bitter",
+      "bg": "imperial_suburb_camp",
+      "bgm": "aftermath_heavy",
+      "text": "……わたしと同じですね。わたしも家族を盾に取られて、自分の手でその数式を書いてしまったんです。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "serious",
+      "bg": "imperial_suburb_camp",
+      "bgm": "aftermath_heavy",
+      "text": "お前に罪はない、ミレイユ。強いたのは軍需商会と元老院、そしてそれを使った私自身だ。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "imperial_suburb_camp",
+      "bgm": "camp_night_quiet",
+      "text": "セヴェリーナは軍服の内ポケットから、端が擦り切れて煤のついた一枚の羊皮紙を取り出した。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "surprised",
+      "bg": "imperial_suburb_camp",
+      "bgm": "camp_night_quiet",
+      "text": "あっ……！ それ、五年前にわたしが清書してお渡しした、暖房炉の計算書じゃありませんか……！？"
+    },
+    {
+      "speaker": "severina",
+      "expression": "bitter",
+      "bg": "imperial_suburb_camp",
+      "bgm": "camp_night_quiet",
+      "text": "ああ。五年間、一度も捨てられなかった。帝国の冬が来るたび、お前の早口を思い出していたのだ。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "resolve",
+      "bg": "imperial_suburb_camp",
+      "bgm": "dawn_of_peace",
+      "text": "ミレイユ。お前の数式を戦火へ奪った償いに、これからは私の立場をすべて使って約束する。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "serious",
+      "bg": "imperial_suburb_camp",
+      "bgm": "dawn_of_peace",
+      "text": "戦後、白嶺の導晶石は五国共同の民生資源にする。二度と兵器にさせぬ。帝国北部にお前の炉を建てよう。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "troubled",
+      "bg": "imperial_suburb_camp",
+      "bgm": "dawn_of_peace",
+      "text": "……セヴェリーナさん。一度焼かれた橋も、奪われた命も、数式では元に戻せません。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "resolve",
+      "bg": "imperial_suburb_camp",
+      "bgm": "dawn_of_peace",
+      "text": "でも、次の冬に凍える人を一人でも減らせるなら……もう一度、あなたと一緒に計算書を書きます！"
+    },
+    {
+      "speaker": "severina",
+      "expression": "smile",
+      "bg": "imperial_suburb_camp",
+      "bgm": "dawn_of_peace",
+      "text": "ありがとう、ミレイユ。……鍛鉄の反射板の角度、十五度だったな。今度は私も手伝おう。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "smile",
+      "bg": "imperial_suburb_camp",
+      "bgm": "dawn_of_peace",
+      "text": "覚えていてくださったんですね！ 実はこの五年で、効率を一割上げる改良案も考えたんです！"
+    },
+    {
+      "speaker": "severina",
+      "expression": "laugh",
+      "bg": "imperial_suburb_camp",
+      "bgm": "dawn_of_peace",
+      "text": "ほう、聞き捨てならんな。……今夜は皇女ではなく一人の生徒として、お前の早口を聞こう。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "grin",
+      "bg": "imperial_suburb_camp",
+      "bgm": "dawn_of_peace",
+      "text": "はい！ じゃあ手帳とペンを出してください、セヴェリーナさん！ 今度こそ、大陸中を温めますよ！"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "imperial_suburb_camp",
+      "bgm": "dawn_of_peace",
+      "text": "焚き火の明かりに照らされた古い羊皮紙の上へ、二人は新しい時代の数式を重ね始めた。"
+    }
+  ]
+}

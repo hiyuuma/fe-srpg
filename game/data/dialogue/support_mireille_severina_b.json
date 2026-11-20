@@ -1,0 +1,132 @@
+{
+  "id": "support_mireille_severina_b",
+  "title": "支援B：ミレイユ × セヴェリーナ『学問と統治の境界線』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard_winter",
+      "bgm": "winter_tension",
+      "text": "冬近い士官学校の中庭。清書した暖房炉の計算書を手に、ミレイユとセヴェリーナが向き合っていた。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "calm",
+      "bg": "academy_courtyard_winter",
+      "bgm": "winter_tension",
+      "text": "見事な計算書だ、ミレイユ。これがあればカレヴの冬を越せる村がいくつも増える。感謝する。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "smile",
+      "bg": "academy_courtyard_winter",
+      "bgm": "winter_tension",
+      "text": "よかったです！ この精製理論、共和国だけでなく五国すべてで共有できたらいいのにと思うんです。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "bitter",
+      "bg": "academy_courtyard_winter",
+      "bgm": "rival_tension",
+      "text": "……美しい理想だな。だがミレイユ、メルカ商業共和国が精製技術の独占を手放すはずがない。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "troubled",
+      "bg": "academy_courtyard_winter",
+      "bgm": "rival_tension",
+      "text": "分かっています。でも白嶺鉱床の利権で各国が睨み合う今だからこそ、技術を分け合えば――"
+    },
+    {
+      "speaker": "severina",
+      "expression": "stern",
+      "bg": "academy_courtyard_winter",
+      "bgm": "rival_tension",
+      "text": "現実を見ろ。導晶石は暖房の燃料であると同時に、城塞砲と通信灯を動かす戦略資源なのだ。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "serious",
+      "bg": "academy_courtyard_winter",
+      "bgm": "rival_tension",
+      "text": "もし帝国が優位に立てば、元老院は真っ先にその技術を兵器へ転用するだろう。共和国も同じだ。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "surprised",
+      "bg": "academy_courtyard_winter",
+      "bgm": "rival_tension",
+      "text": "そんな……！ 技術に善も悪もないのに、どうして政治がいつも学問を戦の道具にしてしまうんですか！"
+    },
+    {
+      "speaker": "severina",
+      "expression": "bitter",
+      "bg": "academy_courtyard_winter",
+      "bgm": "rival_tension",
+      "text": "国を治める者は、明日の平和より先に今日の防衛を選ばねばならぬからだ。……私とて例外ではない。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "serious",
+      "bg": "academy_courtyard_winter",
+      "bgm": "rival_tension",
+      "text": "セヴェリーナさん……もしあなたが帝国を継ぐ立場になっても、導晶石を兵器として使うんですか？"
+    },
+    {
+      "speaker": "severina",
+      "expression": "troubled",
+      "bg": "academy_courtyard_winter",
+      "bgm": "rival_tension",
+      "text": "…………答えを偽るわけにはいかぬな。民を守るため他に道がなければ、私はためらわず使うだろう。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "bitter",
+      "bg": "academy_courtyard_winter",
+      "bgm": "camp_night_quiet",
+      "text": "……分かりました。嘘をつかずに答えてくださって、ありがとうございます。でも、わたしは諦めません。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "resolve",
+      "bg": "academy_courtyard_winter",
+      "bgm": "camp_night_quiet",
+      "text": "誰かを殺す数式じゃなく、誰かの冬を温める数式の方が強いって、いつか必ず証明してみせますから！"
+    },
+    {
+      "speaker": "severina",
+      "expression": "surprised",
+      "bg": "academy_courtyard_winter",
+      "bgm": "camp_night_quiet",
+      "text": "……お前は普段おっとりしているのに、学問の筋だけは石よりも硬いな、ミレイユ。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "calm",
+      "bg": "academy_courtyard_winter",
+      "bgm": "camp_night_quiet",
+      "text": "その日が来ることを、私も一人の人間としては願っている。……この計算書、大切に保管しておこう。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "smile",
+      "bg": "academy_courtyard_winter",
+      "bgm": "camp_night_quiet",
+      "text": "はい。もし将来、国同士でぶつかることになっても……この図面の話だけは忘れないでくださいね。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "bitter",
+      "bg": "academy_courtyard_winter",
+      "bgm": "camp_night_quiet",
+      "text": "ああ、忘れない。……冬が来るたびに、お前の早口な講義を思い出すだろうな。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard_winter",
+      "bgm": "camp_night_quiet",
+      "text": "セヴェリーナは羊皮紙を丁寧に懐へ収めた。学者と皇女、二人のあいだに静かな境界線が引かれていた。"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": "support_mireille_severina_c",
+  "title": "支援C：ミレイユ × セヴェリーナ『寒冷地暖房炉の設計図』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "晴れた午後の士官学校・中庭。数式を書き込むミレイユの背後から、セヴェリーナが覗き込んだ。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "……ミレイユ。その図面は魔導兵器の設計図ではないな。何かの炉の構造に見えるが。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "わっ、セヴェリーナさん！ ……少ない導晶石で長く部屋を温める、民生用暖房炉の試案です！"
+    },
+    {
+      "speaker": "severina",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "ほう、低燃費の導晶炉か！ 詳しく聞かせろ。カレヴ北部の領地は冬が厳しく、燃料不足が深刻なのだ。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "あ、興味を持っていただけましたか！ 待ってくださいね、反射板の角度を十五度傾けると――"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "grin",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "従来の半分以下の導晶石で、石造りの民家一軒を朝まで温められるという仮説なんです！"
+    },
+    {
+      "speaker": "severina",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "半分以下だと……！ しかも複雑な精製炉が不要なら、貧しい村でも維持できるではないか。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "セヴェリーナは懐から手帳と羽ペンを取り出し、皇女の威厳も忘れて真剣な顔でメモを取り始めた。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "serious",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "待てミレイユ、今の箇所をもう一度頼む。反射板の材質は安価な鍛鉄でも代用できるのか？"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "はい！ 表面を磨けば銅板よりずっと安く作れます。……セヴェリーナさんって勉強熱心ですね。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "shy",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "っ、民の暮らしに直結する技術だ、当然だろう。……お前の早口には置いていかれそうだがな。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "shy",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "すみません、嬉しくてつい早口に……。共和国の商会ではあまり相手にされない話なので。"
+    },
+    {
+      "speaker": "severina",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "儲けにならぬ研究は後回しか。……だが帝国では、それこそが喉から手が出るほど欲しい知恵だ。"
+    },
+    {
+      "speaker": "mireille",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "本当ですか？ では試作の計算書を清書してお持ちします！ インクで汚さないよう気をつけます！"
+    },
+    {
+      "speaker": "severina",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "academy_warm",
+      "text": "ああ、楽しみにしているぞ、ミレイユ。……お前の頭脳は、大砲よりずっと国を救う力があるな。"
+    }
+  ]
+}
