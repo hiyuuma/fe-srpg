@@ -1,13 +1,97 @@
 {
   "id": "ch10_boss_killian",
-  "title": "ch10_boss_killian（ダミー）",
+  "title": "第10章『勘定書の向こう側』敵将キリアン会話",
   "scenes": [
     {
-      "speaker": "narrator",
-      "expression": "",
-      "bg": "field_camp",
-      "bgm": "war_theme",
-      "text": "（ch10_boss_killian：会話データ未着・シナリオレーン納品待ちのダミー）"
+      "speaker": "killian",
+      "expression": "bitter",
+      "bg": "east_canal_fortress",
+      "bgm": "boss_killian",
+      "text": "やれやれ、バリスタの射線を抜けてここまできたか。相変わらず無茶な進軍だぜ、レン。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "east_canal_fortress",
+      "bgm": "boss_killian",
+      "text": "弓を下ろせ、キリアン。お前が一番嫌っていた『無駄な死』を量産する仕事のはずだ。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "surprised",
+      "bg": "east_canal_fortress",
+      "bgm": "boss_killian",
+      "text": "……おいおい、学園で酔った勢いに漏らした昔話を、五年経っても掘り返すつもりかよ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "serious",
+      "bg": "east_canal_fortress",
+      "bgm": "boss_killian",
+      "text": "十五のとき、護衛商隊で仲間を失った話だ。お前は二度と誰かを犬死にさせたくないだけだろう。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "cold",
+      "bg": "east_canal_fortress",
+      "bgm": "boss_killian",
+      "text": "だとしたら何だ。今の俺には預かってる部下がいる。契約を破れば違約金と処罰で全員終わりだぜ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "east_canal_fortress",
+      "bgm": "boss_killian",
+      "text": "なら違約金にならない条件を作ってやる。輸送船を焼かずに足止めし、積荷の不正を暴く。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "east_canal_fortress",
+      "bgm": "boss_killian",
+      "text": "商会の偽旗密約が公になれば、その契約書は最初から無効だ。部下たちの生活も守れる。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "troubled",
+      "bg": "east_canal_fortress",
+      "bgm": "boss_killian",
+      "text": "……お前、昔から人の懐に入り込むのが上手いよな。だが、輸送船を無傷で押さえられるか？"
+    },
+    {
+      "speaker": "killian",
+      "expression": "stern",
+      "bg": "east_canal_fortress",
+      "bgm": "boss_killian",
+      "text": "船が燃えれば『護衛失敗』で俺の部隊の責任だ。無力化して証拠を残せなきゃ、話は成立しないぜ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "east_canal_fortress",
+      "bgm": "boss_killian",
+      "text": "やってみせる。学園の頃、お前に借りたままのツケをここで返す番だ。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "cold",
+      "bg": "east_canal_fortress",
+      "bgm": "boss_killian",
+      "text": "だが条件を満たせないなら別料金だ。俺は職業軍人として、契約書通りお前たちの眉間を射ち抜く。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "bitter",
+      "bg": "east_canal_fortress",
+      "bgm": "boss_killian",
+      "text": "……お前が引き金を引くなら、俺も斬るしかない。だが、そんな結末は割に合わないはずだ。"
+    },
+    {
+      "speaker": "killian",
+      "expression": "bitter",
+      "bg": "east_canal_fortress",
+      "bgm": "boss_killian",
+      "text": "へっ、俺の口癖を盗みやがって。……いいぜ、お前の算盤が本当に当たるか見せてもらおうか。"
     }
   ]
 }
