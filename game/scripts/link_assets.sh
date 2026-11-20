@@ -3,7 +3,7 @@
 set -e
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 REPO="$(cd "$ROOT/.." && pwd)"
-mkdir -p "$ROOT/assets/portraits" "$ROOT/assets/art-gate"
+mkdir -p "$ROOT/assets/portraits" "$ROOT/assets/art-gate" "$ROOT/assets/tiles"
 for f in "$REPO/assets/portraits"/*.png; do
   [ -e "$f" ] || continue
   ln -sfn "$f" "$ROOT/assets/portraits/"
@@ -12,4 +12,8 @@ for f in "$REPO/assets/art-gate"/*.png; do
   [ -e "$f" ] || continue
   ln -sfn "$f" "$ROOT/assets/art-gate/"
 done
-echo "Linked portraits and art-gate into $ROOT/assets/"
+for f in "$REPO/assets/tiles"/TILE_*.png; do
+  [ -e "$f" ] || continue
+  ln -sfn "$f" "$ROOT/assets/tiles/"
+done
+echo "Linked portraits, art-gate, and tiles into $ROOT/assets/"

@@ -5,6 +5,7 @@ signal tile_clicked(cell: Vector2i)
 signal tile_hovered(cell: Vector2i)
 
 const TerrainPalette = preload("res://src/ui/terrain_palette.gd")
+const UnitMapIcon = preload("res://src/ui/unit_map_icon.gd")
 
 var grid: MapGrid
 var units: Array = []
@@ -90,10 +91,21 @@ func _draw_unit(u: Unit) -> void:
 	var r := Rect2(p + Vector2(4, 4), Vector2(tile_px * zoom - 8, tile_px * zoom - 8))
 	var w: Dictionary = GameFlow.db.weapon(u.weapon_id)
 	var col: Color = TYPE_COL.get(w.get("type", ""), FACTION_COL.get(u.faction, Color.GRAY))
-	draw_rect(r, col)
-	draw_rect(r, Color.BLACK, false, 1.0)
-	var initial := u.id.substr(0, 1).to_upper()
-	draw_string(ThemeDB.fallback_font, r.position + Vector2(8, r.size.y - 10), initial, HORIZONTAL_ALIGNMENT_LEFT, -1, int(18 * zoom))
+	var face := UnitMapIcon.texture_for(u.id)
+	if face:
+		var pad := r.size.x * 0.06
+		var inner := Rect2(r.position + Vector2.ONE * pad, r.size - Vector2.ONE * pad * 2)
+		var center := inner.get_center()
+		var radius := minf(inner.size.x, inner.size.y) * 0.48
+		draw_circle(center, radius + 2.0 * zoom, FACTION_COL.get(u.faction, Color.GRAY))
+		draw_circle(center, radius + 1.0 * zoom, Color.BLACK)
+		var icon_r := Rect2(center - Vector2(radius, radius), Vector2.ONE * radius * 2.0)
+		draw_texture_rect(face, icon_r, false)
+	else:
+		draw_rect(r, col)
+		draw_rect(r, Color.BLACK, false, 1.0)
+		var initial := u.id.substr(0, 1).to_upper()
+		draw_string(ThemeDB.fallback_font, r.position + Vector2(8, r.size.y - 10), initial, HORIZONTAL_ALIGNMENT_LEFT, -1, int(18 * zoom))
 	var hp_r := Rect2(r.position, Vector2(r.size.x * float(u.hp) / float(u.max_hp()), 4))
 	draw_rect(hp_r, Color(0.2, 0.85, 0.35))
 	draw_rect(Rect2(r.position, Vector2(r.size.x, 4)), Color(0.1, 0.1, 0.1, 0.8))

@@ -1,5 +1,19 @@
 extends RefCounted
 ## Terrain colors / simple patterns for map rendering (9 types from balance.json).
+## P01: use tile art from assets/tiles/ when linked; otherwise solid-color fallback.
+
+const TILE_FILES := {
+	"plain": "TILE_PLAIN.png",
+	"forest": "TILE_FOREST.png",
+	"mountain": "TILE_MOUNTAIN.png",
+	"fort": "TILE_FORT.png",
+	"village": "TILE_VILLAGE.png",
+	"water": "TILE_WATER.png",
+	"river": "TILE_WATER.png",
+	"canal": "TILE_WATER.png",
+	"bridge": "TILE_BRIDGE.png",
+	"throne": "TILE_THRONE.png",
+}
 
 const COLORS := {
 	"plain": Color(0.45, 0.62, 0.38),
@@ -18,10 +32,31 @@ const COLORS := {
 	"throne": Color(0.75, 0.6, 0.35),
 }
 
+static var _tile_textures: Dictionary = {}
+
 static func color_for(id: String) -> Color:
 	return COLORS.get(id, Color.GRAY)
 
+static func _tile_texture(id: String) -> Texture2D:
+	if _tile_textures.has(id):
+		return _tile_textures[id]
+	var file: String = TILE_FILES.get(id, "")
+	if file.is_empty():
+		_tile_textures[id] = null
+		return null
+	var path := "res://assets/tiles/" + file
+	if not ResourceLoader.exists(path):
+		_tile_textures[id] = null
+		return null
+	_tile_textures[id] = load(path) as Texture2D
+	return _tile_textures[id]
+
 static func draw_tile(canvas: CanvasItem, rect: Rect2, id: String) -> void:
+	var tex := _tile_texture(id)
+	if tex:
+		canvas.draw_texture_rect(tex, rect, false)
+		canvas.draw_rect(rect, Color(0, 0, 0, 0.12), false, 1.0)
+		return
 	var col := color_for(id)
 	canvas.draw_rect(rect, col)
 	canvas.draw_rect(rect, Color(0, 0, 0, 0.15), false, 1.0)
