@@ -1,9 +1,11 @@
 extends Window
 ## Loss mode, rewind, text speed, BGM/SE volume.
 
+const UiMotion = preload("res://src/ui/ui_motion.gd")
+
 func _ready() -> void:
 	title = "設定"
-	min_size = Vector2i(440, 420)
+	min_size = Vector2i(440, 480)
 	var vb := VBoxContainer.new()
 	vb.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	vb.offset_left = 12
@@ -44,6 +46,14 @@ func _ready() -> void:
 		GameSettings.save()
 		AudioManager.play_se("cursor"))
 	vb.add_child(anim)
+	var dz := CheckButton.new()
+	dz.text = "デンジャーゾーン（マップ開始時 ON）"
+	dz.button_pressed = GameSettings.danger_zone_default
+	dz.toggled.connect(func(on: bool):
+		GameSettings.danger_zone_default = on
+		GameSettings.save()
+		AudioManager.play_se("cursor"))
+	vb.add_child(dz)
 	var hint := Label.new()
 	hint.text = "マップ画面でターン開始時のスナップショットへ復帰できます。"
 	hint.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
@@ -54,6 +64,7 @@ func _ready() -> void:
 		AudioManager.play_se("cancel")
 		queue_free())
 	vb.add_child(close)
+	UiMotion.play_panel_enter(vb)
 
 func _caption(t: String) -> Label:
 	var l := Label.new()

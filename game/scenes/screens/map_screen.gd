@@ -11,6 +11,7 @@ const DialoguePlayer = preload("res://src/core/dialogue.gd")
 const PortraitDB = preload("res://src/ui/portrait_db.gd")
 const BattleScene = preload("res://scenes/screens/battle_scene.gd")
 const Growth = preload("res://src/core/growth.gd")
+const UiMotion = preload("res://src/ui/ui_motion.gd")
 
 enum ActionMode { SELECT, MOVE, ATTACK, FORECAST }
 
@@ -51,19 +52,31 @@ var _danger_btn: Button
 func _ready() -> void:
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	rng.randomize()
+	var resume: Dictionary = GameFlow.map_resume_state
 	var loaded := MapLoader.load_map(GameFlow.db, GameFlow.map_path(GameFlow.current_map_id))
 	map_data = loaded["meta"]
 	grid = loaded["grid"]
-	units = MapLoader.spawn_units(GameFlow.db, map_data)
-	_apply_roster()
-	_spawn_recruited()
+	if resume.is_empty():
+		units = MapLoader.spawn_units(GameFlow.db, map_data)
+		_apply_roster()
+		_spawn_recruited()
+	else:
+		GameFlow.map_resume_state = {}
+		units = SaveSystem.units_from_state(resume)
+		turn_count = int(resume.get("turn", 0))
+		turn_side = String(resume.get("turn_side", "player"))
+		GameFlow.support.from_dict(resume.get("supports", {}))
 	_apply_init_supports()
 	cbt = Combat.new(GameFlow.db)
 	ai = EnemyAI.new(GameFlow.db)
 	growth = Growth.new(GameFlow.db, randi())
+	danger_visible = GameSettings.danger_zone_default
 	_build_ui()
 	AudioManager.play_bgm(AudioManager.bgm_for_map_phase(false, map_data))
-	_begin_player_turn()
+	if resume.is_empty():
+		_begin_player_turn()
+	else:
+		_restore_mid_map_turn()
 
 ## Keep levels/exp/stats gained in earlier chapters (roster survives via GameFlow).
 func _apply_roster() -> void:
@@ -121,6 +134,9 @@ func _build_ui() -> void:
 	_add_top_btn(top, "巻き戻し", _rewind)
 	_danger_btn = _add_top_btn(top, "危険範囲", _toggle_danger)
 	_danger_btn.toggle_mode = true
+	_danger_btn.button_pressed = danger_visible
+	_add_top_btn(top, "セーブ", _open_save)
+	_add_top_btn(top, "ロード", _open_load)
 	_add_top_btn(top, "設定", func():
 		add_child(preload("res://scenes/screens/settings_panel.gd").new()))
 	board = preload("res://scenes/screens/map_board.gd").new()
@@ -253,7 +269,7 @@ func _begin_player_turn() -> void:
 	_spawn_reinforcements()
 	map_data["_turn"] = turn_count
 	_apply_events()
-	GameFlow.store_turn_snapshot(units, {"turn_side": turn_side})
+	GameFlow.store_turn_snapshot(units, {"turn_side": turn_side, "turn": turn_count})
 	mode = ActionMode.SELECT
 	selected = null
 	move_cost_map = {}
@@ -894,6 +910,36 @@ func _first_player_alive() -> Unit:
 		if u.faction == "player" and u.is_alive():
 			return u
 	return null
+
+func _restore_mid_map_turn() -> void:
+	map_data["_turn"] = turn_count
+	mode = ActionMode.SELECT
+	selected = null
+	move_cost_map = {}
+	path_preview = []
+	_refresh_board()
+	_update_hud()
+
+func _map_save_extra() -> Dictionary:
+	return {"units": units, "turn": turn_count, "turn_side": turn_side}
+
+func _open_save() -> void:
+	if _input_locked():
+		return
+	var dlg := preload("res://scenes/screens/save_load_panel.gd").new()
+	dlg.is_save = true
+	dlg.map_extra = _map_save_extra()
+	add_child(dlg)
+
+func _open_load() -> void:
+	if _input_locked():
+		return
+	var dlg := preload("res://scenes/screens/save_load_panel.gd").new()
+	dlg.is_save = false
+	dlg.slot_picked.connect(func(i: int):
+		if not GameFlow.load_from_slot(i):
+			hud.text = "ロードできません")
+	add_child(dlg)
 
 func _rewind() -> void:
 	var snap: Dictionary = GameFlow.rewind_turn()
