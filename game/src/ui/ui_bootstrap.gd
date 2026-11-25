@@ -1,7 +1,10 @@
 extends Node
 ## Applies global UI theme (Noto Sans JP) on startup.
 
+const UiMotion = preload("res://src/ui/ui_motion.gd")
+
 func _ready() -> void:
+	get_tree().node_added.connect(_on_node_added)
 	var font_path := "res://assets/fonts/NotoSansJP-Regular.ttf"
 	if not ResourceLoader.exists(font_path):
 		return
@@ -31,3 +34,7 @@ func _ready() -> void:
 	panel.content_margin_bottom = 10
 	theme.set_stylebox("panel", "PanelContainer", panel)
 	get_tree().root.theme = theme
+
+func _on_node_added(node: Node) -> void:
+	if node is Button:
+		UiMotion.wire_button(node)

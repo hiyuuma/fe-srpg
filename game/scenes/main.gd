@@ -1,6 +1,8 @@
 extends Control
 ## Root viewport host — swaps full-screen UI children per GameFlow phase.
 
+const UiMotion = preload("res://src/ui/ui_motion.gd")
+
 @onready var host: Control = $Host
 
 var screens: Dictionary = {}
@@ -48,7 +50,18 @@ func _on_phase(phase: int) -> void:
 				scr = TitleScreen.new()
 		scr.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 		host.add_child(scr)
+		UiMotion.wire_buttons_in(scr)
+		call_deferred("_enter_active_screen")
 	if host.get_child_count() == 0:
 		swap.call()
 	else:
+		var on_done := func():
+			_enter_active_screen()
+		ScreenFade.transition_finished.connect(on_done, CONNECT_ONE_SHOT)
 		ScreenFade.fade_out_and_in(swap)
+
+func _enter_active_screen() -> void:
+	if host.get_child_count() == 0:
+		return
+	var scr: Control = host.get_child(0)
+	UiMotion.play_screen_enter(scr)

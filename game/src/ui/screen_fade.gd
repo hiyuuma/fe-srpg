@@ -3,6 +3,7 @@ extends CanvasLayer
 
 var rect: ColorRect
 var tweening: bool = false
+signal transition_finished
 
 const FADE_OUT_SEC := 0.35
 const FADE_IN_SEC := 0.4
@@ -33,3 +34,4 @@ func fade_out_and_in(mid: Callable) -> void:
 func _on_fade_done() -> void:
 	rect.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	tweening = false
+	transition_finished.emit()

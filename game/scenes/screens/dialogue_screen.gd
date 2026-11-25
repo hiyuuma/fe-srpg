@@ -3,6 +3,7 @@ extends Control
 
 const PortraitDB = preload("res://src/ui/portrait_db.gd")
 const DialoguePlayer = preload("res://src/core/dialogue.gd")
+const UiMotion = preload("res://src/ui/ui_motion.gd")
 
 var player: DialoguePlayer
 var auto_timer: float = 0.0
@@ -94,6 +95,7 @@ func _build_ui() -> void:
 		player.set_auto(not player.auto))
 	_add_btn(bar, "ログ", _toggle_backlog)
 	inner.add_child(bar)
+	UiMotion.play_panel_enter(box)
 
 func _make_bust(left: bool) -> TextureRect:
 	var t := TextureRect.new()

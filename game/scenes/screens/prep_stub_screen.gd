@@ -1,5 +1,7 @@
 extends Control
 
+const UiMotion = preload("res://src/ui/ui_motion.gd")
+
 func _ready() -> void:
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	var panel := PanelContainer.new()
@@ -9,6 +11,7 @@ func _ready() -> void:
 	panel.offset_right = 360
 	panel.offset_bottom = 160
 	add_child(panel)
+	UiMotion.play_panel_enter(panel)
 	var vb := VBoxContainer.new()
 	panel.add_child(vb)
 	var title := Label.new()
