@@ -16,7 +16,12 @@ for f in "$REPO/assets/tiles"/TILE_*.png; do
   [ -e "$f" ] || continue
   ln -sfn "$f" "$ROOT/assets/tiles/"
 done
-echo "Linked portraits, art-gate, and tiles into $ROOT/assets/"
+mkdir -p "$ROOT/assets/fonts"
+for f in "$REPO/assets/fonts"/*; do
+  [ -e "$f" ] || continue
+  ln -sfn "$f" "$ROOT/assets/fonts/"
+done
+echo "Linked portraits, art-gate, tiles, and fonts into $ROOT/assets/"
 # Title key art (Phase 7)
 [ -e "$REPO/assets/title-key-art.png" ] && ln -sfn "$REPO/assets/title-key-art.png" "$ROOT/assets/title-key-art.png"
 
