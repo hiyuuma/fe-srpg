@@ -23,5 +23,7 @@ func _ready() -> void:
 	var go := Button.new()
 	go.text = "演習場へ"
 	go.custom_minimum_size.y = 44
-	go.pressed.connect(func(): GameFlow.on_prep_finished())
+	go.pressed.connect(func():
+		AudioManager.play_se("decide")
+		GameFlow.on_prep_finished())
 	vb.add_child(go)

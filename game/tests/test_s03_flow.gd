@@ -36,6 +36,7 @@ func run() -> void:
 	gf.begin_new_game()
 	drive_to_end(256)
 	var want := [
+		Ph.DIALOGUE,                                               # prologue story
 		Ph.DIALOGUE, Ph.PREP, Ph.MAP, Ph.DIALOGUE, Ph.BASE,      # prologue + first base
 		Ph.DIALOGUE, Ph.PREP, Ph.MAP, Ph.DIALOGUE, Ph.BASE,      # ch1 + academy base
 		Ph.DIALOGUE, Ph.PREP, Ph.MAP, Ph.DIALOGUE, Ph.BASE,      # ch2 + academy base
@@ -60,7 +61,9 @@ func run() -> void:
 	gf = mkflow()
 	phases = []
 	gf.begin_new_game()
-	eq(gf.current_dialogue_id, "prologue_intro", "first dialogue id")
+	eq(gf.current_dialogue_id, "prologue", "first dialogue id (prologue.json)")
+	gf.on_dialogue_finished()
+	eq(gf.current_dialogue_id, "prologue_intro", "序章 intro after prologue")
 	gf.on_dialogue_finished()
 	eq(gf.current_map_id, "prologue_training", "first map id")
 	gf.on_prep_finished()
@@ -77,6 +80,7 @@ func run() -> void:
 	ren.level = 5; ren.weapon_id = "iron_sword"; ren.stats = {"hp": 20}
 	gf.begin_new_game()
 	# capture ren at the prologue victory, then walk the rest with no captures
+	gf.on_dialogue_finished()
 	gf.on_dialogue_finished()
 	gf.on_prep_finished()
 	gf.on_map_victory([ren])
@@ -96,7 +100,7 @@ func run() -> void:
 	ok(gf2.continue_game(), "continue_game loads save")
 	eq(gf2.step_index, saved_step, "continue resumes same step")
 	eq(phases.back(), Ph.DIALOGUE, "continue lands on dialogue phase")
-	eq(gf2.current_dialogue_id, "prologue_intro", "continue same dialogue")
+	eq(gf2.current_dialogue_id, "prologue", "continue same dialogue")
 
 	# missing save -> false
 	DirAccess.remove_absolute(GameFlowScript.SAVE_PATH)

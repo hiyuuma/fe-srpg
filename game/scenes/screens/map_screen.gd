@@ -53,6 +53,7 @@ func _ready() -> void:
 	cbt = Combat.new(GameFlow.db)
 	ai = EnemyAI.new(GameFlow.db)
 	_build_ui()
+	AudioManager.play_bgm(AudioManager.bgm_for_map_phase(false, map_data))
 	_begin_player_turn()
 
 ## Keep levels/exp/stats gained in earlier chapters (roster survives via GameFlow).
@@ -121,6 +122,7 @@ func _build_ui() -> void:
 	board.tile_clicked.connect(_on_tile)
 	board.tile_hovered.connect(_on_hover)
 	board.cancel_requested.connect(_cancel_step)
+	board.cursor_moved.connect(func(_c): AudioManager.play_se("cursor"))
 	add_child(board)
 	forecast_panel = _make_side_panel()
 	forecast_panel.visible = false
@@ -143,14 +145,36 @@ func _add_top_btn(parent: Node, text: String, cb: Callable) -> void:
 func _make_side_panel() -> PanelContainer:
 	var p := PanelContainer.new()
 	p.set_anchors_and_offsets_preset(Control.PRESET_CENTER_RIGHT)
-	p.offset_left = -320
-	p.offset_top = -200
+	p.offset_left = -340
+	p.offset_top = -240
 	p.offset_right = -16
-	p.offset_bottom = 200
+	p.offset_bottom = 240
+	var inner_style := StyleBoxFlat.new()
+	inner_style.bg_color = Color(0.05, 0.06, 0.1, 0.94)
+	inner_style.border_color = Color(0.45, 0.55, 0.72, 0.65)
+	inner_style.set_border_width_all(2)
+	inner_style.set_corner_radius_all(6)
+	inner_style.content_margin_left = 14
+	inner_style.content_margin_right = 14
+	inner_style.content_margin_top = 12
+	inner_style.content_margin_bottom = 12
+	p.add_theme_stylebox_override("panel", inner_style)
 	var vb := VBoxContainer.new()
+	vb.add_theme_constant_override("separation", 8)
 	p.add_child(vb)
+	var head := Label.new()
+	head.text = "戦闘予測"
+	head.add_theme_font_size_override("font_size", 22)
+	vb.add_child(head)
 	vb.set_meta("body", Label.new())
+	vb.get_meta("body").autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	vb.add_child(vb.get_meta("body"))
+	var att_row := _forecast_hp_row("攻撃側")
+	vb.add_child(att_row)
+	vb.set_meta("att_bar", att_row.get_meta("bar"))
+	var def_row := _forecast_hp_row("防御側")
+	vb.add_child(def_row)
+	vb.set_meta("def_bar", def_row.get_meta("bar"))
 	var ok := Button.new()
 	ok.text = "攻撃実行"
 	ok.custom_minimum_size.y = 44
@@ -162,6 +186,29 @@ func _make_side_panel() -> PanelContainer:
 	cancel.pressed.connect(_cancel_attack)
 	vb.add_child(cancel)
 	return p
+
+func _forecast_hp_row(caption: String) -> VBoxContainer:
+	var v := VBoxContainer.new()
+	var cap := Label.new()
+	cap.text = caption
+	cap.add_theme_font_size_override("font_size", 14)
+	cap.add_theme_color_override("font_color", Color(0.75, 0.8, 0.9))
+	v.add_child(cap)
+	var bar := ProgressBar.new()
+	bar.custom_minimum_size = Vector2(0, 16)
+	bar.max_value = 100
+	bar.show_percentage = false
+	var sb := StyleBoxFlat.new()
+	sb.bg_color = Color(0.08, 0.09, 0.12)
+	sb.set_corner_radius_all(3)
+	bar.add_theme_stylebox_override("background", sb)
+	var fill := StyleBoxFlat.new()
+	fill.bg_color = Color(0.3, 0.82, 0.45)
+	fill.set_corner_radius_all(3)
+	bar.add_theme_stylebox_override("fill", fill)
+	v.add_child(bar)
+	v.set_meta("bar", bar)
+	return v
 
 func _make_result_panel() -> PanelContainer:
 	var p := PanelContainer.new()
@@ -359,10 +406,13 @@ func _show_forecast(att: Unit, def: Unit) -> void:
 	mode = ActionMode.FORECAST
 	forecast_data = cbt.forecast(att, def, grid)
 	forecast_panel.visible = true
+	AudioManager.play_se("decide")
 	var vb: VBoxContainer = forecast_panel.get_child(0)
 	var body: Label = vb.get_meta("body")
 	var fa: Dictionary = forecast_data["attacker"]
-	var lines := "戦闘予測\n与ダメ: %d  命中: %d%%  必殺: %d%%" % [fa["dmg"], fa["hit"], fa["crit"]]
+	var att_nm := PortraitDB.display_name(GameFlow.db, att.id)
+	var def_nm := PortraitDB.display_name(GameFlow.db, def.id)
+	var lines := "%s → %s\n与ダメ: %d  命中: %d%%  必殺: %d%%" % [att_nm, def_nm, fa["dmg"], fa["hit"], fa["crit"]]
 	if fa["attacks"] > 1:
 		lines += "\n追撃あり"
 	if forecast_data.get("defender"):
@@ -371,12 +421,27 @@ func _show_forecast(att: Unit, def: Unit) -> void:
 	else:
 		lines += "\n反撃なし"
 	body.text = lines
+	var att_bar: ProgressBar = vb.get_meta("att_bar")
+	var def_bar: ProgressBar = vb.get_meta("def_bar")
+	_set_forecast_hp_bar(att_bar, att, fa["dmg"])
+	var def_dmg := 0
+	if forecast_data.get("defender"):
+		def_dmg = forecast_data["defender"]["dmg"]
+	_set_forecast_hp_bar(def_bar, def, def_dmg)
+
+func _set_forecast_hp_bar(bar: ProgressBar, u: Unit, pending: int) -> void:
+	var mx := maxi(u.max_hp(), 1)
+	var after := clampi(u.hp - pending, 0, mx)
+	bar.max_value = mx
+	bar.value = after
 
 func _confirm_attack() -> void:
 	if selected == null or attack_target == null:
 		return
+	AudioManager.play_se("decide")
 	var before_hp := {"att": selected.hp, "def": attack_target.hp}
 	var res: Dictionary = CombatResolve.resolve_round(cbt, selected, attack_target, grid, rng)
+	AudioManager.play_se("hit")
 	forecast_panel.visible = false
 	selected.acted = true
 	_check_deaths()
@@ -549,6 +614,7 @@ func _recruit_target(target_id: String) -> void:
 		return
 
 func _cancel_attack() -> void:
+	AudioManager.play_se("cancel")
 	forecast_panel.visible = false
 	mode = ActionMode.ATTACK
 	attack_target = null
@@ -583,6 +649,8 @@ func _enemy_phase() -> void:
 func _check_deaths() -> void:
 	for u in units:
 		if u.hp <= 0:
+			if u.is_alive():
+				AudioManager.play_se("defeat")
 			u.alive = false
 			u.hp = 0
 		if not u.is_alive() and u.flag_on_death != "":

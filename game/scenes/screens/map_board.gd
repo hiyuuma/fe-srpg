@@ -4,6 +4,7 @@ extends Control
 signal tile_clicked(cell: Vector2i)
 signal tile_hovered(cell: Vector2i)
 signal cancel_requested()
+signal cursor_moved(cell: Vector2i)
 
 const TerrainPalette = preload("res://src/ui/terrain_palette.gd")
 const UnitMapIcon = preload("res://src/ui/unit_map_icon.gd")
@@ -98,6 +99,7 @@ func _input(event: InputEvent) -> void:
 			KEY_DOWN, KEY_S: d = Vector2i(0, 1)
 		if d != Vector2i.ZERO:
 			cursor = (cursor + d).clamp(Vector2i.ZERO, Vector2i(grid.width - 1, grid.height - 1))
+			cursor_moved.emit(cursor)
 			queue_redraw()
 
 func _clamp_cam() -> void:
@@ -161,6 +163,11 @@ func _draw_unit(u: Unit) -> void:
 		draw_rect(r, Color.BLACK, false, 1.0)
 		var initial := u.id.substr(0, 1).to_upper()
 		draw_string(ThemeDB.fallback_font, r.position + Vector2(8, r.size.y - 10), initial, HORIZONTAL_ALIGNMENT_LEFT, -1, int(18 * zoom))
-	var hp_r := Rect2(r.position, Vector2(r.size.x * float(u.hp) / float(u.max_hp()), 4))
-	draw_rect(hp_r, Color(0.2, 0.85, 0.35))
-	draw_rect(Rect2(r.position, Vector2(r.size.x, 4)), Color(0.1, 0.1, 0.1, 0.8))
+	var mx := maxi(u.max_hp(), 1)
+	var ratio := clampf(float(u.hp) / float(mx), 0.0, 1.0)
+	var bar_h := 6.0 * zoom
+	var bar_bg := Rect2(r.position + Vector2(0, r.size.y - bar_h - 2), Vector2(r.size.x, bar_h))
+	draw_rect(bar_bg, Color(0.04, 0.05, 0.08, 0.92))
+	var fill_col := Color(0.28, 0.88, 0.42) if ratio > 0.35 else Color(0.95, 0.52, 0.22)
+	draw_rect(Rect2(bar_bg.position, Vector2(bar_bg.size.x * ratio, bar_bg.size.y)), fill_col)
+	draw_rect(bar_bg, Color(0.82, 0.86, 0.95, 0.45), false, maxf(1.0, zoom * 0.5))

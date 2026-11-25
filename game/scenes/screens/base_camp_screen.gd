@@ -155,8 +155,12 @@ func _train_ren() -> void:
 		if u.id == "ren":
 			ren = u
 			break
-	if ren and camp.train(ren, "ren"):
-		_sync_ap(ap_label)
+	if ren:
+		var lv0 := ren.level
+		if camp.train(ren, "ren"):
+			_sync_ap(ap_label)
+			if ren.level > lv0:
+				AudioManager.play_se("levelup")
 
 ## B03: 追悼メモ — flags saved as fell_<id> / saved_<id> reach the
 ## next camp so the map's outcome follows the army into the bivouac.
