@@ -19,3 +19,8 @@ done
 echo "Linked portraits, art-gate, and tiles into $ROOT/assets/"
 # Title key art (Phase 7)
 [ -e "$REPO/assets/title-key-art.png" ] && ln -sfn "$REPO/assets/title-key-art.png" "$ROOT/assets/title-key-art.png"
+
+# Audio (Phase 7)
+mkdir -p "$ROOT/assets/audio/bgm" "$ROOT/assets/audio/se"
+for f in "$REPO/assets/audio/bgm"/*.mp3; do [ -e "$f" ] && ln -sfn "$f" "$ROOT/assets/audio/bgm/"; done
+for f in "$REPO/assets/audio/se"/*.wav; do [ -e "$f" ] && ln -sfn "$f" "$ROOT/assets/audio/se/"; done
