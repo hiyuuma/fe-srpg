@@ -22,5 +22,6 @@ func _ready() -> void:
 	vb.add_child(body)
 	var go := Button.new()
 	go.text = "演習場へ"
+	go.custom_minimum_size.y = 44
 	go.pressed.connect(func(): GameFlow.on_prep_finished())
 	vb.add_child(go)

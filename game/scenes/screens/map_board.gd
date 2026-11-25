@@ -3,19 +3,30 @@ extends Control
 
 signal tile_clicked(cell: Vector2i)
 signal tile_hovered(cell: Vector2i)
+signal cancel_requested()
 
 const TerrainPalette = preload("res://src/ui/terrain_palette.gd")
 const UnitMapIcon = preload("res://src/ui/unit_map_icon.gd")
 
 var grid: MapGrid
+var db: DataDB                    # injected by map_screen (avoids autoload dependency)
 var units: Array = []
 var cursor: Vector2i = Vector2i.ZERO
 var move_range: Dictionary = {}
+var hover_range: Dictionary = {}     # preview-only range shown while hovering a unit
 var path_cells: Array = []
 var relics: Array = []              # B03 aftermath relic markers {pos,name}
 var tile_px: float = 48.0
 var cam_offset: Vector2 = Vector2.ZERO
 var zoom: float = 1.0
+var hover_cell: Vector2i = Vector2i(-1, -1)
+
+# Drag state: a press within this radius still counts as a click on release;
+# beyond it the gesture becomes a camera pan (mouse drag / touch drag).
+const DRAG_THRESHOLD := 10.0
+var _press_button: int = 0
+var _press_pos: Vector2 = Vector2.ZERO
+var _dragging: bool = false
 
 const FACTION_COL := {"player": Color(0.25, 0.45, 0.85), "enemy": Color(0.85, 0.3, 0.25)}
 const TYPE_COL := {
@@ -32,21 +43,52 @@ func _ready() -> void:
 	set_process_input(true)
 
 func _input(event: InputEvent) -> void:
-	if event is InputEventMouseButton and event.pressed:
-		if event.button_index == MOUSE_BUTTON_WHEEL_UP:
-			zoom = clampf(zoom * 1.1, 0.5, 2.5)
-			queue_redraw()
-		elif event.button_index == MOUSE_BUTTON_WHEEL_DOWN:
-			zoom = clampf(zoom / 1.1, 0.5, 2.5)
-			queue_redraw()
-		elif event.button_index == MOUSE_BUTTON_LEFT:
+	if event is InputEventMouseButton:
+		if event.pressed:
+			if event.button_index == MOUSE_BUTTON_WHEEL_UP:
+				zoom = clampf(zoom * 1.1, 0.5, 2.5)
+				_clamp_cam()
+				queue_redraw()
+			elif event.button_index == MOUSE_BUTTON_WHEEL_DOWN:
+				zoom = clampf(zoom / 1.1, 0.5, 2.5)
+				_clamp_cam()
+				queue_redraw()
+			elif event.button_index in [MOUSE_BUTTON_LEFT, MOUSE_BUTTON_RIGHT, MOUSE_BUTTON_MIDDLE]:
+				_press_button = event.button_index
+				_press_pos = event.position
+				_dragging = false
+		else:
+			var was_drag := _dragging
+			_dragging = false
+			var btn := _press_button
+			_press_button = 0
+			if was_drag:
+				return
 			var cell := _pixel_to_cell(event.position)
-			if grid and grid.in_bounds(cell):
-				tile_clicked.emit(cell)
+			match btn:
+				MOUSE_BUTTON_LEFT:
+					if grid and grid.in_bounds(cell):
+						tile_clicked.emit(cell)
+				MOUSE_BUTTON_RIGHT:
+					cancel_requested.emit()
 	if event is InputEventMouseMotion:
+		if _press_button != 0:
+			if not _dragging and event.position.distance_to(_press_pos) > DRAG_THRESHOLD:
+				_dragging = true
+			if _dragging:
+				cam_offset += event.relative
+				_clamp_cam()
+				queue_redraw()
+				return
 		var cell := _pixel_to_cell(event.position)
 		if grid and grid.in_bounds(cell):
+			if cell != hover_cell:
+				hover_cell = cell
+				queue_redraw()
 			tile_hovered.emit(cell)
+		elif hover_cell != Vector2i(-1, -1):
+			hover_cell = Vector2i(-1, -1)
+			queue_redraw()
 	if event is InputEventKey and event.pressed:
 		var d := Vector2i.ZERO
 		match event.keycode:
@@ -57,6 +99,13 @@ func _input(event: InputEvent) -> void:
 		if d != Vector2i.ZERO:
 			cursor = (cursor + d).clamp(Vector2i.ZERO, Vector2i(grid.width - 1, grid.height - 1))
 			queue_redraw()
+
+func _clamp_cam() -> void:
+	if grid == null:
+		return
+	var map_px := Vector2(grid.width, grid.height) * tile_px * zoom
+	var lo := Vector2(minf(0.0, size.x - map_px.x), minf(0.0, size.y - map_px.y))
+	cam_offset = cam_offset.clamp(lo - Vector2.ONE * tile_px * zoom, Vector2.ONE * tile_px * zoom * 2.0)
 
 func _pixel_to_cell(p: Vector2) -> Vector2i:
 	var local := (p - cam_offset) / (tile_px * zoom)
@@ -71,6 +120,12 @@ func _draw() -> void:
 			TerrainPalette.draw_tile(self, rect, grid.terrain_at(Vector2i(x, y)))
 			if move_range.has(Vector2i(x, y)):
 				draw_rect(rect, Color(0.2, 0.6, 1.0, 0.35))
+			elif hover_range.has(Vector2i(x, y)):
+				draw_rect(rect, Color(0.2, 0.6, 1.0, 0.18))
+	if grid.in_bounds(hover_cell):
+		var hr := Rect2(Vector2(hover_cell) * tile_px * zoom + cam_offset, Vector2.ONE * tile_px * zoom)
+		draw_rect(hr, Color(1, 1, 1, 0.16))
+		draw_rect(hr, Color(1, 1, 1, 0.5), false, 1.5)
 	for c in path_cells:
 		var rect := Rect2(Vector2(c.x, c.y) * tile_px * zoom + cam_offset, Vector2.ONE * tile_px * zoom)
 		draw_rect(rect, Color(1, 1, 0.35, 0.45))
@@ -89,7 +144,7 @@ func _draw() -> void:
 func _draw_unit(u: Unit) -> void:
 	var p := Vector2(u.pos) * tile_px * zoom + cam_offset
 	var r := Rect2(p + Vector2(4, 4), Vector2(tile_px * zoom - 8, tile_px * zoom - 8))
-	var w: Dictionary = GameFlow.db.weapon(u.weapon_id)
+	var w: Dictionary = db.weapon(u.weapon_id) if db else {}
 	var col: Color = TYPE_COL.get(w.get("type", ""), FACTION_COL.get(u.faction, Color.GRAY))
 	var face := UnitMapIcon.texture_for(u.id)
 	if face:

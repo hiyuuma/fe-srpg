@@ -113,11 +113,14 @@ func _build_ui() -> void:
 		add_child(preload("res://scenes/screens/settings_panel.gd").new()))
 	board = preload("res://scenes/screens/map_board.gd").new()
 	board.grid = grid
+	board.db = GameFlow.db
 	board.units = units
 	board.cursor = Vector2i(3, 6)
 	board.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	board.offset_top = 48
 	board.tile_clicked.connect(_on_tile)
+	board.tile_hovered.connect(_on_hover)
+	board.cancel_requested.connect(_cancel_step)
 	add_child(board)
 	forecast_panel = _make_side_panel()
 	forecast_panel.visible = false
@@ -133,6 +136,7 @@ func _build_ui() -> void:
 func _add_top_btn(parent: Node, text: String, cb: Callable) -> void:
 	var b := Button.new()
 	b.text = text
+	b.custom_minimum_size.y = 44   # minimum touch tap target
 	b.pressed.connect(cb)
 	parent.add_child(b)
 
@@ -149,10 +153,12 @@ func _make_side_panel() -> PanelContainer:
 	vb.add_child(vb.get_meta("body"))
 	var ok := Button.new()
 	ok.text = "攻撃実行"
+	ok.custom_minimum_size.y = 44
 	ok.pressed.connect(_confirm_attack)
 	vb.add_child(ok)
 	var cancel := Button.new()
 	cancel.text = "やめる"
+	cancel.custom_minimum_size.y = 44
 	cancel.pressed.connect(_cancel_attack)
 	vb.add_child(cancel)
 	return p
@@ -170,6 +176,7 @@ func _make_result_panel() -> PanelContainer:
 	vb.add_child(vb.get_meta("body"))
 	var ok := Button.new()
 	ok.text = "OK"
+	ok.custom_minimum_size.y = 44
 	ok.pressed.connect(func(): result_panel.visible = false)
 	vb.add_child(ok)
 	return p
@@ -243,7 +250,9 @@ func _on_tile(cell: Vector2i) -> void:
 					_execute_move(path_preview)
 		ActionMode.ATTACK:
 			var tgt := _unit_at(cell)
-			if tgt and tgt.faction == "enemy" and selected and cbt.in_range(selected, tgt):
+			if tgt == selected:
+				_wait_unit()
+			elif tgt and tgt.faction == "enemy" and selected and cbt.in_range(selected, tgt):
 				attack_target = tgt
 				if _can_talk_to(tgt):
 					_show_persuade_choice(tgt)
@@ -253,9 +262,57 @@ func _on_tile(cell: Vector2i) -> void:
 			pass
 	_refresh_board()
 
+## Mouse hover: highlight the tile, preview a unit's move range in SELECT,
+## and live-preview the path in MOVE mode.
+func _on_hover(cell: Vector2i) -> void:
+	if turn_side != "player":
+		return
+	match mode:
+		ActionMode.SELECT:
+			var u := _unit_at(cell)
+			if u and u.faction == "player" and not u.acted:
+				if not _hover_preview_for(u):
+					board.hover_range = grid.reachable_range(u.pos, u.mov(GameFlow.db), u.flyer, _enemy_block())
+					_hover_src = u
+					board.queue_redraw()
+			elif board.hover_range or _hover_src:
+				_clear_hover_preview()
+		ActionMode.MOVE:
+			if selected and move_cost_map.has(cell):
+				var p: Array = grid.find_path(selected.pos, cell, move_cost_map, selected.flyer, _enemy_block())
+				if p != path_preview:
+					path_preview = p
+					_refresh_board()
+		_:
+			if board.hover_range or _hover_src:
+				_clear_hover_preview()
+
+var _hover_src: Unit = null
+
+func _hover_preview_for(u: Unit) -> bool:
+	return _hover_src == u and not board.hover_range.is_empty()
+
+func _clear_hover_preview() -> void:
+	_hover_src = null
+	board.hover_range = {}
+	board.queue_redraw()
+
+## Unit waits in place (post-move confirm when no attack is wanted).
+func _wait_unit() -> void:
+	if selected == null:
+		return
+	selected.acted = true
+	mode = ActionMode.SELECT
+	selected = null
+	attack_target = null
+	_refresh_board()
+	if _all_player_acted():
+		_enemy_phase()
+
 func _select_unit(u: Unit) -> void:
 	selected = u
 	mode = ActionMode.MOVE
+	_clear_hover_preview()
 	move_cost_map = grid.reachable_range(u.pos, u.mov(GameFlow.db), u.flyer, _enemy_block())
 	path_preview = []
 	_refresh_board()
@@ -364,16 +421,19 @@ func _make_persuade_panel() -> PanelContainer:
 	vb.add_child(vb.get_meta("body"))
 	var talk := Button.new()
 	talk.text = "会話"
+	talk.custom_minimum_size.y = 44
 	talk.pressed.connect(_do_boss_talk)
 	vb.add_child(talk)
 	var atk := Button.new()
 	atk.text = "攻撃"
+	atk.custom_minimum_size.y = 44
 	atk.pressed.connect(func():
 		persuade_panel.visible = false
 		_show_forecast(selected, attack_target))
 	vb.add_child(atk)
 	var cancel := Button.new()
 	cancel.text = "やめる"
+	cancel.custom_minimum_size.y = 44
 	cancel.pressed.connect(func():
 		persuade_panel.visible = false
 		mode = ActionMode.ATTACK)
@@ -606,12 +666,30 @@ func _rewind() -> void:
 	GameFlow.support.from_dict(snap.get("supports", {}))
 	_begin_player_turn()
 
+## Right-click / Esc: step one level back — close an open panel, or
+## drop the current selection. Mirrors the keyboard cancel behaviour.
+func _cancel_step() -> void:
+	if persuade_panel.visible:
+		persuade_panel.visible = false
+		mode = ActionMode.ATTACK
+		return
+	if forecast_panel.visible:
+		forecast_panel.visible = false
+		mode = ActionMode.ATTACK
+		attack_target = null
+		return
+	mode = ActionMode.SELECT
+	selected = null
+	attack_target = null
+	move_cost_map = {}
+	path_preview = []
+	forecast_panel.visible = false
+	_refresh_board()
+
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventKey and event.pressed and event.keycode == KEY_U:
 		_open_status()
+	if event.is_action_pressed("ui_accept"):
+		_on_tile(board.cursor)
 	if event.is_action_pressed("ui_cancel"):
-		mode = ActionMode.SELECT
-		move_cost_map = {}
-		path_preview = []
-		forecast_panel.visible = false
-		_refresh_board()
+		_cancel_step()

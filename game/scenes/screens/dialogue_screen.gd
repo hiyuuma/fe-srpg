@@ -81,6 +81,7 @@ func _make_bust(left: bool) -> TextureRect:
 func _add_btn(parent: Node, label: String, cb: Callable) -> void:
 	var b := Button.new()
 	b.text = label
+	b.custom_minimum_size.y = 44   # minimum touch tap target
 	b.pressed.connect(cb)
 	parent.add_child(b)
 
@@ -93,6 +94,9 @@ func _process(delta: float) -> void:
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("ui_accept"):
+		_advance()
+	elif event is InputEventMouseButton and event.pressed \
+			and event.button_index == MOUSE_BUTTON_LEFT:
 		_advance()
 
 func _advance() -> void:

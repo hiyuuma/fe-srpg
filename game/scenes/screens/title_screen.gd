@@ -25,15 +25,18 @@ func _ready() -> void:
 	center.add_child(sub)
 	var start := Button.new()
 	start.text = "はじめから（序章）"
+	start.custom_minimum_size.y = 44
 	start.pressed.connect(func(): GameFlow.begin_new_game())
 	center.add_child(start)
 	var cont := Button.new()
 	cont.text = "つづきから（章区切りセーブ）"
+	cont.custom_minimum_size.y = 44
 	cont.disabled = not GameFlow.has_continue()
 	cont.pressed.connect(func(): GameFlow.continue_game())
 	center.add_child(cont)
 	var settings := Button.new()
 	settings.text = "設定（ロスト／巻き戻し）"
+	settings.custom_minimum_size.y = 44
 	settings.pressed.connect(_open_settings)
 	center.add_child(settings)
 

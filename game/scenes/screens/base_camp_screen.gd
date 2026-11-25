@@ -65,6 +65,7 @@ func _build() -> void:
 func _btn(label: String, cb: Callable) -> Button:
 	var b := Button.new()
 	b.text = label
+	b.custom_minimum_size.y = 44   # minimum touch tap target
 	b.pressed.connect(cb)
 	return b
 
