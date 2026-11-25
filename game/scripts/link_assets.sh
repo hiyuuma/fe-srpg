@@ -17,3 +17,5 @@ for f in "$REPO/assets/tiles"/TILE_*.png; do
   ln -sfn "$f" "$ROOT/assets/tiles/"
 done
 echo "Linked portraits, art-gate, and tiles into $ROOT/assets/"
+# Title key art (Phase 7)
+[ -e "$REPO/assets/title-key-art.png" ] && ln -sfn "$REPO/assets/title-key-art.png" "$ROOT/assets/title-key-art.png"
