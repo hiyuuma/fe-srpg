@@ -19,23 +19,36 @@ func _ready() -> void:
 	_on_phase(GameFlow.Phase.TITLE)
 
 func _on_phase(phase: int) -> void:
-	for c in host.get_children():
-		c.queue_free()
-	var scr: Control
-	match phase:
-		GameFlow.Phase.TITLE:
-			scr = TitleScreen.new()
-		GameFlow.Phase.DIALOGUE:
-			scr = DialogueScreen.new()
-		GameFlow.Phase.PREP:
-			scr = PrepStubScreen.new()
-		GameFlow.Phase.MAP:
-			scr = MapScreen.new()
-		GameFlow.Phase.BASE:
-			scr = BaseCampScreen.new()
-		GameFlow.Phase.END:
-			scr = NextStubScreen.new()
-		_:
-			scr = TitleScreen.new()
-	scr.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-	host.add_child(scr)
+	var swap := func() -> void:
+		for c in host.get_children():
+			c.queue_free()
+		var scr: Control
+		match phase:
+			GameFlow.Phase.TITLE:
+				scr = TitleScreen.new()
+				AudioManager.play_bgm(AudioManager.BgmKind.TITLE)
+			GameFlow.Phase.DIALOGUE:
+				scr = DialogueScreen.new()
+				AudioManager.play_bgm(AudioManager.BgmKind.CALM)
+			GameFlow.Phase.PREP:
+				scr = PrepStubScreen.new()
+				AudioManager.play_bgm(AudioManager.BgmKind.BATTLE)
+			GameFlow.Phase.MAP:
+				scr = MapScreen.new()
+			GameFlow.Phase.BASE:
+				scr = BaseCampScreen.new()
+				var kind := AudioManager.BgmKind.CAMP
+				if GameFlow.current_base_kind == "academy":
+					kind = AudioManager.BgmKind.CALM
+				AudioManager.play_bgm(kind)
+			GameFlow.Phase.END:
+				scr = NextStubScreen.new()
+				AudioManager.play_bgm(AudioManager.BgmKind.CALM)
+			_:
+				scr = TitleScreen.new()
+		scr.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+		host.add_child(scr)
+	if host.get_child_count() == 0:
+		swap.call()
+	else:
+		ScreenFade.fade_out_and_in(swap)

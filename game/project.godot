@@ -10,6 +10,11 @@ config/features=PackedStringArray("4.7")
 [autoload]
 
 GameFlow="*res://src/ui/game_flow.gd"
+GameSettings="*res://src/ui/game_settings.gd"
+AudioManager="*res://src/ui/audio_manager.gd"
+DialogueReadState="*res://src/ui/dialogue_read_state.gd"
+ScreenFade="*res://src/ui/screen_fade.gd"
+UIBootstrap="*res://src/ui/ui_bootstrap.gd"
 
 [display]
 

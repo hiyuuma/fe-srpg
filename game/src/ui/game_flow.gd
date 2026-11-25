@@ -12,6 +12,7 @@ signal phase_changed(phase: Phase)
 ## Campaign script. Each step advances the shared state machine.
 ## kinds: dialogue / map / base / timeskip / end
 const SLICE_SCRIPT := [
+	{"kind": "dialogue", "id": "prologue"},
 	{"kind": "dialogue", "id": "prologue_intro"},
 	{"kind": "map", "id": "prologue_training"},
 	{"kind": "dialogue", "id": "prologue_outro"},
