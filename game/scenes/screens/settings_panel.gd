@@ -36,6 +36,14 @@ func _ready() -> void:
 	vb.add_child(_slider_row(0.0, 1.0, GameSettings.se_volume, func(v: float):
 		GameSettings.se_volume = v
 		GameSettings.save()))
+	var anim := CheckButton.new()
+	anim.text = "戦闘アニメーション"
+	anim.button_pressed = GameSettings.battle_animation
+	anim.toggled.connect(func(on: bool):
+		GameSettings.battle_animation = on
+		GameSettings.save()
+		AudioManager.play_se("cursor"))
+	vb.add_child(anim)
 	var hint := Label.new()
 	hint.text = "マップ画面でターン開始時のスナップショットへ復帰できます。"
 	hint.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
