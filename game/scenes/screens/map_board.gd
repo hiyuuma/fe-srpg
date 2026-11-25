@@ -21,6 +21,11 @@ var tile_px: float = 48.0
 var cam_offset: Vector2 = Vector2.ZERO
 var zoom: float = 1.0
 var hover_cell: Vector2i = Vector2i(-1, -1)
+var danger_cells: Dictionary = {}      # cells within enemy attack range (8B)
+var selected_pos: Vector2i = Vector2i(-1, -1)
+var input_locked: bool = false
+var unit_anim_pos: Dictionary = {}     # unit id -> fractional cell position while moving
+var anim_time: float = 0.0
 
 # Drag state: a press within this radius still counts as a click on release;
 # beyond it the gesture becomes a camera pan (mouse drag / touch drag).
@@ -28,6 +33,11 @@ const DRAG_THRESHOLD := 10.0
 var _press_button: int = 0
 var _press_pos: Vector2 = Vector2.ZERO
 var _dragging: bool = false
+
+# Pinch zoom (two-finger); reset when fewer than two touches remain.
+var _active_touches: Dictionary = {}
+var _pinch_base_dist: float = -1.0
+var _pinch_base_zoom: float = 1.0
 
 const FACTION_COL := {"player": Color(0.25, 0.45, 0.85), "enemy": Color(0.85, 0.3, 0.25)}
 const TYPE_COL := {
@@ -42,8 +52,42 @@ const TYPE_COL := {
 func _ready() -> void:
 	mouse_filter = Control.MOUSE_FILTER_STOP
 	set_process_input(true)
+	set_process(true)
+
+func _process(delta: float) -> void:
+	anim_time += delta
+	queue_redraw()
+
+func set_unit_anim(uid: String, cell_pos: Vector2) -> void:
+	unit_anim_pos[uid] = cell_pos
+
+func clear_unit_anim(uid: String) -> void:
+	unit_anim_pos.erase(uid)
 
 func _input(event: InputEvent) -> void:
+	if input_locked:
+		return
+	if event is InputEventMagnifyGesture:
+		zoom = clampf(zoom * event.factor, 0.5, 2.5)
+		_clamp_cam()
+		queue_redraw()
+		return
+	if event is InputEventScreenTouch:
+		if event.pressed:
+			_active_touches[event.index] = event.position
+		else:
+			_active_touches.erase(event.index)
+			if _active_touches.size() < 2:
+				_pinch_base_dist = -1.0
+		if _active_touches.size() == 2:
+			_apply_pinch()
+		return
+	if event is InputEventScreenDrag:
+		if _active_touches.has(event.index):
+			_active_touches[event.index] = event.position
+		if _active_touches.size() == 2:
+			_apply_pinch()
+		return
 	if event is InputEventMouseButton:
 		if event.pressed:
 			if event.button_index == MOUSE_BUTTON_WHEEL_UP:
@@ -102,6 +146,22 @@ func _input(event: InputEvent) -> void:
 			cursor_moved.emit(cursor)
 			queue_redraw()
 
+func _apply_pinch() -> void:
+	var keys: Array = _active_touches.keys()
+	if keys.size() != 2:
+		_pinch_base_dist = -1.0
+		return
+	var p0: Vector2 = _active_touches[keys[0]]
+	var p1: Vector2 = _active_touches[keys[1]]
+	var dist := p0.distance_to(p1)
+	if _pinch_base_dist < 0.0:
+		_pinch_base_dist = dist
+		_pinch_base_zoom = zoom
+		return
+	if _pinch_base_dist > 4.0:
+		zoom = clampf(_pinch_base_zoom * (dist / _pinch_base_dist), 0.5, 2.5)
+		_clamp_cam()
+
 func _clamp_cam() -> void:
 	if grid == null:
 		return
@@ -124,10 +184,14 @@ func _draw() -> void:
 				draw_rect(rect, Color(0.2, 0.6, 1.0, 0.35))
 			elif hover_range.has(Vector2i(x, y)):
 				draw_rect(rect, Color(0.2, 0.6, 1.0, 0.18))
+	for c in danger_cells:
+		var dr := Rect2(Vector2(c) * tile_px * zoom + cam_offset, Vector2.ONE * tile_px * zoom)
+		draw_rect(dr, Color(0.92, 0.18, 0.22, 0.28))
 	if grid.in_bounds(hover_cell):
+		var pulse := 0.12 + 0.1 * (sin(anim_time * 4.5) * 0.5 + 0.5)
 		var hr := Rect2(Vector2(hover_cell) * tile_px * zoom + cam_offset, Vector2.ONE * tile_px * zoom)
-		draw_rect(hr, Color(1, 1, 1, 0.16))
-		draw_rect(hr, Color(1, 1, 1, 0.5), false, 1.5)
+		draw_rect(hr, Color(1, 1, 1, pulse))
+		draw_rect(hr, Color(1, 1, 1, 0.35 + pulse), false, 1.5)
 	for c in path_cells:
 		var rect := Rect2(Vector2(c.x, c.y) * tile_px * zoom + cam_offset, Vector2.ONE * tile_px * zoom)
 		draw_rect(rect, Color(1, 1, 0.35, 0.45))
@@ -144,7 +208,13 @@ func _draw() -> void:
 		_draw_unit(u)
 
 func _draw_unit(u: Unit) -> void:
-	var p := Vector2(u.pos) * tile_px * zoom + cam_offset
+	var cell := Vector2(u.pos)
+	if unit_anim_pos.has(u.id):
+		cell = unit_anim_pos[u.id]
+	var bounce := 0.0
+	if u.pos == selected_pos and not unit_anim_pos.has(u.id):
+		bounce = -5.0 * zoom * sin(anim_time * 5.0)
+	var p := cell * tile_px * zoom + cam_offset + Vector2(0, bounce)
 	var r := Rect2(p + Vector2(4, 4), Vector2(tile_px * zoom - 8, tile_px * zoom - 8))
 	var w: Dictionary = db.weapon(u.weapon_id) if db else {}
 	var col: Color = TYPE_COL.get(w.get("type", ""), FACTION_COL.get(u.faction, Color.GRAY))
