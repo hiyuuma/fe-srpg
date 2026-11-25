@@ -9,6 +9,8 @@ const EnemyAI = preload("res://src/core/enemy_ai.gd")
 const SaveSystem = preload("res://src/core/save_system.gd")
 const DialoguePlayer = preload("res://src/core/dialogue.gd")
 const PortraitDB = preload("res://src/ui/portrait_db.gd")
+const BattleScene = preload("res://scenes/screens/battle_scene.gd")
+const Growth = preload("res://src/core/growth.gd")
 
 enum ActionMode { SELECT, MOVE, ATTACK, FORECAST }
 
@@ -39,6 +41,8 @@ var battle_over: bool = false
 var relics: Array = []              # B03 aftermath relic markers {pos,name}
 var pending_fall: Array = []        # B03 queued chN_fall_* dialogue ids
 var pending_victory: bool = false   # deferred until fall dialogue closed
+var growth: Growth                  # F04 EXP awards (own RNG, combat RNG untouched)
+var battle_animating: bool = false  # input lock while the battle scene plays
 
 func _ready() -> void:
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
@@ -52,6 +56,7 @@ func _ready() -> void:
 	_apply_init_supports()
 	cbt = Combat.new(GameFlow.db)
 	ai = EnemyAI.new(GameFlow.db)
+	growth = Growth.new(GameFlow.db, randi())
 	_build_ui()
 	AudioManager.play_bgm(AudioManager.bgm_for_map_phase(false, map_data))
 	_begin_player_turn()
@@ -282,6 +287,8 @@ func _refresh_board() -> void:
 	board.queue_redraw()
 
 func _on_tile(cell: Vector2i) -> void:
+	if battle_animating:
+		return
 	board.cursor = cell
 	if turn_side != "player":
 		return
@@ -439,24 +446,67 @@ func _confirm_attack() -> void:
 	if selected == null or attack_target == null:
 		return
 	AudioManager.play_se("decide")
-	var before_hp := {"att": selected.hp, "def": attack_target.hp}
-	var res: Dictionary = CombatResolve.resolve_round(cbt, selected, attack_target, grid, rng)
-	AudioManager.play_se("hit")
 	forecast_panel.visible = false
-	selected.acted = true
-	_check_deaths()
-	var body: Label = result_panel.get_child(0).get_meta("body")
-	body.text = "戦闘結果\nHP %d→%d / %d→%d" % [
-		before_hp["att"], selected.hp, before_hp["def"], attack_target.hp]
-	result_panel.visible = true
+	var att := selected
+	var def := attack_target
+	att.acted = true
 	mode = ActionMode.SELECT
 	selected = null
 	attack_target = null
+	var out: Dictionary = await _run_combat(att, def)
+	_check_deaths()
+	if not GameSettings.battle_animation:
+		var body: Label = result_panel.get_child(0).get_meta("body")
+		body.text = "戦闘結果\nHP %d→%d / %d→%d%s" % [
+			out["before_hp"]["att"], att.hp, out["before_hp"]["def"], def.hp,
+			_exp_summary(out["exp_plan"])]
+		result_panel.visible = true
 	_refresh_board()
 	if _check_victory():
 		return
 	if _all_player_acted():
 		_enemy_phase()
+
+## Resolve one engagement and present it: battle scene when the
+## `battle_animation` setting is on, otherwise the classic instant result.
+## Combat maths/RNG order are untouched — the scene only replays the log.
+func _run_combat(att: Unit, def: Unit) -> Dictionary:
+	var before_hp := {"att": att.hp, "def": def.hp}
+	var res: Dictionary = CombatResolve.resolve_round(cbt, att, def, grid, rng)
+	var exp_plan := _award_combat_exp(att, def)
+	if GameSettings.battle_animation:
+		battle_animating = true
+		await BattleScene.play(self, GameFlow.db, att, def,
+			grid.terrain_at(def.pos), res, before_hp, exp_plan)
+		battle_animating = false
+	else:
+		AudioManager.play_se("hit")
+	return {"res": res, "before_hp": before_hp, "exp_plan": exp_plan}
+
+## F04 EXP for surviving player-side participants (kill bonus included).
+## Returned as an animation plan so the battle scene can show gauges.
+func _award_combat_exp(att: Unit, def: Unit) -> Array:
+	var plan := []
+	for pair in [{"u": att, "foe": def}, {"u": def, "foe": att}]:
+		var u: Unit = pair["u"]
+		var foe: Unit = pair["foe"]
+		if u.faction != "player" or not u.is_alive():
+			continue
+		var gained := growth.exp_for_combat(u.level, foe.level, not foe.is_alive())
+		var before := u.exp
+		var ups := growth.gain_exp(u, u.id, gained)
+		plan.append({"unit": u, "before": before, "gained": gained, "ups": ups})
+	return plan
+
+func _exp_summary(plan: Array) -> String:
+	var lines := ""
+	for p in plan:
+		var u: Unit = p["unit"]
+		lines += "\n%s EXP +%d" % [PortraitDB.display_name(GameFlow.db, u.id), int(p["gained"])]
+		for up in p["ups"]:
+			if up is Dictionary and not up.is_empty():
+				lines += " LvUP!"
+	return lines
 
 ## ----- S04: persuade / boss-talk demo -----
 
@@ -638,7 +688,7 @@ func _enemy_phase() -> void:
 			board.queue_redraw()
 			await get_tree().create_timer(0.15).timeout
 		elif act["action"] == "attack" and act["target"]:
-			CombatResolve.resolve_round(cbt, u, act["target"], grid, rng)
+			await _run_combat(u, act["target"])
 			board.queue_redraw()
 			_check_deaths()
 			if _check_victory():
@@ -737,6 +787,8 @@ func _rewind() -> void:
 ## Right-click / Esc: step one level back — close an open panel, or
 ## drop the current selection. Mirrors the keyboard cancel behaviour.
 func _cancel_step() -> void:
+	if battle_animating:
+		return
 	if persuade_panel.visible:
 		persuade_panel.visible = false
 		mode = ActionMode.ATTACK
