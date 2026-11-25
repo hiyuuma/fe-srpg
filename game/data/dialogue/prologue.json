@@ -1,0 +1,265 @@
+{
+  "id": "prologue",
+  "title": "プロローグ『白橋の朝、境界の扉』",
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "black",
+      "bgm": "war_interlude",
+      "text": "オルテア大陸の中央を、東西と南北の支流を合わせたレティス大河が貫いている。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "black",
+      "bgm": "war_interlude",
+      "text": "大河の交易路と、魔導や暮らしを支える鉱物『導晶石』を巡り、五つの勢力が長く覇権を争ってきた。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "black",
+      "bgm": "war_interlude",
+      "text": "西のカレヴ帝国、北のソレンティア王国、東のメルカ商業共和国。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "black",
+      "bgm": "war_interlude",
+      "text": "北東のハルシア高地連邦、そして南の緩衝地帯、ダリオン辺境領である。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "black",
+      "bgm": "war_interlude",
+      "text": "大陸暦820年、航行権と旧鉱区の奪い合いから『レティス大戦』が勃発した。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "black",
+      "bgm": "war_interlude",
+      "text": "七年に及んだ総力戦は若い世代をすり潰し、勝者のないまま各国を疲弊させた。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "luven_white_bridge",
+      "bgm": "war_interlude",
+      "text": "大陸暦827年、五勢力は大河の合流点で『ルヴェン休戦条約』を結んだ。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "luven_white_bridge",
+      "bgm": "war_interlude",
+      "text": "合流点は五国共同管理の自由条約都市ルヴェンとなり、十五年ごとの条約改定が定められた。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "luven_white_bridge",
+      "bgm": "academy_daily",
+      "text": "大河を跨ぐ石橋『白橋』は平和の象徴となり、翌828年に北岸の丘に士官学校が開校した。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "ルヴェン五国合同士官学校。表向きは次代の将校が寝食を共にし、戦火を防ぐ学び舎である。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "だが実態は、皇族や貴族の子弟を預け合う人質外交と、各国の器量を測る諜報の場でもあった。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "休戦から十五年目の大陸暦842年春。新鉱脈『白嶺鉱床』が火種となり、改定会議は翌年へ延びた。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "緊張が高まる中、自由条約都市ルヴェンは今年も第15期生を迎え入れる。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "luven_white_bridge",
+      "bgm": "academy_warm",
+      "text": "条約評議会は開かれた中立を示すため、毎年わずかな平民特待生の無償枠を設けていた。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "luven_white_bridge",
+      "bgm": "academy_warm",
+      "text": "ルヴェン橋下区の孤児院で育った姓のない平民レンも、その一人として入学の朝を迎えた。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "luven_white_bridge",
+      "bgm": "academy_warm",
+      "text": "四月の川風が吹く白橋の上。濃紺の制服の襟を直すレンに、後ろから聞き慣れた声がかかった。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "smile",
+      "bg": "luven_white_bridge",
+      "bgm": "academy_warm",
+      "text": "レン！ やっぱりここにいましたね。制服、すごく似合っていますよ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "luven_white_bridge",
+      "bgm": "academy_warm",
+      "text": "エミールか。お前もその白い救護臂章、もう馴染んでいるな。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "laugh",
+      "bg": "luven_white_bridge",
+      "bgm": "academy_warm",
+      "text": "救護院の院長が朝早くから縫い付けてくれたんです。橋下区のパン屋さんも見送ってくれましたよ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "smile",
+      "bg": "luven_white_bridge",
+      "bgm": "academy_warm",
+      "text": "ああ、俺も孤児院の連中に背中を叩かれて出てきた。みっともない真似はできないな。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "calm",
+      "bg": "luven_white_bridge",
+      "bgm": "academy_warm",
+      "text": "今年の第15期は、カレヴ帝国の皇女殿下やソレンティアの名門騎士まで入学するそうですね。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "troubled",
+      "bg": "luven_white_bridge",
+      "bgm": "academy_warm",
+      "text": "正直、僕みたいに救護院育ちの平民がやっていけるか、少しだけ緊張しています。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "luven_white_bridge",
+      "bgm": "academy_warm",
+      "text": "家柄や出身国が違っても、同じ一年を学ぶ同級生だ。気後れする必要はない。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "smile",
+      "bg": "luven_white_bridge",
+      "bgm": "academy_warm",
+      "text": "ふふ、レンは昔からそうでしたね。なら僕も、みんなが無事に帰るための杖を学びます。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "luven_white_bridge",
+      "bgm": "academy_warm",
+      "text": "二人は白い石畳を渡り、春の陽射しを浴びて北岸の士官学校へと歩き出した。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "入学式を終えた校舎の回廊。中立軍の紺コートを着た女性が、名簿を片手に二人を呼び止めた。"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "特待生のレンと、中立救護院出身のエミールだな。私は教官のリディア・ハルトマンだ。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "レンです。よろしくお願いします、リディア教官。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "エミール・ベルクです。僕たち、同じ班になれたのでしょうか？"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "stern",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "ああ、お前たち二人は新設の『第七混成実戦班』へ配属だ。五国から集めた十名の実験班だな。"
+    },
+    {
+      "speaker": "emile",
+      "expression": "surprised",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "五国すべての出身者が同じ班にですか！？ 例年は国や兵科ごとに分かれると聞きましたが……"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "評議会の気まぐれか、厄介払いの一括管理か。だが戦場に出れば、隣を選ぶ余裕などない。"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "stern",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "皇女も騎士も辺境の荒くれも揃っている。特待生のお前には風当たりが強いかもしれんぞ、レン。"
+    },
+    {
+      "speaker": "ren",
+      "expression": "resolve",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "構いません。どの国の看板より、隣に立つ相手の腕と目で確かめます。"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "smile",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "……悪くない目だ。残りの八名はすでに中庭へ集まっている。書類を済ませ次第、私も向かう。"
+    },
+    {
+      "speaker": "lydia",
+      "expression": "calm",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "揉め事が大きくなる前に顔を出しておけ。ようこそ、ルヴェン五国合同士官学校へ。"
+    },
+    {
+      "speaker": "narrator",
+      "expression": "",
+      "bg": "academy_courtyard",
+      "bgm": "academy_daily",
+      "text": "春の風が吹く中庭の先に、まだ見ぬ八人の同級生が待っていた。第七班の一年が、ここから始まる。"
+    }
+  ]
+}
