@@ -43,6 +43,10 @@ var pending_fall: Array = []        # B03 queued chN_fall_* dialogue ids
 var pending_victory: bool = false   # deferred until fall dialogue closed
 var growth: Growth                  # F04 EXP awards (own RNG, combat RNG untouched)
 var battle_animating: bool = false  # input lock while the battle scene plays
+var move_animating: bool = false    # input lock while a unit slides along its path
+var danger_visible: bool = false
+var _phase_banner_root: Control
+var _danger_btn: Button
 
 func _ready() -> void:
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
@@ -115,6 +119,8 @@ func _build_ui() -> void:
 	top.add_child(hud)
 	_add_top_btn(top, "ステータス (U)", _open_status)
 	_add_top_btn(top, "巻き戻し", _rewind)
+	_danger_btn = _add_top_btn(top, "危険範囲", _toggle_danger)
+	_danger_btn.toggle_mode = true
 	_add_top_btn(top, "設定", func():
 		add_child(preload("res://scenes/screens/settings_panel.gd").new()))
 	board = preload("res://scenes/screens/map_board.gd").new()
@@ -140,12 +146,13 @@ func _build_ui() -> void:
 	add_child(persuade_panel)
 	_update_hud()
 
-func _add_top_btn(parent: Node, text: String, cb: Callable) -> void:
+func _add_top_btn(parent: Node, text: String, cb: Callable) -> Button:
 	var b := Button.new()
 	b.text = text
 	b.custom_minimum_size.y = 44   # minimum touch tap target
 	b.pressed.connect(cb)
 	parent.add_child(b)
+	return b
 
 func _make_side_panel() -> PanelContainer:
 	var p := PanelContainer.new()
@@ -233,9 +240,13 @@ func _make_result_panel() -> PanelContainer:
 	vb.add_child(ok)
 	return p
 
+func _input_locked() -> bool:
+	return battle_animating or move_animating
+
 func _begin_player_turn() -> void:
 	turn_side = "player"
 	turn_count += 1
+	_show_phase_banner("自軍フェイズ", Color(0.35, 0.55, 0.95))
 	for u in units:
 		if u.faction == "player" and u.is_alive():
 			u.acted = false
@@ -284,10 +295,78 @@ func _refresh_board() -> void:
 	board.units = units
 	board.move_range = move_cost_map
 	board.path_cells = path_preview
+	board.selected_pos = selected.pos if selected else Vector2i(-1, -1)
+	board.input_locked = _input_locked()
+	board.danger_cells = _danger_zone_cells() if danger_visible else {}
 	board.queue_redraw()
 
+func _toggle_danger() -> void:
+	danger_visible = not danger_visible
+	_danger_btn.button_pressed = danger_visible
+	_refresh_board()
+
+func _danger_zone_cells() -> Dictionary:
+	var cells := {}
+	for u in units:
+		if u.faction != "enemy" or not u.is_alive():
+			continue
+		var w: Dictionary = GameFlow.db.weapon(u.weapon_id)
+		if int(w.get("might", 0)) <= 0:
+			continue
+		var rmin: int = int(w.get("rng_min", 1))
+		var rmax: int = int(w.get("rng_max", 1))
+		for y in grid.height:
+			for x in grid.width:
+				var d: int = absi(u.pos.x - x) + absi(u.pos.y - y)
+				if d >= rmin and d <= rmax:
+					cells[Vector2i(x, y)] = true
+	return cells
+
+func _show_phase_banner(label: String, accent: Color) -> void:
+	if _phase_banner_root == null or not is_instance_valid(_phase_banner_root):
+		_phase_banner_root = Control.new()
+		_phase_banner_root.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+		_phase_banner_root.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		add_child(_phase_banner_root)
+	var band := PanelContainer.new()
+	band.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	var style := StyleBoxFlat.new()
+	style.bg_color = Color(accent.r, accent.g, accent.b, 0.88)
+	style.border_color = Color(1, 1, 1, 0.35)
+	style.set_border_width_all(2)
+	style.set_corner_radius_all(4)
+	band.add_theme_stylebox_override("panel", style)
+	var lbl := Label.new()
+	lbl.text = label
+	lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	lbl.add_theme_font_size_override("font_size", 28)
+	lbl.add_theme_color_override("font_color", Color(1, 1, 1, 0.95))
+	var margin := MarginContainer.new()
+	margin.add_theme_constant_override("margin_left", 32)
+	margin.add_theme_constant_override("margin_right", 32)
+	margin.add_theme_constant_override("margin_top", 10)
+	margin.add_theme_constant_override("margin_bottom", 10)
+	margin.add_child(lbl)
+	band.add_child(margin)
+	_phase_banner_root.add_child(band)
+	band.set_anchors_and_offsets_preset(Control.PRESET_CENTER_TOP)
+	band.offset_top = 120
+	band.offset_left = -220
+	band.offset_right = 220
+	band.offset_bottom = 188
+	band.modulate.a = 0.0
+	band.scale = Vector2(0.92, 1.0)
+	var tw := create_tween()
+	tw.set_parallel(true)
+	tw.tween_property(band, "modulate:a", 1.0, 0.18)
+	tw.tween_property(band, "scale", Vector2.ONE, 0.22).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
+	tw.set_parallel(false)
+	tw.tween_interval(0.55)
+	tw.tween_property(band, "modulate:a", 0.0, 0.22)
+	tw.tween_callback(band.queue_free)
+
 func _on_tile(cell: Vector2i) -> void:
-	if battle_animating:
+	if _input_locked():
 		return
 	board.cursor = cell
 	if turn_side != "player":
@@ -386,22 +465,52 @@ func _unit_at(p: Vector2i) -> Unit:
 			return u
 	return null
 
-func _execute_move(path: Array) -> void:
+func _path_lerp(path: Array, t: float) -> Vector2:
 	if path.is_empty():
+		return Vector2.ZERO
+	if path.size() == 1:
+		return Vector2(path[0])
+	var segs: int = path.size() - 1
+	var f: float = t * float(segs)
+	var i: int = int(floor(f))
+	if i >= segs:
+		return Vector2(path[-1])
+	var local: float = f - float(i)
+	return Vector2(path[i]).lerp(Vector2(path[i + 1]), local)
+
+func _move_anim_duration(path: Array) -> float:
+	var segs: int = maxi(path.size() - 1, 0)
+	if segs <= 1:
+		return 0.14
+	return 1.0
+
+func _run_move_anim(u: Unit, path: Array, on_done: Callable) -> void:
+	if path.is_empty() or u == null:
+		on_done.call()
+		return
+	move_animating = true
+	board.input_locked = true
+	board.set_unit_anim(u.id, Vector2(path[0]))
+	var duration := _move_anim_duration(path)
+	var tw := create_tween()
+	tw.tween_method(func(t: float) -> void:
+		board.set_unit_anim(u.id, _path_lerp(path, t))
+		board.queue_redraw()
+	, 0.0, 1.0, duration).set_trans(Tween.TRANS_LINEAR)
+	await tw.finished
+	u.pos = path[-1]
+	board.clear_unit_anim(u.id)
+	move_animating = false
+	board.input_locked = _input_locked()
+	on_done.call()
+
+func _execute_move(path: Array) -> void:
+	if path.is_empty() or selected == null:
 		return
 	path_preview = path
 	_refresh_board()
-	var tween := create_tween()
-	for i in range(1, path.size()):
-		var step: Vector2i = path[i]
-		tween.tween_callback(_step_move.bind(step))
-		tween.tween_interval(0.06)
-	tween.tween_callback(_finish_move_after_path)
-
-func _step_move(p: Vector2i) -> void:
-	if selected:
-		selected.pos = p
-		board.queue_redraw()
+	var u: Unit = selected
+	_run_move_anim(u, path, _finish_move_after_path)
 
 func _finish_move_after_path() -> void:
 	mode = ActionMode.ATTACK
@@ -678,15 +787,26 @@ func _all_player_acted() -> bool:
 func _enemy_phase() -> void:
 	turn_side = "enemy"
 	_update_hud()
-	await get_tree().create_timer(0.3).timeout
+	_show_phase_banner("敵軍フェイズ", Color(0.9, 0.35, 0.3))
+	if danger_visible:
+		_refresh_board()
+	await get_tree().create_timer(0.35).timeout
 	for u in units:
 		if u.faction != "enemy" or not u.is_alive():
 			continue
 		var act: Dictionary = ai.decide(u, grid, units)
 		if act["action"] == "move" and act["dest"] != u.pos:
-			u.pos = act["dest"]
-			board.queue_redraw()
-			await get_tree().create_timer(0.15).timeout
+			var blocked := {}
+			for o in units:
+				if o.is_alive():
+					blocked[o.pos] = true
+			var reach: Dictionary = grid.reachable_range(u.pos, u.mov(GameFlow.db), u.flyer, blocked)
+			var path: Array = grid.find_path(u.pos, act["dest"], reach, u.flyer, blocked)
+			if path.is_empty():
+				u.pos = act["dest"]
+				board.queue_redraw()
+			else:
+				await _run_move_anim(u, path, Callable())
 		elif act["action"] == "attack" and act["target"]:
 			await _run_combat(u, act["target"])
 			board.queue_redraw()
@@ -787,7 +907,7 @@ func _rewind() -> void:
 ## Right-click / Esc: step one level back — close an open panel, or
 ## drop the current selection. Mirrors the keyboard cancel behaviour.
 func _cancel_step() -> void:
-	if battle_animating:
+	if _input_locked():
 		return
 	if persuade_panel.visible:
 		persuade_panel.visible = false
@@ -809,6 +929,10 @@ func _cancel_step() -> void:
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventKey and event.pressed and event.keycode == KEY_U:
 		_open_status()
+	if event is InputEventKey and event.pressed and event.keycode == KEY_G:
+		_toggle_danger()
+	if _input_locked():
+		return
 	if event.is_action_pressed("ui_accept"):
 		_on_tile(board.cursor)
 	if event.is_action_pressed("ui_cancel"):
