@@ -29,3 +29,7 @@ echo "Linked portraits, art-gate, tiles, and fonts into $ROOT/assets/"
 mkdir -p "$ROOT/assets/audio/bgm" "$ROOT/assets/audio/se"
 for f in "$REPO/assets/audio/bgm"/*.mp3; do [ -e "$f" ] && ln -sfn "$f" "$ROOT/assets/audio/bgm/"; done
 for f in "$REPO/assets/audio/se"/*.wav; do [ -e "$f" ] && ln -sfn "$f" "$ROOT/assets/audio/se/"; done
+
+# Battle backgrounds (Phase 8)
+mkdir -p "$ROOT/assets/battle_bg"
+for f in "$REPO/assets/battle_bg"/*.png; do [ -e "$f" ] && ln -sfn "$f" "$ROOT/assets/battle_bg/"; done
