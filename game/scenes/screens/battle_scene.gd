@@ -47,6 +47,7 @@ func _build(terrain_id: String) -> void:
 	var bg_path := BG_DIR + bg_name + ".png"
 	if ResourceLoader.exists(bg_path):
 		var bg := TextureRect.new()
+		bg.texture = load(bg_path)
 		bg.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		bg.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
 		bg.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
@@ -86,7 +87,6 @@ func _make_bust(u: Unit, is_left: bool) -> TextureRect:
 	var t := TextureRect.new()
 	t.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	t.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
-	t.size = BUST_SIZE
 	t.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	var path := PortraitDB.bust_for(u.id)
 	if ResourceLoader.exists(path):
@@ -109,9 +109,11 @@ func _make_bust(u: Unit, is_left: bool) -> TextureRect:
 		t.texture = ph
 	if is_left:
 		t.set_anchors_and_offsets_preset(Control.PRESET_CENTER_LEFT)
+		t.size = BUST_SIZE
 		t.position = Vector2(120, -BUST_SIZE.y * 0.5 - 40)
 	else:
 		t.set_anchors_and_offsets_preset(Control.PRESET_CENTER_RIGHT)
+		t.size = BUST_SIZE
 		t.position = Vector2(-BUST_SIZE.x - 120, -BUST_SIZE.y * 0.5 - 40)
 	add_child(t)
 	return t
