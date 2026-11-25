@@ -70,4 +70,5 @@
 ## 運用注記（2026-11-20）
 - agy（Antigravity）の使用は停止中（ユーザーの決定、2026-11-20。個人の Google AI Pro ログインを他社エージェント経由で使うことが Antigravity 追加規約 §6 に抵触するため）。今後のシナリオ／会話文レーンは、Vertex AI 経由の Gemini 4 Neon（ヘルパー `~/workspace/custom-connectors/custom.vertex-gemini/bin/vertex_gemini.py`、global エンドポイント固定、課金は GDP クレジット口座）を第一選択とし、Codex を予備として維持する（2026-11-20 に代替レーン開通・検証済み）。
 - **【レーン停止 2026-11-25 20:30】Vertex AI（GCP）レーンはユーザーの指示で全面停止**（別プロジェクトの大量生成でGDPクレジット枠を超え、楽天カードへ実費¥10,000が請求されたため）。今後のシナリオ／文章生成では Gemini CLI（Vertex認証）・Vertex ヘルパーを一切使わず、Codex 等のサブスク枠内レーンに切り替える。プロジェクト側で aiplatform.googleapis.com は無効化済み（誤起動しても課金されずエラーになる）。v1.1 プロローグ生成で使った Vertex 経路も今後は使わない。再開はユーザーがメイン側で解除を指示したときのみ。
+- **【方針決定 2026-11-25 20:44】「Gemini は当面なし、中国モデル中心で回す」**（ユーザー全体方針）。このプロジェクトの文章／シナリオ生成の既定レーンは OpenCode Go 経由の中国モデル（GLM-5.3 等）とする。Gemini 系は Vertex・Gemini CLI・OpenCode Go 枠の gemini-4-argon を含め、どの経路でもユーザーが解除するまで使わない。Codex は実装寄りの作業に従来どおり使用可。
 - DeepSeek の整合性チェック（OpenCode Go の API 直接呼び出し）は Antigravity と無関係のため従来どおり使用可。
