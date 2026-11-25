@@ -6,6 +6,9 @@ const BaseCamp = preload("res://src/core/base_camp.gd")
 const DialoguePlayer = preload("res://src/core/dialogue.gd")
 const PortraitDB = preload("res://src/ui/portrait_db.gd")
 const SaveSystem = preload("res://src/core/save_system.gd")
+const CharacterCard = preload("res://scenes/screens/character_card.gd")
+const StatusPanel = preload("res://scenes/screens/status_panel.gd")
+const UiMotion = preload("res://src/ui/ui_motion.gd")
 
 var camp: BaseCamp
 var units: Array
@@ -34,13 +37,42 @@ func _base_title() -> String:
 		_: return "学園拠点（章合間）"
 
 func _build() -> void:
+	var root := PanelContainer.new()
+	root.set_anchors_and_offsets_preset(Control.PRESET_CENTER)
+	root.offset_left = -520
+	root.offset_top = -300
+	root.offset_right = 520
+	root.offset_bottom = 300
+	add_child(root)
+	var outer := HBoxContainer.new()
+	outer.add_theme_constant_override("separation", 20)
+	root.add_child(outer)
+	var roster_col := VBoxContainer.new()
+	roster_col.custom_minimum_size = Vector2(400, 0)
+	roster_col.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	outer.add_child(roster_col)
+	var roster_head := Label.new()
+	roster_head.text = "部隊一覧"
+	roster_head.add_theme_font_size_override("font_size", 22)
+	roster_col.add_child(roster_head)
+	var scroll := ScrollContainer.new()
+	scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	scroll.custom_minimum_size = Vector2(380, 360)
+	roster_col.add_child(scroll)
+	var cards := VBoxContainer.new()
+	cards.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	cards.add_theme_constant_override("separation", 8)
+	scroll.add_child(cards)
+	for u in units:
+		if u.faction != "player":
+			continue
+		var card: PanelContainer = CharacterCard.new()
+		card.set_unit(u)
+		card.card_pressed.connect(_open_unit_detail)
+		cards.add_child(card)
 	var vb := VBoxContainer.new()
-	vb.set_anchors_and_offsets_preset(Control.PRESET_CENTER)
-	vb.offset_left = -400
-	vb.offset_top = -240
-	vb.offset_right = 400
-	vb.offset_bottom = 240
-	add_child(vb)
+	vb.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	outer.add_child(vb)
 	var title := Label.new()
 	title.text = _base_title()
 	title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
@@ -61,6 +93,12 @@ func _build() -> void:
 	vb.add_child(_btn("整備（クラスチェンジ）", _open_promote))
 	vb.add_child(_btn("完全スキップ", func(): camp.skip(); _go_map()))
 	vb.add_child(_btn("次へ", _go_map))
+	UiMotion.play_panel_enter(root)
+
+func _open_unit_detail(u: Unit) -> void:
+	var panel := StatusPanel.new(u)
+	add_child(panel)
+	panel.popup_centered()
 
 func _btn(label: String, cb: Callable) -> Button:
 	var b := Button.new()

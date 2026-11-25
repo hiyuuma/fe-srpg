@@ -82,6 +82,7 @@ const SLICE_SCRIPT := [
 ]
 
 const SAVE_PATH := "user://slice_save.json"
+const SaveSlots = preload("res://src/ui/save_slots.gd")
 const DIALOGUE_DIR := "res://data/dialogue/"
 const MAP_DIR := "res://data/maps/"
 
@@ -105,6 +106,7 @@ var current_dialogue_id: String = "prologue_intro"
 var current_map_id: String = "prologue_training"
 var current_base_kind: String = "first"
 var roster: Dictionary = {}        # char_id -> Unit (persistent across maps)
+var map_resume_state: Dictionary = {} # mid-map load payload (cleared after map screen reads)
 
 const DialoguePlayer = preload("res://src/core/dialogue.gd")
 const SupportSystem = preload("res://src/core/support.gd")
@@ -204,6 +206,9 @@ func _save_boundary(back: int = 1) -> void:
 	state["step"] = maxi(0, step_index - back)
 	state["loss_mode"] = loss_mode
 	state["read_supports"] = convos.to_dict()
+	state["saved_at"] = Time.get_unix_time_from_system()
+	if int(turn_snapshot.get("turn", -1)) >= 0:
+		state["turn"] = int(turn_snapshot["turn"])
 	save_system.save(SAVE_PATH, state)
 
 func has_continue() -> bool:
@@ -225,9 +230,49 @@ func begin_new_game() -> void:
 	advance()
 
 func continue_game() -> bool:
-	var state := save_system.load_state(SAVE_PATH)
+	return load_from_slot(0)
+
+func slot_path(index: int) -> String:
+	if index < 0 or index >= SaveSlots.SLOT_PATHS.size():
+		return ""
+	return SaveSlots.SLOT_PATHS[index]
+
+func save_metadata(index: int) -> Dictionary:
+	var path := slot_path(index)
+	if path.is_empty():
+		return {"empty": true}
+	return SaveSlots.read_metadata(save_system, path)
+
+func save_manual_slot(index: int, map_extra: Dictionary) -> bool:
+	if index <= 0 or index >= SaveSlots.SLOT_PATHS.size():
+		return false
+	var units: Array = map_extra.get("units", roster_units())
+	var state := save_system.make_state(
+		units, support.to_dict(), chapter_id, game_phase, flags)
+	state["step"] = step_index
+	state["loss_mode"] = loss_mode
+	state["read_supports"] = convos.to_dict()
+	state["saved_at"] = Time.get_unix_time_from_system()
+	state["map_id"] = current_map_id
+	state["resume"] = "map"
+	state["turn"] = int(map_extra.get("turn", 0))
+	state["turn_side"] = String(map_extra.get("turn_side", "player"))
+	for k in map_extra:
+		if k in ["units", "turn", "turn_side"]:
+			continue
+		state[k] = map_extra[k]
+	return save_system.save(SaveSlots.SLOT_PATHS[index], state)
+
+func load_from_slot(index: int) -> bool:
+	var path := slot_path(index)
+	if path.is_empty() or not FileAccess.file_exists(path):
+		return false
+	var state := save_system.load_state(path)
 	if state.is_empty():
 		return false
+	return _apply_loaded_state(state)
+
+func _apply_loaded_state(state: Dictionary) -> bool:
 	step_index = int(state.get("step", 0))
 	chapter_id = String(state.get("chapter", "prologue"))
 	game_phase = String(state.get("phase", "academy"))
@@ -238,6 +283,11 @@ func continue_game() -> bool:
 	roster.clear()
 	for u in SaveSystem.units_from_state(state):
 		roster[u.id] = u
+	if String(state.get("resume", "")) == "map":
+		current_map_id = String(state.get("map_id", current_map_id))
+		map_resume_state = state.duplicate(true)
+		_change(Phase.MAP)
+		return true
 	advance()
 	return true
 

@@ -1,5 +1,8 @@
 extends Control
 
+const SaveLoadPanel = preload("res://scenes/screens/save_load_panel.gd")
+const UiMotion = preload("res://src/ui/ui_motion.gd")
+
 func _ready() -> void:
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	var art_path := "res://assets/title-key-art.png"
@@ -50,13 +53,18 @@ func _ready() -> void:
 		GameFlow.begin_new_game())
 	menu.add_child(start)
 	var cont := Button.new()
-	cont.text = "つづきから（章区切りセーブ）"
-	cont.custom_minimum_size = Vector2(280, 48)
+	cont.text = _continue_label()
+	cont.custom_minimum_size = Vector2(320, 56)
 	cont.disabled = not GameFlow.has_continue()
 	cont.pressed.connect(func():
 		AudioManager.play_se("decide")
 		GameFlow.continue_game())
 	menu.add_child(cont)
+	var load_btn := Button.new()
+	load_btn.text = "ロード"
+	load_btn.custom_minimum_size = Vector2(280, 48)
+	load_btn.pressed.connect(_open_load)
+	menu.add_child(load_btn)
 	var settings := Button.new()
 	settings.text = "設定"
 	settings.custom_minimum_size = Vector2(280, 48)
@@ -64,6 +72,20 @@ func _ready() -> void:
 		AudioManager.play_se("decide")
 		_open_settings())
 	menu.add_child(settings)
+	UiMotion.play_panel_enter(side, false)
+
+func _continue_label() -> String:
+	var meta := GameFlow.save_metadata(0)
+	if bool(meta.get("empty", true)):
+		return "つづきから（章区切りセーブ）"
+	return "つづきから — %s" % meta.get("chapter", "")
+
+func _open_load() -> void:
+	AudioManager.play_se("decide")
+	var dlg := SaveLoadPanel.new()
+	dlg.is_save = false
+	dlg.slot_picked.connect(func(i: int): GameFlow.load_from_slot(i))
+	add_child(dlg)
 
 func _open_settings() -> void:
 	var dlg := preload("res://scenes/screens/settings_panel.gd").new()
